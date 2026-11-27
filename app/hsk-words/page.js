@@ -53,6 +53,7 @@ function HskWordsContent() {
             id: w.id,
             word: w.word,
             pinyin: w.pinyin,
+            sinoVietnamese: w.sinoVietnamese || "",
             meaning: w.meaning,
             partOfSpeech: w.partOfSpeech || "Từ vựng",
             level: lvlName,
@@ -178,6 +179,7 @@ function HskWordsContent() {
         query === "" ||
         item.word.toLowerCase().includes(query) ||
         item.pinyin.toLowerCase().includes(query) ||
+        (item.sinoVietnamese && item.sinoVietnamese.toLowerCase().includes(query)) ||
         item.meaning.toLowerCase().includes(query) ||
         item.exampleSentence.toLowerCase().includes(query) ||
         (item.wordStory && item.wordStory.toLowerCase().includes(query));
@@ -244,6 +246,11 @@ function HskWordsContent() {
                 <div className="word-title-row">
                   <h2 className="english-text english-text--word">{item.word}</h2>
                   {item.pinyin && <span className="word-ipa">{item.pinyin}</span>}
+                  {item.sinoVietnamese && (
+                    <span className="word-sino-badge" title="Âm Hán Việt">
+                      🏷️ {item.sinoVietnamese}
+                    </span>
+                  )}
                 </div>
                 <button type="button" className="play-button" aria-label="Nghe phát âm">
                   <Volume2Icon size={18} className={isPlaying ? "playing-animation" : ""} />

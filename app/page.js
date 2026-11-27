@@ -37,6 +37,8 @@ export default function Home() {
   const [hskCount, setHskCount] = useState(0);
   const [hskGrammarCount, setHskGrammarCount] = useState(0);
   const [jaCount, setJaCount] = useState(0);
+  const [jlptCount, setJlptCount] = useState(0);
+  const [jlptGrammarCount, setJlptGrammarCount] = useState(0);
   const [ieltsCount, setIeltsCount] = useState(0);
   const [interviewCount, setInterviewCount] = useState(0);
   const [speakingDaysCount, setSpeakingDaysCount] = useState(0);
@@ -101,6 +103,20 @@ export default function Home() {
         if (jaStored) setJaCount(JSON.parse(jaStored).length);
       } catch (e) {}
       try {
+        const jlptStored = localStorage.getItem("jlpt_words_progress");
+        if (jlptStored) {
+          const parsed = JSON.parse(jlptStored);
+          setJlptCount(Array.isArray(parsed) ? parsed.length : Object.keys(parsed).length);
+        }
+      } catch (e) {}
+      try {
+        const jlptGrammarStored = localStorage.getItem("jlpt_grammar_progress");
+        if (jlptGrammarStored) {
+          const parsed = JSON.parse(jlptGrammarStored);
+          setJlptGrammarCount(Array.isArray(parsed) ? parsed.length : Object.keys(parsed).length);
+        }
+      } catch (e) {}
+      try {
         const ieltsStored = localStorage.getItem("ielts_words_progress");
         if (ieltsStored) setIeltsCount(JSON.parse(ieltsStored).length);
       } catch (e) {}
@@ -122,6 +138,8 @@ export default function Home() {
   const totalHsk = 3600;
   const totalHskGrammar = 714;
   const totalJa = (jaData.chunks?.length || 300) + JA_EXTRA_CHUNKS.length;
+  const totalJlpt = 1420;
+  const totalJlptGrammar = 176;
   const totalIelts = Array.isArray(ieltsData) ? ieltsData.length : 3517;
   const totalInterview = interviewData.total_questions || 155;
   const totalSpeakingDays = speakingData.days?.length || 30;
@@ -134,6 +152,8 @@ export default function Home() {
   const hskPercent = Math.round((hskCount / totalHsk) * 100);
   const hskGrammarPercent = Math.round((hskGrammarCount / totalHskGrammar) * 100);
   const jaPercent = Math.round((jaCount / totalJa) * 100);
+  const jlptPercent = Math.round((jlptCount / totalJlpt) * 100);
+  const jlptGrammarPercent = Math.round((jlptGrammarCount / totalJlptGrammar) * 100);
   const ieltsPercent = Math.round((ieltsCount / totalIelts) * 100);
   const interviewPercent = Math.round((interviewCount / totalInterview) * 100);
   const speakingPercent = Math.round((speakingDaysCount / totalSpeakingDays) * 100);
@@ -149,6 +169,8 @@ export default function Home() {
     hskCount +
     hskGrammarCount +
     jaCount +
+    jlptCount +
+    jlptGrammarCount +
     ieltsCount +
     interviewCount +
     speakingDaysCount +
@@ -161,6 +183,8 @@ export default function Home() {
     totalHsk +
     totalHskGrammar +
     totalJa +
+    totalJlpt +
+    totalJlptGrammar +
     totalIelts +
     totalInterview +
     totalSpeakingDays +
@@ -343,18 +367,42 @@ export default function Home() {
     {
       lang: "ja",
       title: "Tiếng Nhật Giao Tiếp & JLPT",
-      subtitle: "Cụm từ tự nhiên (chunks) đủ 3 sắc thái Bạn bè, Lịch sự, Kính ngữ và kịch bản hội thoại.",
+      subtitle: "Từ vựng & ngữ pháp chuẩn giáo trình N5 - N2, cụm từ chunks đủ 3 sắc thái Bạn bè, Lịch sự, Kính ngữ và kịch bản hội thoại.",
       cards: [
+        {
+          href: "/jlpt-words",
+          code: "JLPT",
+          badge: "Tiếng Nhật • N5 → N2 Từ Vựng",
+          title: "1.420 Từ Vựng JLPT N5 - N2",
+          desc: "90 bài học Minna no Nihongo & Soumatome với Kanji, Âm Hán Việt, Kana, Ví dụ thực tế và Mẹo nhớ chiết tự.",
+          statLabel: "Tiến độ",
+          statValue: `${jlptCount}/${totalJlpt} (${jlptPercent}%)`,
+          percent: jlptPercent,
+          cta: "Học từ vựng JLPT",
+          Icon: BookOpenIcon,
+        },
+        {
+          href: "/jlpt-grammar",
+          code: "JLPT",
+          badge: "Tiếng Nhật • N5 → N2 Ngữ Pháp",
+          title: "176 Ngữ Pháp JLPT N5 - N2",
+          desc: "44 bài học Minna no Nihongo & Soumatome với công thức kết nối, giải thích logic dễ hiểu và câu ví dụ thực tế.",
+          statLabel: "Tiến độ",
+          statValue: `${jlptGrammarCount}/${totalJlptGrammar} (${jlptGrammarPercent}%)`,
+          percent: jlptGrammarPercent,
+          cta: "Học ngữ pháp JLPT",
+          Icon: AwardIcon,
+        },
         {
           href: "/japanese",
           code: "JA",
           badge: "Tiếng Nhật • N5 → N2 (Đủ 3 sắc thái)",
-          title: "400+ Chunks & Hội Thoại Nhật",
-          desc: "401 chunks (Bạn bè, Lịch sự, Kính ngữ), 15 bài hội thoại, 12 mẫu câu và phát âm nền tảng.",
+          title: "600+ Chunks & Hội Thoại Nhật",
+          desc: "606 chunks thực chiến (Bạn bè, Lịch sự, Kính ngữ), 15 bài hội thoại, 12 mẫu câu và phản xạ đệm Aizuchi.",
           statLabel: "Tiến độ",
           statValue: `${jaCount}/${totalJa} (${jaPercent}%)`,
           percent: jaPercent,
-          cta: "Học tiếng Nhật",
+          cta: "Học chunks tiếng Nhật",
           Icon: LanguagesIcon,
         },
       ],

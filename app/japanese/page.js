@@ -252,9 +252,9 @@ export default function JapanesePage() {
       <StudyModeStrip mode={viewMode} onChange={switchView} tabs={modeTabs} ariaLabel="Chế độ học tiếng Nhật" />
 
       <StudyHeroHeader
-        eyebrow="JA • 401 Chunks • 15 Hội Thoại • 12 Mẫu Câu"
-        title="400+ Chunks & Hội Thoại Tiếng Nhật"
-        subtitle="Tự học giao tiếp từ N5 đến N2: Đủ 3 sắc thái (Bạn bè, Lịch sự, Kính ngữ công sở), 15 bài hội thoại và 12 mẫu câu"
+        eyebrow="JA • 600+ Chunks • 15 Hội Thoại • 12 Mẫu Câu"
+        title="600+ Chunks & Hội Thoại Tiếng Nhật"
+        subtitle="Tự học giao tiếp từ N5 đến N2: Đủ 3 sắc thái (Bạn bè, Lịch sự, Kính ngữ công sở), quán ăn, mua sắm, tàu điện, bệnh viện và thảo luận N3-N2."
         statLabel="Tiến trình học tiếng Nhật"
         learnedCount={learnedIds.size}
         totalCount={chunks.length}

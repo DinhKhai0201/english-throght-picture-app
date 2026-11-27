@@ -43,7 +43,9 @@ export const SECTIONS = [
   { href: "/chinese", label: "600 Chunks ZH", Icon: LanguagesIcon, lang: "zh" },
 
   // Tiếng Nhật (JLPT & Giao tiếp)
-  { href: "/japanese", label: "400 Chunks JA", Icon: LanguagesIcon, lang: "ja" },
+  { href: "/jlpt-words", label: "Từ Vựng N5-N2", Icon: BookOpenIcon, lang: "ja" },
+  { href: "/jlpt-grammar", label: "JLPT Ngữ Pháp", Icon: AwardIcon, lang: "ja" },
+  { href: "/japanese", label: "600 Chunks JA", Icon: LanguagesIcon, lang: "ja" },
 ];
 
 export default function SectionNav() {

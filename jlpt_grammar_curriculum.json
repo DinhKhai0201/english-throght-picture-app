@@ -1,0 +1,4389 @@
+{
+  "title": "Giáo Trình Ngữ Pháp JLPT N5 - N2 Chuẩn Giáo Trình",
+  "subtitle": "Hệ thống ngữ pháp toàn diện 176 cấu trúc chia theo bài học Minna no Nihongo & Soumatome với công thức kết nối, giải thích logic dễ hiểu và ví dụ thực tế",
+  "totalLevels": 4,
+  "totalCards": 176,
+  "levels": [
+    {
+      "id": "n5",
+      "levelName": "N5",
+      "textbook": "Minna no Nihongo I (Bài 1 - 25)",
+      "description": "Nền tảng ngữ pháp sơ cấp: câu khẳng định/phủ định, chỉ định từ, trợ từ cốt lõi, tính từ đuôi い/な, thể て, thể ない, thể た, yêu cầu và điều kiện sơ cấp.",
+      "totalLessons": 10,
+      "totalCards": 40,
+      "grammarLessons": [
+        {
+          "lessonId": 1,
+          "title": "Bài 1: Cấu trúc khẳng định, phủ định & Trợ từ cơ bản",
+          "description": "Các mẫu câu nền tảng bài 1-5 Minna no Nihongo",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g1-1",
+              "title": "～は～です",
+              "romaji": "~ wa ~ desu",
+              "meaning": "~ là ~ (Khẳng định lịch sự)",
+              "formula": "N1 + は + N2 + です",
+              "formula_tokens": [
+                "N1",
+                "は",
+                "N2",
+                "です"
+              ],
+              "explanation": "Dùng để giới thiệu tên, quốc tịch, nghề nghiệp, thuộc tính của chủ ngữ N1. 'は' phát âm là 'wa'.",
+              "level": "N5",
+              "lessonId": 1,
+              "lessonTitle": "Bài 1: Cấu trúc khẳng định, phủ định & Trợ từ cơ bản",
+              "examples": [
+                {
+                  "ja": "私はベトナム人です。",
+                  "kana": "わたしはベトナムじんです。",
+                  "vi": "Tôi là người Việt Nam."
+                },
+                {
+                  "ja": "山田さんは会社のエンジニアです。",
+                  "kana": "やまださんはかいしゃのエンジニアです。",
+                  "vi": "Anh Yamada là kỹ sư của công ty."
+                }
+              ]
+            },
+            {
+              "id": "n5-g1-2",
+              "title": "～は～じゃ／ではありません",
+              "romaji": "~ wa ~ ja / dewa arimasen",
+              "meaning": "~ không phải là ~ (Phủ định lịch sự)",
+              "formula": "N1 + は + N2 + ではありません",
+              "formula_tokens": [
+                "N1",
+                "は",
+                "N2",
+                "ではありません"
+              ],
+              "explanation": "Dạng phủ định của 'です'. Trong văn nói thân mật hơn thường dùng 'じゃありません', văn viết dùng 'ではありません'.",
+              "level": "N5",
+              "lessonId": 1,
+              "lessonTitle": "Bài 1: Cấu trúc khẳng định, phủ định & Trợ từ cơ bản",
+              "examples": [
+                {
+                  "ja": "私は学生ではありません。会社員です。",
+                  "kana": "わたしはがくせいではありません。かいしゃいんです。",
+                  "vi": "Tôi không phải học sinh. Tôi là nhân viên công ty."
+                }
+              ]
+            },
+            {
+              "id": "n5-g1-3",
+              "title": "～は～ですか",
+              "romaji": "~ wa ~ desu ka",
+              "meaning": "~ có phải là ~ không? (Câu hỏi nghi vấn)",
+              "formula": "N1 + は + N2 + ですか",
+              "formula_tokens": [
+                "N1",
+                "は",
+                "N2",
+                "ですか"
+              ],
+              "explanation": "Thêm trợ từ nghi vấn 'か' vào cuối câu để tạo câu hỏi Yes/No hoặc câu hỏi có từ để hỏi.",
+              "level": "N5",
+              "lessonId": 1,
+              "lessonTitle": "Bài 1: Cấu trúc khẳng định, phủ định & Trợ từ cơ bản",
+              "examples": [
+                {
+                  "ja": "あの方はどなたですか。",
+                  "kana": "あのかたはどなたですか。",
+                  "vi": "Vị kia là ai vậy ạ?"
+                },
+                {
+                  "ja": "田中さんは日本人ですか。― はい、そうです。",
+                  "kana": "たなかさんはにほんじんですか。― はい、そうです。",
+                  "vi": "Anh Tanaka là người Nhật phải không? ― Vâng, đúng vậy."
+                }
+              ]
+            },
+            {
+              "id": "n5-g1-4",
+              "title": "N1 も N2",
+              "romaji": "N1 mo N2",
+              "meaning": "N1 cũng là N2 (Trợ từ 'cũng')",
+              "formula": "N1 + も + N2 + です",
+              "formula_tokens": [
+                "N1",
+                "も",
+                "N2",
+                "です"
+              ],
+              "explanation": "Thay thế trợ từ 'は' bằng 'も' khi muốn diễn tả sự tương đồng với đối tượng được nhắc trước đó.",
+              "level": "N5",
+              "lessonId": 1,
+              "lessonTitle": "Bài 1: Cấu trúc khẳng định, phủ định & Trợ từ cơ bản",
+              "examples": [
+                {
+                  "ja": "私もベトナムから来ました。",
+                  "kana": "わたしもベトナムからきました。",
+                  "vi": "Tôi cũng đến từ Việt Nam."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 2,
+          "title": "Bài 2: Chỉ định từ & Sở hữu (これ・それ・あれ・の)",
+          "description": "Chỉ định đồ vật, vị trí và mối quan hệ sở hữu",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g2-1",
+              "title": "これ／それ／あれ は N です",
+              "romaji": "kore / sore / are wa N desu",
+              "meaning": "Cái này / cái đó / cái kia là N",
+              "formula": "これ / それ / あれ + は + N + です",
+              "formula_tokens": [
+                "これ / それ / あれ",
+                "は",
+                "N",
+                "です"
+              ],
+              "explanation": "これ: gần người nói; それ: gần người nghe; あれ: xa cả hai người. どれ: cái nào (nghi vấn từ).",
+              "level": "N5",
+              "lessonId": 2,
+              "lessonTitle": "Bài 2: Chỉ định từ & Sở hữu (これ・それ・あれ・の)",
+              "examples": [
+                {
+                  "ja": "これは私の日本語の教科書です。",
+                  "kana": "これはわたしのにほんごのきょうかしょです。",
+                  "vi": "Đây là cuốn sách giáo khoa tiếng Nhật của tôi."
+                }
+              ]
+            },
+            {
+              "id": "n5-g2-2",
+              "title": "この／その／あの ＋ N",
+              "romaji": "kono / sono / ano + N",
+              "meaning": "N này / N đó / N kia",
+              "formula": "この / その / あの + ＋ + N",
+              "formula_tokens": [
+                "この / その / あの",
+                "＋",
+                "N"
+              ],
+              "explanation": "Chỉ định từ bổ nghĩa trực tiếp cho danh từ đứng ngay sau nó.",
+              "level": "N5",
+              "lessonId": 2,
+              "lessonTitle": "Bài 2: Chỉ định từ & Sở hữu (これ・それ・あれ・の)",
+              "examples": [
+                {
+                  "ja": "この辞書はとても分かりやすいです。",
+                  "kana": "このじしょはとてもわかりやすいです。",
+                  "vi": "Cuốn từ điển này rất dễ hiểu."
+                }
+              ]
+            },
+            {
+              "id": "n5-g2-3",
+              "title": "N1 の N2",
+              "romaji": "N1 no N2",
+              "meaning": "N2 của N1 / N2 về chủ đề N1",
+              "formula": "N1 + の + N2",
+              "formula_tokens": [
+                "N1",
+                "の",
+                "N2"
+              ],
+              "explanation": "Trợ từ 'の' biểu thị sở hữu, nguồn gốc, xuất xứ hoặc phạm trù bổ nghĩa cho danh từ chính N2.",
+              "level": "N5",
+              "lessonId": 2,
+              "lessonTitle": "Bài 2: Chỉ định từ & Sở hữu (これ・それ・あれ・の)",
+              "examples": [
+                {
+                  "ja": "これは日本の自動車です。",
+                  "kana": "これはにほんのじどうしゃです。",
+                  "vi": "Đây là ô tô của Nhật Bản."
+                }
+              ]
+            },
+            {
+              "id": "n5-g2-4",
+              "title": "ここ／そこ／あそこ は N です",
+              "romaji": "koko / soko / asoko wa N desu",
+              "meaning": "Chỗ này / Chỗ đó / Chỗ kia là N",
+              "formula": "ここ / そこ / あそこ + は + N(địa điểm) + です",
+              "formula_tokens": [
+                "ここ / そこ / あそこ",
+                "は",
+                "N(địa điểm)",
+                "です"
+              ],
+              "explanation": "Chỉ định từ chỉ vị trí nơi chốn. Dạng lịch sự tương ứng là こちら / そちら / あちら.",
+              "level": "N5",
+              "lessonId": 2,
+              "lessonTitle": "Bài 2: Chỉ định từ & Sở hữu (これ・それ・あれ・の)",
+              "examples": [
+                {
+                  "ja": "事務所はあそこです。エレベーターの隣です。",
+                  "kana": "じむしょはあそこです。エレベーターのとなりです。",
+                  "vi": "Văn phòng ở đằng kia. Cạnh thang máy."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 3,
+          "title": "Bài 3: Động từ thời gian, chuyển động & Trợ từ (へ・で・に)",
+          "description": "Diễn đạt hành động đi lại, thời gian và phương tiện",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g3-1",
+              "title": "V-ます ／ V-ません ／ V-ました",
+              "romaji": "V-masu / V-masen / V-mashita",
+              "meaning": "Làm / Không làm / Đã làm V (Thể lịch sự)",
+              "formula": "V-thân từ + ます / ません / ました / ませんでした",
+              "formula_tokens": [
+                "V-thân từ",
+                "ます / ません / ました / ませんでした"
+              ],
+              "explanation": "Động từ chia đuôi lịch sự thể hiện thì hiện tại/tương lai (ます/ません) và quá khứ (ました/ませんでした).",
+              "level": "N5",
+              "lessonId": 3,
+              "lessonTitle": "Bài 3: Động từ thời gian, chuyển động & Trợ từ (へ・で・に)",
+              "examples": [
+                {
+                  "ja": "毎朝6時に起きて、ジョギングをします。",
+                  "kana": "まいあさろくじにおきて、ジョギングをします。",
+                  "vi": "Mỗi sáng tôi thức dậy lúc 6 giờ và chạy bộ."
+                }
+              ]
+            },
+            {
+              "id": "n5-g3-2",
+              "title": "N(địa điểm) へ 行きます／来ます／帰ります",
+              "romaji": "N(place) e ikimasu / kimasu / kaerimasu",
+              "meaning": "Đi / Đến / Về địa điểm N",
+              "formula": "N(địa điểm) + へ + 行きます / 来ます / 帰ります",
+              "formula_tokens": [
+                "N(địa điểm)",
+                "へ",
+                "行きます / 来ます / 帰ります"
+              ],
+              "explanation": "Trợ từ 'へ' (đọc là 'e') chỉ phương hướng chuyển động của hành vi.",
+              "level": "N5",
+              "lessonId": 3,
+              "lessonTitle": "Bài 3: Động từ thời gian, chuyển động & Trợ từ (へ・で・に)",
+              "examples": [
+                {
+                  "ja": "来週の日曜日に京都へ行きます。",
+                  "kana": "らいしゅうのにちようびにきょうとへいきます。",
+                  "vi": "Chủ nhật tuần tới tôi sẽ đi Kyoto."
+                }
+              ]
+            },
+            {
+              "id": "n5-g3-3",
+              "title": "N(phương tiện) で 行きます",
+              "romaji": "N(vehicle) de ikimasu",
+              "meaning": "Đi bằng phương tiện N",
+              "formula": "N(phương tiện) + で + 行きます",
+              "formula_tokens": [
+                "N(phương tiện)",
+                "で",
+                "行きます"
+              ],
+              "explanation": "Trợ từ 'で' chỉ phương tiện, công cụ hoặc cách thức tiến hành hành động. Nếu đi bộ dùng '歩いて (aruite)' không kèm で.",
+              "level": "N5",
+              "lessonId": 3,
+              "lessonTitle": "Bài 3: Động từ thời gian, chuyển động & Trợ từ (へ・で・に)",
+              "examples": [
+                {
+                  "ja": "新幹線で東京から大阪まで行きました。",
+                  "kana": "しんかんせんでとうきょうからおおさかまでいきました。",
+                  "vi": "Tôi đã đi từ Tokyo đến Osaka bằng tàu siêu tốc Shinkansen."
+                }
+              ]
+            },
+            {
+              "id": "n5-g3-4",
+              "title": "N(người) と V-ます",
+              "romaji": "N(person) to V-masu",
+              "meaning": "Làm V cùng với người N",
+              "formula": "N(người) + と + V-ます",
+              "formula_tokens": [
+                "N(người)",
+                "と",
+                "V-ます"
+              ],
+              "explanation": "Trợ từ 'と' biểu thị đối tượng cùng tham gia hành động. Làm một mình dùng '一人で (hitori de)'.",
+              "level": "N5",
+              "lessonId": 3,
+              "lessonTitle": "Bài 3: Động từ thời gian, chuyển động & Trợ từ (へ・で・に)",
+              "examples": [
+                {
+                  "ja": "家族と一緒に美味しい日本料理を食べました。",
+                  "kana": "かぞくといっしょにおいしいにほんりょうりをたべました。",
+                  "vi": "Tôi đã ăn món Nhật ngon cùng với gia đình."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 4,
+          "title": "Bài 4: Tác động hành động & Vị trí nơi chốn (を・で・に)",
+          "description": "Tân ngữ trực tiếp, nơi diễn ra hành động và thời điểm cụ thể",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g4-1",
+              "title": "N を V-ます",
+              "romaji": "N o V-masu",
+              "meaning": "Làm hành động V tác động lên tân ngữ N",
+              "formula": "N + を + V-ngoại động từ",
+              "formula_tokens": [
+                "N",
+                "を",
+                "V-ngoại động từ"
+              ],
+              "explanation": "Trợ từ 'を' (phát âm là 'o') chỉ tân ngữ trực tiếp chịu sự tác động của ngoại động từ.",
+              "level": "N5",
+              "lessonId": 4,
+              "lessonTitle": "Bài 4: Tác động hành động & Vị trí nơi chốn (を・で・に)",
+              "examples": [
+                {
+                  "ja": "毎晩寝る前に本を読みます。",
+                  "kana": "まいばんねるまえにほんをよみます。",
+                  "vi": "Mỗi tối trước khi ngủ tôi đều đọc sách."
+                }
+              ]
+            },
+            {
+              "id": "n5-g4-2",
+              "title": "N(địa điểm) で V-ます",
+              "romaji": "N(place) de V-masu",
+              "meaning": "Thực hiện hành động V tại địa điểm N",
+              "formula": "N(địa điểm) + で + V(hành động)",
+              "formula_tokens": [
+                "N(địa điểm)",
+                "で",
+                "V(hành động)"
+              ],
+              "explanation": "Trợ từ 'で' chỉ nơi chốn diễn ra một hành động cụ thể (khác với 'に' chỉ nơi tồn tại).",
+              "level": "N5",
+              "lessonId": 4,
+              "lessonTitle": "Bài 4: Tác động hành động & Vị trí nơi chốn (を・で・に)",
+              "examples": [
+                {
+                  "ja": "図書館で静かに試験の勉強をします。",
+                  "kana": "としょかんでしずかにしけんのべんきょうをします。",
+                  "vi": "Tôi học ôn thi yên tĩnh tại thư viện."
+                }
+              ]
+            },
+            {
+              "id": "n5-g4-3",
+              "title": "V-ませんか ／ V-ましょう",
+              "romaji": "V-masen ka / V-mashou",
+              "meaning": "Cùng làm V nhé? (Rủ rê) / Cùng làm V nào! (Đề nghị)",
+              "formula": "V-thân từ + ませんか / ましょう",
+              "formula_tokens": [
+                "V-thân từ",
+                "ませんか / ましょう"
+              ],
+              "explanation": "'～ませんか' dùng để rủ rê lịch sự hỏi ý đối phương. '～ましょう' dùng khi đồng ý lời rủ hoặc chủ động đề xuất.",
+              "level": "N5",
+              "lessonId": 4,
+              "lessonTitle": "Bài 4: Tác động hành động & Vị trí nơi chốn (を・で・に)",
+              "examples": [
+                {
+                  "ja": "ちょっとお茶でも飲みませんか。― ええ、飲みましょう。",
+                  "kana": "ちょっとおちゃでものみませんか。― ええ、のみましょう。",
+                  "vi": "Uống chút trà nhé? ― Vâng, cùng uống nào."
+                }
+              ]
+            },
+            {
+              "id": "n5-g4-4",
+              "title": "N(thời gian) に V-ます",
+              "romaji": "N(time) ni V-masu",
+              "meaning": "Làm V vào lúc N (thời điểm cụ thể có con số)",
+              "formula": "N(thời điểm con số) + に + V-ます",
+              "formula_tokens": [
+                "N(thời điểm con số)",
+                "に",
+                "V-ます"
+              ],
+              "explanation": "Đi sau mốc thời gian có con số cụ thể (giờ, ngày, tháng, năm). Các từ như 今日, 明日, 毎朝 thì không dùng に.",
+              "level": "N5",
+              "lessonId": 4,
+              "lessonTitle": "Bài 4: Tác động hành động & Vị trí nơi chốn (を・で・に)",
+              "examples": [
+                {
+                  "ja": "明日の朝7時半に駅前で会いましょう。",
+                  "kana": "あすのあさしちじはんにおえきまえであいましょう。",
+                  "vi": "Sáng mai lúc 7 giờ rưỡi hãy gặp nhau trước ga nhé."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 5,
+          "title": "Bài 5: Tính từ đuôi い & Tính từ đuôi な",
+          "description": "Miêu tả tính chất, trạng thái, bổ nghĩa danh từ và nối câu",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g5-1",
+              "title": "Tính từ đuôi い (Khẳng định, phủ định, quá khứ)",
+              "romaji": "i-adjective conjugation",
+              "meaning": "Chia tính từ đuôi い",
+              "formula": "～い + ～くない + ～かった + ～くなかった",
+              "formula_tokens": [
+                "～い",
+                "～くない",
+                "～かった",
+                "～くなかった"
+              ],
+              "explanation": "Hiện tại khẳng định giữ い (寒い); phủ định đổi い thành くない (寒くない); quá khứ thành かった (寒かった); phủ định quá khứ thành くなかった (寒くなかった). Lưu ý: いい → よくない / よかった.",
+              "level": "N5",
+              "lessonId": 5,
+              "lessonTitle": "Bài 5: Tính từ đuôi い & Tính từ đuôi な",
+              "examples": [
+                {
+                  "ja": "昨日の富士山は天気が良くて、とても美しかったです。",
+                  "kana": "きのうのふじさんはてんきがよくて、とてもうつくしかったです。",
+                  "vi": "Hôm qua núi Phú Sĩ thời tiết đẹp và vô cùng hùng vĩ."
+                }
+              ]
+            },
+            {
+              "id": "n5-g5-2",
+              "title": "Tính từ đuôi な (Khẳng định, phủ định, quá khứ)",
+              "romaji": "na-adjective conjugation",
+              "meaning": "Chia tính từ đuôi な",
+              "formula": "～です + ～じゃありません + ～でした + ～じゃありませんでした",
+              "formula_tokens": [
+                "～です",
+                "～じゃありません",
+                "～でした",
+                "～じゃありませんでした"
+              ],
+              "explanation": "Khi đứng cuối câu tính từ đuôi な chia giống hệt danh từ. Khi bổ nghĩa danh từ thì bắt buộc thêm な (親切な人).",
+              "level": "N5",
+              "lessonId": 5,
+              "lessonTitle": "Bài 5: Tính từ đuôi い & Tính từ đuôi な",
+              "examples": [
+                {
+                  "ja": "この町は夜も静かで、とても住みやすいです。",
+                  "kana": "このまちはよるもしずかで、とてもすみやすいです。",
+                  "vi": "Thị trấn này ban đêm cũng yên tĩnh, rất dễ sống."
+                }
+              ]
+            },
+            {
+              "id": "n5-g5-3",
+              "title": "N1 は N2 より ～です",
+              "romaji": "N1 wa N2 yori ~ desu",
+              "meaning": "N1 thì tính chất ~ hơn N2 (So sánh hơn)",
+              "formula": "N1 + は + N2 + より + Tính từ + です",
+              "formula_tokens": [
+                "N1",
+                "は",
+                "N2",
+                "より",
+                "Tính từ",
+                "です"
+              ],
+              "explanation": "N1 là chủ thể mang tính chất vượt trội hơn đối tượng so sánh N2.",
+              "level": "N5",
+              "lessonId": 5,
+              "lessonTitle": "Bài 5: Tính từ đuôi い & Tính từ đuôi な",
+              "examples": [
+                {
+                  "ja": "飛行機は新幹線より速いです。",
+                  "kana": "ひこうきはしんかんせんよりはやいです。",
+                  "vi": "Máy bay thì nhanh hơn tàu Shinkansen."
+                }
+              ]
+            },
+            {
+              "id": "n5-g5-4",
+              "title": "N の中で 何／どこ／だれ が一番 ～ですか",
+              "romaji": "N no naka de nani / doko / dare ga ichiban ~ desu ka",
+              "meaning": "Trong số N thì cái gì / ở đâu / ai là ~ nhất? (So sánh nhất)",
+              "formula": "N(phạm vi) + の中で + Nghi vấn từ + が + 一番 + Tính từ + ですか",
+              "formula_tokens": [
+                "N(phạm vi)",
+                "の中で",
+                "Nghi vấn từ",
+                "が",
+                "一番",
+                "Tính từ",
+                "ですか"
+              ],
+              "explanation": "Dùng '一番 (ichiban)' để diễn tả mức độ cao nhất trong một nhóm đối tượng.",
+              "level": "N5",
+              "lessonId": 5,
+              "lessonTitle": "Bài 5: Tính từ đuôi い & Tính từ đuôi な",
+              "examples": [
+                {
+                  "ja": "1年の中で春が一番好きです。桜が綺麗ですから。",
+                  "kana": "いちねんのなかではるがいちばんすきです。さくらがきれいですから。",
+                  "vi": "Trong 1 năm tôi thích mùa xuân nhất. Vì hoa anh đào rất đẹp."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 6,
+          "title": "Bài 6: Tồn tại & Sở hữu (あります・います)",
+          "description": "Diễn đạt sự tồn tại của người, động vật và đồ vật",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g6-1",
+              "title": "N(địa điểm) に N(vật) が あります",
+              "romaji": "N(place) ni N(thing) ga arimasu",
+              "meaning": "Ở địa điểm N có đồ vật N (Vật vô tri / Cây cối)",
+              "formula": "N(địa điểm) + に + N(vật) + が + あります",
+              "formula_tokens": [
+                "N(địa điểm)",
+                "に",
+                "N(vật)",
+                "が",
+                "あります"
+              ],
+              "explanation": "Dùng 'あります' cho đồ vật vô tri vô giác, thực vật hoặc sự kiện, lịch trình.",
+              "level": "N5",
+              "lessonId": 6,
+              "lessonTitle": "Bài 6: Tồn tại & Sở hữu (あります・います)",
+              "examples": [
+                {
+                  "ja": "机の上にパソコンと日本語の辞書があります。",
+                  "kana": "つくえのうえにパソコンとにほんごのじしょがあります。",
+                  "vi": "Trên bàn có máy tính và cuốn từ điển tiếng Nhật."
+                }
+              ]
+            },
+            {
+              "id": "n5-g6-2",
+              "title": "N(địa điểm) に N(người/động vật) が います",
+              "romaji": "N(place) ni N(person/animal) ga imasu",
+              "meaning": "Ở địa điểm N có người / động vật N",
+              "formula": "N(địa điểm) + に + N(người/động vật) + が + います",
+              "formula_tokens": [
+                "N(địa điểm)",
+                "に",
+                "N(người/động vật)",
+                "が",
+                "います"
+              ],
+              "explanation": "Dùng 'います' cho người và động vật có thể tự chuyển động.",
+              "level": "N5",
+              "lessonId": 6,
+              "lessonTitle": "Bài 6: Tồn tại & Sở hữu (あります・います)",
+              "examples": [
+                {
+                  "ja": "庭に可愛い白い猫が2匹います。",
+                  "kana": "にわにかわいいしろいねこがにひきいます。",
+                  "vi": "Ngoài sân có 2 chú mèo trắng rất dễ thương."
+                }
+              ]
+            },
+            {
+              "id": "n5-g6-3",
+              "title": "N(vật/người) は N(địa điểm) に あります／います",
+              "romaji": "N(thing/person) wa N(place) ni arimasu / imasu",
+              "meaning": "N(chủ đề) thì đang ở địa điểm N",
+              "formula": "N(vật/người) + は + N(địa điểm) + に + あります / います",
+              "formula_tokens": [
+                "N(vật/người)",
+                "は",
+                "N(địa điểm)",
+                "に",
+                "あります / います"
+              ],
+              "explanation": "Khi muốn nhấn mạnh vị trí của một chủ đề đã biết trước đó.",
+              "level": "N5",
+              "lessonId": 6,
+              "lessonTitle": "Bài 6: Tồn tại & Sở hữu (あります・います)",
+              "examples": [
+                {
+                  "ja": "山田先生は今職員室にいらっしゃいます／います。",
+                  "kana": "やまだせんせいはいましょくいんしつにいます。",
+                  "vi": "Thầy Yamada hiện đang ở trong phòng giáo viên."
+                }
+              ]
+            },
+            {
+              "id": "n5-g6-4",
+              "title": "Số đếm & Lượng từ (つ・人・台・枚・本・杯)",
+              "romaji": "Counters and Quantifiers",
+              "meaning": "Vị trí đặt lượng từ số đếm trong câu",
+              "formula": "N + を + Số lượng + V-ます",
+              "formula_tokens": [
+                "N",
+                "を",
+                "Số lượng",
+                "V-ます"
+              ],
+              "explanation": "Lượng từ số đếm thường đứng ngay trước động từ hoặc ngay sau trợ từ を/が.",
+              "level": "N5",
+              "lessonId": 6,
+              "lessonTitle": "Bài 6: Tồn tại & Sở hữu (あります・います)",
+              "examples": [
+                {
+                  "ja": "コンビニでリンゴを3つとビールを2本買いました。",
+                  "kana": "コンビニでリンゴをみっつとビールをにほんかいました。",
+                  "vi": "Tôi đã mua 3 quả táo và 2 lon bia ở cửa hàng tiện lợi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 7,
+          "title": "Bài 7: Thể て (Te-form) & Yêu cầu lịch sự (～てください)",
+          "description": "Quy tắc chia thể て và các mẫu câu ứng dụng cơ bản",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g7-1",
+              "title": "Cách chia Thể て (V-て)",
+              "romaji": "Te-form Conjugation",
+              "meaning": "Quy tắc chuyển động từ sang thể て",
+              "formula": "Nhóm 1: いちり→って / みびに→んで / き→いて / ぎ→いで + Nhóm 2: bỏ ます + て + Nhóm 3: して / きて",
+              "formula_tokens": [
+                "Nhóm 1: いちり→って / みびに→んで / き→いて / ぎ→いで",
+                "Nhóm 2: bỏ ます + て",
+                "Nhóm 3: して / きて"
+              ],
+              "explanation": "Thể て là thể biến đổi quan trọng nhất của sơ cấp, dùng để nối các hành động liên tiếp hoặc kết hợp với trợ động từ.",
+              "level": "N5",
+              "lessonId": 7,
+              "lessonTitle": "Bài 7: Thể て (Te-form) & Yêu cầu lịch sự (～てください)",
+              "examples": [
+                {
+                  "ja": "朝起きて、顔を洗って、朝ご飯を食べました。",
+                  "kana": "あさおきて、かおをあらって、あさごはんをたべました。",
+                  "vi": "Sáng thức dậy, rửa mặt rồi ăn sáng."
+                }
+              ]
+            },
+            {
+              "id": "n5-g7-2",
+              "title": "V-てください",
+              "romaji": "V-te kudasai",
+              "meaning": "Xin vui lòng làm V (Yêu cầu / Nhờ vả lịch sự)",
+              "formula": "V-て + ください",
+              "formula_tokens": [
+                "V-て",
+                "ください"
+              ],
+              "explanation": "Dùng để nhờ vả, yêu cầu người khác làm gì một cách lịch sự.",
+              "level": "N5",
+              "lessonId": 7,
+              "lessonTitle": "Bài 7: Thể て (Te-form) & Yêu cầu lịch sự (～てください)",
+              "examples": [
+                {
+                  "ja": "すみませんが、名前と電話番号をここに書いてください。",
+                  "kana": "すみませんが、なまえとでんわばんごうをここにかいてください。",
+                  "vi": "Xin lỗi, xin vui lòng viết tên và số điện thoại vào đây."
+                }
+              ]
+            },
+            {
+              "id": "n5-g7-3",
+              "title": "V-ています (Hành động đang diễn ra)",
+              "romaji": "V-te imasu",
+              "meaning": "Đang làm V (Thì hiện tại tiếp diễn)",
+              "formula": "V-て + います",
+              "formula_tokens": [
+                "V-て",
+                "います"
+              ],
+              "explanation": "Biểu thị hành động đang diễn ra tại thời điểm nói.",
+              "level": "N5",
+              "lessonId": 7,
+              "lessonTitle": "Bài 7: Thể て (Te-form) & Yêu cầu lịch sự (～てください)",
+              "examples": [
+                {
+                  "ja": "今、日本語の文法を熱心に勉強しています。",
+                  "kana": "いま、にほんごのぶんぽうをねっしんにべんきょうしています。",
+                  "vi": "Bây giờ tôi đang chăm chỉ học ngữ pháp tiếng Nhật."
+                }
+              ]
+            },
+            {
+              "id": "n5-g7-4",
+              "title": "V-ましょうか",
+              "romaji": "V-mashou ka",
+              "meaning": "Để tôi làm V giúp bạn nhé? (Đề nghị giúp đỡ)",
+              "formula": "V-thân từ + ましょうか",
+              "formula_tokens": [
+                "V-thân từ",
+                "ましょうか"
+              ],
+              "explanation": "Người nói chủ động đề nghị giúp đối phương một việc gì đó.",
+              "level": "N5",
+              "lessonId": 7,
+              "lessonTitle": "Bài 7: Thể て (Te-form) & Yêu cầu lịch sự (～てください)",
+              "examples": [
+                {
+                  "ja": "荷物が重そうですね。手伝いましょうか。",
+                  "kana": "にもつがおもそうですね。てつだいましょうか。",
+                  "vi": "Hành lý trông nặng quá nhỉ. Để tôi giúp bạn một tay nhé?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 8,
+          "title": "Bài 8: Cho phép & Cấm đoán (～てもいい・～てはいけない)",
+          "description": "Biểu đạt xin phép được làm và nghiêm cấm hành vi",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g8-1",
+              "title": "V-てもいいです(か)",
+              "romaji": "V-te mo ii desu (ka)",
+              "meaning": "Được phép làm V / Tôi làm V có được không?",
+              "formula": "V-て + もいいです(か)",
+              "formula_tokens": [
+                "V-て",
+                "もいいです(か)"
+              ],
+              "explanation": "Dùng để cho phép hoặc xin phép người khác thực hiện một hành động.",
+              "level": "N5",
+              "lessonId": 8,
+              "lessonTitle": "Bài 8: Cho phép & Cấm đoán (～てもいい・～てはいけない)",
+              "examples": [
+                {
+                  "ja": "ここで写真を撮ってもいいですか。― はい、どうぞ。",
+                  "kana": "ここでしゃしんをとってもいいですか。― はい、どうぞ。",
+                  "vi": "Tôi chụp ảnh ở đây có được không? ― Vâng, xin mời."
+                }
+              ]
+            },
+            {
+              "id": "n5-g8-2",
+              "title": "V-てはいけません",
+              "romaji": "V-te wa ikemasen",
+              "meaning": "Không được làm V (Cấm đoán lịch sự)",
+              "formula": "V-て + はいけません",
+              "formula_tokens": [
+                "V-て",
+                "はいけません"
+              ],
+              "explanation": "Dùng để cấm chỉ đối phương thực hiện hành động (theo quy định hoặc luật lệ).",
+              "level": "N5",
+              "lessonId": 8,
+              "lessonTitle": "Bài 8: Cho phép & Cấm đoán (～てもいい・～てはいけない)",
+              "examples": [
+                {
+                  "ja": "美術館の中で大声で話してはいけません。",
+                  "kana": "びじゅつかんのなかでおおごえではなしてはいけません。",
+                  "vi": "Không được nói lớn tiếng trong bảo tàng mỹ thuật."
+                }
+              ]
+            },
+            {
+              "id": "n5-g8-3",
+              "title": "V-ています (Trạng thái kết quả / Nghề nghiệp / Hôn nhân)",
+              "romaji": "V-te imasu (Resulting state)",
+              "meaning": "Đang trong trạng thái V (Kết quả còn lưu lại)",
+              "formula": "V-tự động từ + ています",
+              "formula_tokens": [
+                "V-tự động từ",
+                "ています"
+              ],
+              "explanation": "Diễn tả trạng thái kết quả của hành động vẫn đang duy trì: 結婚しています (đã kết hôn), 知っています (biết), 住んでいます (sống ở).",
+              "level": "N5",
+              "lessonId": 8,
+              "lessonTitle": "Bài 8: Cho phép & Cấm đoán (～てもいい・～てはいけない)",
+              "examples": [
+                {
+                  "ja": "私は東京の新宿に住んでいます。",
+                  "kana": "わたしはとうきょうのしんじゅくにすんでいます。",
+                  "vi": "Tôi đang sinh sống ở Shinjuku, Tokyo."
+                }
+              ]
+            },
+            {
+              "id": "n5-g8-4",
+              "title": "V-てから ～",
+              "romaji": "V-te kara ~",
+              "meaning": "Sau khi làm V1 thì làm V2",
+              "formula": "V1-て + から + V2",
+              "formula_tokens": [
+                "V1-て",
+                "から",
+                "V2"
+              ],
+              "explanation": "Nhấn mạnh hành động V2 xảy ra ngay sau khi hành động V1 đã hoàn tất dứt điểm.",
+              "level": "N5",
+              "lessonId": 8,
+              "lessonTitle": "Bài 8: Cho phép & Cấm đoán (～てもいい・～てはいけない)",
+              "examples": [
+                {
+                  "ja": "手をしっかり洗ってから、食事をしましょう。",
+                  "kana": "てをしっかりあらってから、しょくじをしましょう。",
+                  "vi": "Sau khi rửa tay thật sạch rồi hãy ăn cơm nào."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 9,
+          "title": "Bài 9: Thể ない (Nai-form) & Bắt buộc / Không cần thiết",
+          "description": "Các cấu trúc phủ định, khuyên can và nghĩa vụ sơ cấp",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g9-1",
+              "title": "V-ないでください",
+              "romaji": "V-naide kudasai",
+              "meaning": "Xin đừng làm V (Khuyên ngăn lịch sự)",
+              "formula": "V-ない + でください",
+              "formula_tokens": [
+                "V-ない",
+                "でください"
+              ],
+              "explanation": "Dùng khi yêu cầu hoặc khuyên ai đó đừng thực hiện một hành động nào đó.",
+              "level": "N5",
+              "lessonId": 9,
+              "lessonTitle": "Bài 9: Thể ない (Nai-form) & Bắt buộc / Không cần thiết",
+              "examples": [
+                {
+                  "ja": "ここは駐車禁止です。車を止めないでください。",
+                  "kana": "ここはちゅうしゃきんしです。くるまをとめないでください。",
+                  "vi": "Ở đây cấm đỗ xe. Xin đừng đỗ xe lại."
+                }
+              ]
+            },
+            {
+              "id": "n5-g9-2",
+              "title": "V-なければなりません",
+              "romaji": "V-nakereba narimasen",
+              "meaning": "Phải làm V (Nghĩa vụ / Bắt buộc)",
+              "formula": "V-ない(bỏ い) + ＋ + ければなりません",
+              "formula_tokens": [
+                "V-ない(bỏ い)",
+                "＋",
+                "ければなりません"
+              ],
+              "explanation": "Diễn tả hành động bắt buộc phải làm theo quy định hoặc bổn phận.",
+              "level": "N5",
+              "lessonId": 9,
+              "lessonTitle": "Bài 9: Thể ない (Nai-form) & Bắt buộc / Không cần thiết",
+              "examples": [
+                {
+                  "ja": "風邪を引いたので、今日は早く病院へ行かなければなりません。",
+                  "kana": "かぜをひいたので、きょうははやくびょういんへいかなければなりません。",
+                  "vi": "Vì bị cảm nên hôm nay tôi phải đi khám bệnh sớm."
+                }
+              ]
+            },
+            {
+              "id": "n5-g9-3",
+              "title": "V-なくてもいいです",
+              "romaji": "V-nakute mo ii desu",
+              "meaning": "Không làm V cũng được (Không cần thiết)",
+              "formula": "V-ない(bỏ い) + ＋ + くてもいいです",
+              "formula_tokens": [
+                "V-ない(bỏ い)",
+                "＋",
+                "くてもいいです"
+              ],
+              "explanation": "Biểu thị sự không bắt buộc, người nghe không cần thực hiện hành động đó.",
+              "level": "N5",
+              "lessonId": 9,
+              "lessonTitle": "Bài 9: Thể ない (Nai-form) & Bắt buộc / Không cần thiết",
+              "examples": [
+                {
+                  "ja": "明日は祝日ですから、学校へ来なくてもいいですよ。",
+                  "kana": "あすはしゅくじつですから、がっこうへこなくてもいいですよ。",
+                  "vi": "Mai là ngày lễ nên không cần đến trường cũng được nhé."
+                }
+              ]
+            },
+            {
+              "id": "n5-g9-4",
+              "title": "V-ることができます",
+              "romaji": "V-ru koto ga dekimasu",
+              "meaning": "Có thể làm V (Khả năng sơ cấp)",
+              "formula": "V-thể từ điển(る) + ことが + できます",
+              "formula_tokens": [
+                "V-thể từ điển(る)",
+                "ことが",
+                "できます"
+              ],
+              "explanation": "Biểu thị năng lực của bản thân hoặc khả năng được phép làm gì tại một địa điểm.",
+              "level": "N5",
+              "lessonId": 9,
+              "lessonTitle": "Bài 9: Thể ない (Nai-form) & Bắt buộc / Không cần thiết",
+              "examples": [
+                {
+                  "ja": "私は漢字を500文字以上書くことができます。",
+                  "kana": "わたしはかんじをごひゃくもじいじょうかくことができます。",
+                  "vi": "Tôi có thể viết được hơn 500 chữ Hán tự."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 10,
+          "title": "Bài 10: Thể た (Ta-form), Trải nghiệm & Liệt kê hành động",
+          "description": "Các cấu trúc quá khứ, thói quen và kinh nghiệm đã từng",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n5-g10-1",
+              "title": "V-たことがあります",
+              "romaji": "V-ta koto ga arimasu",
+              "meaning": "Đã từng làm V (Kinh nghiệm / Trải nghiệm trong quá khứ)",
+              "formula": "V-た + ことが + あります",
+              "formula_tokens": [
+                "V-た",
+                "ことが",
+                "あります"
+              ],
+              "explanation": "Dùng để kể về trải nghiệm đã từng làm gì đó trong quá khứ.",
+              "level": "N5",
+              "lessonId": 10,
+              "lessonTitle": "Bài 10: Thể た (Ta-form), Trải nghiệm & Liệt kê hành động",
+              "examples": [
+                {
+                  "ja": "日本へ行って、本場の寿司を食べたことがあります。",
+                  "kana": "にほんへいって、ほんばのすしをたべたことがあります。",
+                  "vi": "Tôi đã từng sang Nhật và ăn món sushi chuẩn vị bản xứ."
+                }
+              ]
+            },
+            {
+              "id": "n5-g10-2",
+              "title": "V1-たり、V2-たり します",
+              "romaji": "V1-tari, V2-tari shimasu",
+              "meaning": "Lúc thì làm V1, lúc thì làm V2 (Liệt kê hành động tiêu biểu)",
+              "formula": "V1-たり + V2-たり + します",
+              "formula_tokens": [
+                "V1-たり",
+                "V2-たり",
+                "します"
+              ],
+              "explanation": "Dùng để nêu ra một vài hành động tiêu biểu trong số nhiều việc làm.",
+              "level": "N5",
+              "lessonId": 10,
+              "lessonTitle": "Bài 10: Thể た (Ta-form), Trải nghiệm & Liệt kê hành động",
+              "examples": [
+                {
+                  "ja": "休日は部屋を掃除したり、音楽を聴いたりします。",
+                  "kana": "きゅうじつはへやをそうじしたり、おんがくをきいたりします。",
+                  "vi": "Ngày nghỉ tôi lúc thì dọn dẹp phòng, lúc thì nghe nhạc."
+                }
+              ]
+            },
+            {
+              "id": "n5-g10-3",
+              "title": "V-たいです ／ V-たくないです",
+              "romaji": "V-tai desu / V-takunai desu",
+              "meaning": "Muốn làm V / Không muốn làm V (Nguyện vọng ngôi thứ nhất)",
+              "formula": "V-thân từ + たいです / たくないです",
+              "formula_tokens": [
+                "V-thân từ",
+                "たいです / たくないです"
+              ],
+              "explanation": "Dùng để diễn tả ước muốn hành động của bản thân (ngôi thứ nhất). Tân ngữ đi với を hoặc が.",
+              "level": "N5",
+              "lessonId": 10,
+              "lessonTitle": "Bài 10: Thể た (Ta-form), Trải nghiệm & Liệt kê hành động",
+              "examples": [
+                {
+                  "ja": "日本へ留学して、最先端の人工知能を研究したいです。",
+                  "kana": "にほんへりゅうがくして、さいせんたんのじんこうちのうをけんきゅうしたいです。",
+                  "vi": "Tôi muốn du học Nhật Bản để nghiên cứu AI tiên tiến nhất."
+                }
+              ]
+            },
+            {
+              "id": "n5-g10-4",
+              "title": "Tính từ ＋ なります",
+              "romaji": "Adjective + narimasu",
+              "meaning": "Trở nên, biến đổi thành ~ (Chuyển đổi trạng thái)",
+              "formula": "Tính từ い: bỏ い + くなる + Tính từ な / N: + になる",
+              "formula_tokens": [
+                "Tính từ い: bỏ い + くなる",
+                "Tính từ な / N: + になる"
+              ],
+              "explanation": "Biểu thị sự biến đổi trạng thái tự nhiên theo thời gian.",
+              "level": "N5",
+              "lessonId": 10,
+              "lessonTitle": "Bài 10: Thể た (Ta-form), Trải nghiệm & Liệt kê hành động",
+              "examples": [
+                {
+                  "ja": "春になると暖かくなって、桜の花が咲きます。",
+                  "kana": "はるになるとあたたかくなって、さくらのはながさきます。",
+                  "vi": "Cứ sang xuân là trời trở nên ấm áp và hoa anh đào nở rộ."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "levelName": "N4",
+      "textbook": "Minna no Nihongo II (Bài 26 - 50)",
+      "description": "Sơ trung cấp: thể khả năng, thể ý chí, mệnh lệnh/cấm đoán, 4 thể điều kiện (たら・ば・なら・と), dự đoán (そう・よう・らしい), bị động, sai khiến và kính ngữ sơ cấp.",
+      "totalLessons": 10,
+      "totalCards": 40,
+      "grammarLessons": [
+        {
+          "lessonId": 11,
+          "title": "Bài 11: Thể khả năng (可能形) & Sự thay đổi năng lực",
+          "description": "Diễn đạt khả năng làm được việc gì và trạng thái dần biết làm",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g1-1",
+              "title": "Thể khả năng (可能形: V-れる／られる)",
+              "romaji": "Potential form",
+              "meaning": "Có thể làm V (Năng lực / Điều kiện)",
+              "formula": "Nhóm 1: đuôi u → eる (書く→書ける) + Nhóm 2: bỏ る + られる (食べる→食べられる) + Nhóm 3: できる / こられる",
+              "formula_tokens": [
+                "Nhóm 1: đuôi u → eる (書く→書ける)",
+                "Nhóm 2: bỏ る + られる (食べる→食べられる)",
+                "Nhóm 3: できる / こられる"
+              ],
+              "explanation": "Biểu thị năng lực làm được việc gì. Tân ngữ trực tiếp thường đổi từ trợ từ 'を' sang 'が' (日本語が話せます).",
+              "level": "N4",
+              "lessonId": 11,
+              "lessonTitle": "Bài 11: Thể khả năng (可能形) & Sự thay đổi năng lực",
+              "examples": [
+                {
+                  "ja": "毎日練習したので、日本語で日常会話が話せるようになりました。",
+                  "kana": "まいにちれんしゅうしたので、にほんごでにちじょうかいわがはなせるようになりました。",
+                  "vi": "Nhờ luyện tập hàng ngày nên tôi đã có thể nói chuyện giao tiếp hàng ngày bằng tiếng Nhật."
+                }
+              ]
+            },
+            {
+              "id": "n4-g1-2",
+              "title": "V-る／ない ＋ ようになります",
+              "romaji": "V-ru / nai + you ni narimasu",
+              "meaning": "Dần dần trở nên có thể / không còn làm V (Biến đổi năng lực/thói quen)",
+              "formula": "V-thể từ điển / V-ない + ように + なります",
+              "formula_tokens": [
+                "V-thể từ điển / V-ない",
+                "ように",
+                "なります"
+              ],
+              "explanation": "Diễn tả quá trình chuyển biến từ trạng thái không làm được/không có thói quen sang làm được.",
+              "level": "N4",
+              "lessonId": 11,
+              "lessonTitle": "Bài 11: Thể khả năng (可能形) & Sự thay đổi năng lực",
+              "examples": [
+                {
+                  "ja": "眼鏡をかけると、遠くの文字もはっきり見えるようになります。",
+                  "kana": "めがねをかけると、とおくのもじもはっきりみえるようになります。",
+                  "vi": "Đeo kính vào thì chữ ở đằng xa cũng dần nhìn rõ được."
+                }
+              ]
+            },
+            {
+              "id": "n4-g1-3",
+              "title": "V-る／ない ＋ ようにします",
+              "romaji": "V-ru / nai + you ni shimasu",
+              "meaning": "Cố gắng nỗ lực làm / tránh làm V (Tạo thói quen)",
+              "formula": "V-thể từ điển / V-ない + ように + します",
+              "formula_tokens": [
+                "V-thể từ điển / V-ない",
+                "ように",
+                "します"
+              ],
+              "explanation": "Người nói chủ động tạo thói quen tốt hoặc nỗ lực kiềm chế hành vi không tốt.",
+              "level": "N4",
+              "lessonId": 11,
+              "lessonTitle": "Bài 11: Thể khả năng (可能形) & Sự thay đổi năng lực",
+              "examples": [
+                {
+                  "ja": "健康のために、毎日野菜をたくさん食べるようにしています。",
+                  "kana": "けんこうのために、まいにちやさいをたくさんたべるようにしています。",
+                  "vi": "Vì sức khỏe nên tôi luôn cố gắng ăn thật nhiều rau xanh mỗi ngày."
+                }
+              ]
+            },
+            {
+              "id": "n4-g1-4",
+              "title": "～が見えます ／ ～が聞こえます",
+              "romaji": "~ ga miemasu / ~ ga kikoemasu",
+              "meaning": "Nhìn thấy ~ / Nghe thấy ~ (Tự nhiên đập vào mắt, tai)",
+              "formula": "N + が + 見えます / 聞こえます",
+              "formula_tokens": [
+                "N",
+                "が",
+                "見えます / 聞こえます"
+              ],
+              "explanation": "Khác với 見られます (có điều kiện để xem phim) hay 聞けます (có điều kiện nghe nhạc), 見えます/聞こえます là cảm nhận tự nhiên đập vào giác quan.",
+              "level": "N4",
+              "lessonId": 11,
+              "lessonTitle": "Bài 11: Thể khả năng (可能形) & Sự thay đổi năng lực",
+              "examples": [
+                {
+                  "ja": "窓を開けると、遠くに雪化粧の山が見えます。",
+                  "kana": "まどをあけると、とおくにゆきげしょうのやまがみえます。",
+                  "vi": "Hễ mở cửa sổ ra là nhìn thấy ngọn núi phủ tuyết trắng ở đằng xa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 12,
+          "title": "Bài 12: Thể ý chí & Kế hoạch, dự định (～つもり・予定)",
+          "description": "Bày tỏ dự định, quyết tâm và kế hoạch trong tương lai",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g2-1",
+              "title": "Thể ý chí (意向形: V-よう／おう)",
+              "romaji": "Volitional form",
+              "meaning": "Cùng làm V nào / Ta sẽ làm V (Văn nói thân mật của ましょう)",
+              "formula": "Nhóm 1: đuôi u → ou (行こう) + Nhóm 2: bỏ る + よう (食べよう) + Nhóm 3: しよう / こよう",
+              "formula_tokens": [
+                "Nhóm 1: đuôi u → ou (行こう)",
+                "Nhóm 2: bỏ る + よう (食べよう)",
+                "Nhóm 3: しよう / こよう"
+              ],
+              "explanation": "Dùng để rủ rê bạn bè thân mật hoặc tự nhủ với bản thân sẽ quyết tâm làm việc gì đó.",
+              "level": "N4",
+              "lessonId": 12,
+              "lessonTitle": "Bài 12: Thể ý chí & Kế hoạch, dự định (～つもり・予定)",
+              "examples": [
+                {
+                  "ja": "今週末、久しぶりにみんなで海へ行こう！",
+                  "kana": "こんしゅうまつ、ひさしぶりにみんなでうみへいこう！",
+                  "vi": "Cuối tuần này lâu lắm rồi cả đám mình cùng đi biển chơi nào!"
+                }
+              ]
+            },
+            {
+              "id": "n4-g2-2",
+              "title": "V-よう ＋ と思っています",
+              "romaji": "V-you + to omotte imasu",
+              "meaning": "Đang định, dự định sẽ làm V",
+              "formula": "V-thể ý chí + と + 思っています",
+              "formula_tokens": [
+                "V-thể ý chí",
+                "と",
+                "思っています"
+              ],
+              "explanation": "Biểu thị dự định đã được nung nấu và suy nghĩ từ trước tới nay (khác với 思います là quyết định bột phát tại chỗ).",
+              "level": "N4",
+              "lessonId": 12,
+              "lessonTitle": "Bài 12: Thể ý chí & Kế hoạch, dự định (～つもり・予定)",
+              "examples": [
+                {
+                  "ja": "大学を卒業したら、日本のIT企業に就職しようと思っています。",
+                  "kana": "だいがくをそつぎょうしたら、にほんのアイティーきぎょうにしゅうしょくしようとおもっています。",
+                  "vi": "Sau khi tốt nghiệp đại học tôi dự định sẽ vào làm việc tại công ty IT của Nhật."
+                }
+              ]
+            },
+            {
+              "id": "n4-g2-3",
+              "title": "V-る／ない ＋ つもりです",
+              "romaji": "V-ru / nai + tsumori desu",
+              "meaning": "Dự định / Quyết tâm sẽ làm / không làm V",
+              "formula": "V-thể từ điển / V-ない + つもりです",
+              "formula_tokens": [
+                "V-thể từ điển / V-ない",
+                "つもりです"
+              ],
+              "explanation": "Thể hiện ý định rõ ràng, dứt khoát của người nói đối với tương lai.",
+              "level": "N4",
+              "lessonId": 12,
+              "lessonTitle": "Bài 12: Thể ý chí & Kế hoạch, dự định (～つもり・予定)",
+              "examples": [
+                {
+                  "ja": "今年中にJLPT N2の試験に絶対合格するつもりです。",
+                  "kana": "ことしじゅうにジェイエルピーティーエヌにのしけんにぜったいごうかくするつもりです。",
+                  "vi": "Tôi quyết tâm trong năm nay nhất định sẽ thi đỗ chứng chỉ JLPT N2."
+                }
+              ]
+            },
+            {
+              "id": "n4-g2-4",
+              "title": "V-る／Nの ＋ 予定です",
+              "romaji": "V-ru / N no + yotei desu",
+              "meaning": "Theo kế hoạch / lịch trình là sẽ ~",
+              "formula": "V-thể từ điển / N の + 予定です",
+              "formula_tokens": [
+                "V-thể từ điển / N の",
+                "予定です"
+              ],
+              "explanation": "Dùng cho kế hoạch khách quan, lịch trình đã được định sẵn bởi tổ chức hoặc cơ quan.",
+              "level": "N4",
+              "lessonId": 12,
+              "lessonTitle": "Bài 12: Thể ý chí & Kế hoạch, dự định (～つもり・予定)",
+              "examples": [
+                {
+                  "ja": "社長は来週の月曜日にアメリカへ出張する予定です。",
+                  "kana": "しゃちょうはらいしゅうのげつようびにアメリカへしゅっちょうするよていです。",
+                  "vi": "Giám đốc theo lịch trình sẽ đi công tác Mỹ vào thứ Hai tuần tới."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 13,
+          "title": "Bài 13: Lời khuyên, Mệnh lệnh & Cấm đoán (～たほうがいい・命令形)",
+          "description": "Đưa ra lời khuyên nên/không nên và các biển báo cấm",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g3-1",
+              "title": "V-た／ない ＋ ほうがいいです",
+              "romaji": "V-ta / nai + hou ga ii desu",
+              "meaning": "Nên làm V / Không nên làm V (Lời khuyên chân thành)",
+              "formula": "V-た / V-ない + ほうがいいです",
+              "formula_tokens": [
+                "V-た / V-ない",
+                "ほうがいいです"
+              ],
+              "explanation": "Đưa ra lời khuyên có tính chọn lựa giải pháp tốt hơn cho đối phương. Khẳng định dùng V-た, phủ định dùng V-ない.",
+              "level": "N4",
+              "lessonId": 13,
+              "lessonTitle": "Bài 13: Lời khuyên, Mệnh lệnh & Cấm đoán (～たほうがいい・命令形)",
+              "examples": [
+                {
+                  "ja": "熱が高いなら、無理をせず仕事を休んで寝たほうがいいですよ。",
+                  "kana": "ねつがたかいなら、むりをせずしごとをやすんでねたほうがいいですよ。",
+                  "vi": "Nếu sốt cao thì đừng gắng gượng, nên xin nghỉ làm ở nhà ngủ cho khỏe."
+                }
+              ]
+            },
+            {
+              "id": "n4-g3-2",
+              "title": "Thể mệnh lệnh & Cấm đoán (命令形・禁止形)",
+              "romaji": "Imperative and Prohibitive",
+              "meaning": "Làm đi! / Cấm được làm! (Mệnh lệnh khẩn cấp, biển báo)",
+              "formula": "Mệnh lệnh: Nhóm 1 đuôi e (行け) / Nhóm 2 ろ (止めろ) / しろ / こい + Cấm đoán: V-る + な (入るな)",
+              "formula_tokens": [
+                "Mệnh lệnh: Nhóm 1 đuôi e (行け) / Nhóm 2 ろ (止めろ) / しろ / こい",
+                "Cấm đoán: V-る + な (入るな)"
+              ],
+              "explanation": "Dùng trong trường hợp khẩn cấp (cháy nhà, cứu hộ), hô hào cổ vũ thể thao, quân đội hoặc biển báo công cộng.",
+              "level": "N4",
+              "lessonId": 13,
+              "lessonTitle": "Bài 13: Lời khuyên, Mệnh lệnh & Cấm đoán (～たほうがいい・命令形)",
+              "examples": [
+                {
+                  "ja": "危ない！機械に触るな！早くそこから離れろ！",
+                  "kana": "あぶない！きかいにさわるな！はやくそこからはなれろ！",
+                  "vi": "Nguy hiểm! Cấm chạm vào máy móc! Mau rời khỏi chỗ đó đi!"
+                }
+              ]
+            },
+            {
+              "id": "n4-g3-3",
+              "title": "～という意味です",
+              "romaji": "~ to iu imi desu",
+              "meaning": "Có nghĩa là ~ (Giải thích ý nghĩa ký hiệu/biển báo)",
+              "formula": "Cụm từ / Ký hiệu + は + ～という意味です",
+              "formula_tokens": [
+                "Cụm từ / Ký hiệu",
+                "は",
+                "～という意味です"
+              ],
+              "explanation": "Dùng để giải thích ý nghĩa của từ ngữ, ký hiệu hoặc biển hiệu giao thông.",
+              "level": "N4",
+              "lessonId": 13,
+              "lessonTitle": "Bài 13: Lời khuyên, Mệnh lệnh & Cấm đoán (～たほうがいい・命令形)",
+              "examples": [
+                {
+                  "ja": "このマークは『ここでタバコを吸ってはいけない』という意味です。",
+                  "kana": "このマークは『ここでタバコをすってはいけない』といういみです。",
+                  "vi": "Ký hiệu này có nghĩa là 'không được hút thuốc ở đây'."
+                }
+              ]
+            },
+            {
+              "id": "n4-g3-4",
+              "title": "～と言っていました",
+              "romaji": "~ to itte imashita",
+              "meaning": "Ai đó đã nói rằng ~ (Truyền đạt lại lời nhắn)",
+              "formula": "Thể thông thường (Futsukei) + と + 言っていました",
+              "formula_tokens": [
+                "Thể thông thường (Futsukei)",
+                "と",
+                "言っていました"
+              ],
+              "explanation": "Dùng khi truyền đạt lại thông điệp của người thứ ba cho người nghe.",
+              "level": "N4",
+              "lessonId": 13,
+              "lessonTitle": "Bài 13: Lời khuyên, Mệnh lệnh & Cấm đoán (～たほうがいい・命令形)",
+              "examples": [
+                {
+                  "ja": "田中さんは用事があるから少し遅れると言っていました。",
+                  "kana": "たなかさんはようじがあるからすこしおくれるといっていました。",
+                  "vi": "Anh Tanaka nói rằng vì có chút việc bận nên sẽ đến muộn một chút."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 14,
+          "title": "Bài 14: Thể điều kiện (～たら・～ば・～なら・～と)",
+          "description": "Bốn cấu trúc giả định điều kiện 'Nếu - Thì' then chốt của N4",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g4-1",
+              "title": "～たら (Điều kiện tổng quát & Sau khi)",
+              "romaji": "~ tara",
+              "meaning": "Nếu / Sau khi làm xong A thì làm B",
+              "formula": "V-た / Tính từ-かった / N-だった + ＋ + ら",
+              "formula_tokens": [
+                "V-た / Tính từ-かった / N-だった",
+                "＋",
+                "ら"
+              ],
+              "explanation": "Thể điều kiện đa dụng nhất: vừa dùng cho giả định 'nếu', vừa dùng cho thứ tự thời gian 'sau khi A xảy ra xong thì B'.",
+              "level": "N4",
+              "lessonId": 14,
+              "lessonTitle": "Bài 14: Thể điều kiện (～たら・～ば・～なら・～と)",
+              "examples": [
+                {
+                  "ja": "駅に着いたら、すぐに電話をかけてくださいね。",
+                  "kana": "えきについたら、すぐにでんわをかけてくださいね。",
+                  "vi": "Sau khi đến ga thì hãy gọi điện thoại cho tôi ngay nhé."
+                }
+              ]
+            },
+            {
+              "id": "n4-g4-2",
+              "title": "～ば (Điều kiện giả định khách quan)",
+              "romaji": "~ ba",
+              "meaning": "Nếu... thì (Điều kiện tiền đề tất yếu)",
+              "formula": "V: đuôi u → eば (安ければ / 安ければ) + Tính từ な / N: であれば",
+              "formula_tokens": [
+                "V: đuôi u → eば (安ければ / 安ければ)",
+                "Tính từ な / N: であれば"
+              ],
+              "explanation": "Biểu thị quy luật tự nhiên, điều kiện thuận lợi để dẫn tới kết quả tốt (安ければ買います). Vế sau hạn chế dùng mệnh lệnh.",
+              "level": "N4",
+              "lessonId": 14,
+              "lessonTitle": "Bài 14: Thể điều kiện (～たら・～ば・～なら・～と)",
+              "examples": [
+                {
+                  "ja": "説明書をよく読めば、機械の使い方がすぐ分かります。",
+                  "kana": "せつめいしょをよくよめば、きかいのつかいかたがすぐわかります。",
+                  "vi": "Nếu đọc kỹ sách hướng dẫn thì sẽ hiểu ngay cách vận hành máy móc."
+                }
+              ]
+            },
+            {
+              "id": "n4-g4-3",
+              "title": "～なら (Điều kiện tiếp nhận thông tin / Ngữ cảnh)",
+              "romaji": "~ nara",
+              "meaning": "Nếu là ~ (thì tôi khuyên / thì giải pháp là)",
+              "formula": "N / V-thể thông thường + なら",
+              "formula_tokens": [
+                "N / V-thể thông thường",
+                "なら"
+              ],
+              "explanation": "Tiếp nhận chủ đề do người khác đưa ra để đưa ra ý kiến, gợi ý hoặc khuyên bảo.",
+              "level": "N4",
+              "lessonId": 14,
+              "lessonTitle": "Bài 14: Thể điều kiện (～たら・～ば・～なら・～と)",
+              "examples": [
+                {
+                  "ja": "美味しい寿司を食べるなら、市場の近くの店が一番おすすめですよ。",
+                  "kana": "おいしいすしをたべるなら、いちばのちかくのみせがいちばんおすすめですよ。",
+                  "vi": "Nếu mà ăn sushi ngon thì quán gần chợ là đáng thử nhất đấy."
+                }
+              ]
+            },
+            {
+              "id": "n4-g4-4",
+              "title": "～と (Điều kiện tự nhiên / Máy móc tất yếu)",
+              "romaji": "~ to",
+              "meaning": "Hễ cứ... là hiển nhiên...",
+              "formula": "V-る + と",
+              "formula_tokens": [
+                "V-る",
+                "と"
+              ],
+              "explanation": "Dùng cho quy luật tự nhiên (mùa màng), chân lý toán học hoặc hướng dẫn bấm nút máy móc vận hành.",
+              "level": "N4",
+              "lessonId": 14,
+              "lessonTitle": "Bài 14: Thể điều kiện (～たら・～ば・～なら・～と)",
+              "examples": [
+                {
+                  "ja": "このボタンを押すと、おつりと切符が出ます。",
+                  "kana": "このボタンをおすと、おつりときっぷがでます。",
+                  "vi": "Hễ ấn nút này là tiền thừa và vé xe sẽ tự động chạy ra."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 15,
+          "title": "Bài 15: Dự đoán & Cảm quan (～そうです・～ようです・～らしい)",
+          "description": "Các cấp độ quan sát, phỏng đoán và nghe đồn",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g5-1",
+              "title": "V-bỏ ます / Tính từ ＋ そうです (Trông có vẻ)",
+              "romaji": "~ sou desu (Appearance)",
+              "meaning": "Trông có vẻ sắp ~ / Trông có vẻ tính chất ~",
+              "formula": "V-bỏ ます / Tính từ い bỏ い / Tính từ な + そうです",
+              "formula_tokens": [
+                "V-bỏ ます / Tính từ い bỏ い / Tính từ な",
+                "そうです"
+              ],
+              "explanation": "Đánh giá trực quan bằng mắt: 雨が降りそうだ (trông trời sắp mưa); 美味しそうだ (trông có vẻ ngon). Lưu ý: いい → よさそう.",
+              "level": "N4",
+              "lessonId": 15,
+              "lessonTitle": "Bài 15: Dự đoán & Cảm quan (～そうです・～ようです・～らしい)",
+              "examples": [
+                {
+                  "ja": "このケーキは甘さ控えめで、とても美味しそうですね。",
+                  "kana": "このケーキはあまさひかえめで、とてもおいしそうですね。",
+                  "vi": "Chiếc bánh kem này vị ngọt vừa phải, trông ngon mắt ghê nhỉ."
+                }
+              ]
+            },
+            {
+              "id": "n4-g5-2",
+              "title": "Thể thông thường ＋ そうです (Nghe nói là)",
+              "romaji": "~ sou desu (Hearsay)",
+              "meaning": "Nghe nói là ~ (Truyền đạt lại thông tin nghe được)",
+              "formula": "Thể thông thường (Futsukei) + そうです",
+              "formula_tokens": [
+                "Thể thông thường (Futsukei)",
+                "そうです"
+              ],
+              "explanation": "Dùng khi truyền đạt lại nguyên văn thông tin từ bản tin thời sự hoặc lời người khác.",
+              "level": "N4",
+              "lessonId": 15,
+              "lessonTitle": "Bài 15: Dự đoán & Cảm quan (～そうです・～ようです・～らしい)",
+              "examples": [
+                {
+                  "ja": "天気予報によると、明日は午後から大雪になるそうです。",
+                  "kana": "てんきよほうによると、あすはごごからおおゆきになるそうです。",
+                  "vi": "Theo dự báo thời tiết thì nghe nói chiều mai sẽ có tuyết rơi lớn."
+                }
+              ]
+            },
+            {
+              "id": "n4-g5-3",
+              "title": "～ようです (Hình như / Dường như)",
+              "romaji": "~ you desu",
+              "meaning": "Hình như là ~ (Phán đoán dựa trên cảm giác giác quan)",
+              "formula": "V-thông thường / Nの / Tính từ な + ようです",
+              "formula_tokens": [
+                "V-thông thường / Nの / Tính từ な",
+                "ようです"
+              ],
+              "explanation": "Phán đoán chủ quan dựa trên những gì mình nghe thấy, ngửi thấy hoặc quan sát tình hình.",
+              "level": "N4",
+              "lessonId": 15,
+              "lessonTitle": "Bài 15: Dự đoán & Cảm quan (～そうです・～ようです・～らしい)",
+              "examples": [
+                {
+                  "ja": "外が騒がしいですね。事故があったようです。",
+                  "kana": "そとがさわがしいですね。じこがあったようです。",
+                  "vi": "Bên ngoài ồn ào quá nhỉ. Dường như vừa xảy ra tai nạn."
+                }
+              ]
+            },
+            {
+              "id": "n4-g5-4",
+              "title": "～らしいです (Nghe đồn / Đậm chất)",
+              "romaji": "~ rashii desu",
+              "meaning": "Nghe phong thanh đồn là ~ / Đậm chất ~",
+              "formula": "N / Tính từ / V-thông thường + らしいです",
+              "formula_tokens": [
+                "N / Tính từ / V-thông thường",
+                "らしいです"
+              ],
+              "explanation": "Biểu thị thông tin gián tiếp nghe được từ tin đồn xã hội hoặc thể hiện đặc tính tiêu biểu.",
+              "level": "N4",
+              "lessonId": 15,
+              "lessonTitle": "Bài 15: Dự đoán & Cảm quan (～そうです・～ようです・～らしい)",
+              "examples": [
+                {
+                  "ja": "噂によると、隣のビルに新しいカフェができるらしいです。",
+                  "kana": "うわさによると、となりのビルにあたらしいカフェができるらしいです。",
+                  "vi": "Theo lời đồn thì nghe bảo tòa nhà bên cạnh sắp mở quán cà phê mới."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 16,
+          "title": "Bài 16: Thể hoàn tất, Chuẩn bị & Thử nghiệm (～てしまう・ておく・てみる)",
+          "description": "Các trợ động từ mở rộng sau thể て then chốt",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g6-1",
+              "title": "V-てしまいます",
+              "romaji": "V-te shimaimasu",
+              "meaning": "Lỡ làm việc gì đáng tiếc / Đã hoàn thành xong xuôi",
+              "formula": "V-て + しまいます / しまいました",
+              "formula_tokens": [
+                "V-て",
+                "しまいます / しまいました"
+              ],
+              "explanation": "Có 2 sắc thái: (1) Lỡ làm điều gì đáng tiếc hối hận; (2) Làm xong dứt điểm một việc lớn.",
+              "level": "N4",
+              "lessonId": 16,
+              "lessonTitle": "Bài 16: Thể hoàn tất, Chuẩn bị & Thử nghiệm (～てしまう・ておく・てみる)",
+              "examples": [
+                {
+                  "ja": "うっかり大切な書類を電車の中に忘れてしまいました。",
+                  "kana": "うっかりたいせつなしょるいをでんしゃのなかにわすれてしまいました。",
+                  "vi": "Tôi lỡ đãng trí để quên tập tài liệu quan trọng trên tàu điện mất rồi."
+                }
+              ]
+            },
+            {
+              "id": "n4-g6-2",
+              "title": "V-ておきます",
+              "romaji": "V-te okimasu",
+              "meaning": "Làm sẵn trước để chuẩn bị / Giữ nguyên trạng thái",
+              "formula": "V-て + おきます",
+              "formula_tokens": [
+                "V-て",
+                "おきます"
+              ],
+              "explanation": "Thực hiện hành động trước để phục vụ cho mục đích trong tương lai, hoặc duy trì nguyên trạng thái.",
+              "level": "N4",
+              "lessonId": 16,
+              "lessonTitle": "Bài 16: Thể hoàn tất, Chuẩn bị & Thử nghiệm (～てしまう・ておく・てみる)",
+              "examples": [
+                {
+                  "ja": "旅行へ行く前に、ホテルの予約を済ませておきましょう。",
+                  "kana": "りょこうへいくまえに、ホテルのよやくをすませておきましょう。",
+                  "vi": "Trước khi đi du lịch hãy đặt sẵn phòng khách sạn trước nhé."
+                }
+              ]
+            },
+            {
+              "id": "n4-g6-3",
+              "title": "V-てみます",
+              "romaji": "V-te mimasu",
+              "meaning": "Thử làm V xem sao (Trải nghiệm thử)",
+              "formula": "V-て + みます",
+              "formula_tokens": [
+                "V-て",
+                "みます"
+              ],
+              "explanation": "Làm thử hành động để xem kết quả hay cảm nhận ra sao.",
+              "level": "N4",
+              "lessonId": 16,
+              "lessonTitle": "Bài 16: Thể hoàn tất, Chuẩn bị & Thử nghiệm (～てしまう・ておく・てみる)",
+              "examples": [
+                {
+                  "ja": "サイズが合うかどうか、一度試着してみてもいいですか。",
+                  "kana": "サイズがあうかどうか、いちどしちゃくしてみてもいいですか。",
+                  "vi": "Để xem có vừa vặn không, tôi mặc thử một lần được không ạ?"
+                }
+              ]
+            },
+            {
+              "id": "n4-g6-4",
+              "title": "V-やすい ／ V-にくい",
+              "romaji": "V-yasui / V-nikui",
+              "meaning": "Dễ làm V / Khó làm V (Tính chất vật phẩm)",
+              "formula": "V-bỏ ます + やすい / にくい",
+              "formula_tokens": [
+                "V-bỏ ます",
+                "やすい / にくい"
+              ],
+              "explanation": "Bổ nghĩa cho đồ vật, công cụ: dễ sử dụng (使いやすい), khó đọc (読みにくい). Sau khi ghép biến thành tính từ đuôi い.",
+              "level": "N4",
+              "lessonId": 16,
+              "lessonTitle": "Bài 16: Thể hoàn tất, Chuẩn bị & Thử nghiệm (～てしまう・ておく・てみる)",
+              "examples": [
+                {
+                  "ja": "このペンは握りやすくて、長時間の筆記でも疲れません。",
+                  "kana": "このペンはにぎりやすくて、ちょうじかんのひっきでもつかれません。",
+                  "vi": "Cây bút này cầm rất vừa tay dễ viết, viết lâu cũng không bị mỏi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 17,
+          "title": "Bài 17: Cho và Nhận hành động (～てあげる・てもらう・てくれる)",
+          "description": "Diễn đạt sự giúp đỡ, ban ơn và tiếp nhận ân huệ",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g7-1",
+              "title": "V-てあげます",
+              "romaji": "V-te agemasu",
+              "meaning": "Làm giúp ai đó việc gì (Người nói làm ơn)",
+              "formula": "Người nói + は + Người nhận + に + V-て + あげます",
+              "formula_tokens": [
+                "Người nói",
+                "は",
+                "Người nhận",
+                "に",
+                "V-て",
+                "あげます"
+              ],
+              "explanation": "Người nói làm việc gì đó có ích cho người khác. Hạn chế dùng trực tiếp với người trên để tránh kẻ cả.",
+              "level": "N4",
+              "lessonId": 17,
+              "lessonTitle": "Bài 17: Cho và Nhận hành động (～てあげる・てもらう・てくれる)",
+              "examples": [
+                {
+                  "ja": "道に迷っていた外国人観光客に駅への行き方を教えてあげた。",
+                  "kana": "みちにまよっていたがいこくじんかんこうきゃくにえきへのいきかたをおしえてあげた。",
+                  "vi": "Tôi đã chỉ đường ra ga giúp cho người khách du lịch nước ngoài đang bị lạc."
+                }
+              ]
+            },
+            {
+              "id": "n4-g7-2",
+              "title": "V-てもらいます",
+              "romaji": "V-te moraimasu",
+              "meaning": "Được / Nhờ ai đó làm giúp việc gì",
+              "formula": "Người nhận + は + Người làm + に + V-て + もらいます",
+              "formula_tokens": [
+                "Người nhận",
+                "は",
+                "Người làm",
+                "に",
+                "V-て",
+                "もらいます"
+              ],
+              "explanation": "Nhận được sự giúp đỡ từ người khác nhờ yêu cầu hoặc mong muốn của mình.",
+              "level": "N4",
+              "lessonId": 17,
+              "lessonTitle": "Bài 17: Cho và Nhận hành động (～てあげる・てもらう・てくれる)",
+              "examples": [
+                {
+                  "ja": "日本語の先生にスピーチの原稿を丁寧に添削してもらった。",
+                  "kana": "にほんごのせんせいにスピーチのげんこうをていねいにてんさくしてもらった。",
+                  "vi": "Tôi đã được giáo viên tiếng Nhật sửa bài phát biểu giúp rất tận tình."
+                }
+              ]
+            },
+            {
+              "id": "n4-g7-3",
+              "title": "V-てくれます",
+              "romaji": "V-te kuremasu",
+              "meaning": "Ai đó làm giúp việc gì cho mình (Lòng biết ơn)",
+              "formula": "Người làm + が + Tôi / Người nhà + に + V-て + くれます",
+              "formula_tokens": [
+                "Người làm",
+                "が",
+                "Tôi / Người nhà",
+                "に",
+                "V-て",
+                "くれます"
+              ],
+              "explanation": "Nhấn mạnh lòng biết ơn khi có ai đó chủ động làm điều tốt đẹp cho mình hoặc gia đình mình.",
+              "level": "N4",
+              "lessonId": 17,
+              "lessonTitle": "Bài 17: Cho và Nhận hành động (～てあげる・てもらう・てくれる)",
+              "examples": [
+                {
+                  "ja": "雨が降ってきた時、友達が傘を貸してくれました。",
+                  "kana": "あめがふってきたとき、ともだちがかさをかしてくれました。",
+                  "vi": "Lúc trời đổ mưa bạn tôi đã tốt bụng cho tôi mượn ô che."
+                }
+              ]
+            },
+            {
+              "id": "n4-g7-4",
+              "title": "V-ていただけませんか",
+              "romaji": "V-te itadakemasen ka",
+              "meaning": "Liệu anh/chị có thể vui lòng làm giúp tôi V được không? (Lịch sự cao cấp)",
+              "formula": "V-て + いただけませんか",
+              "formula_tokens": [
+                "V-て",
+                "いただけませんか"
+              ],
+              "explanation": "Cách nhờ vả cấp trên hoặc người lạ với mức độ lịch sự và nhã nhặn rất cao trong N4.",
+              "level": "N4",
+              "lessonId": 17,
+              "lessonTitle": "Bài 17: Cho và Nhận hành động (～てあげる・てもらう・てくれる)",
+              "examples": [
+                {
+                  "ja": "コピー機の調子が悪いのですが、ちょっと見ていただけませんか。",
+                  "kana": "コピーきのちょうしがわるいのですが、ちょっとみていただけませんか。",
+                  "vi": "Máy photocopy bị trục trặc, liệu anh có thể bớt chút thời gian xem giúp tôi được không ạ?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 18,
+          "title": "Bài 18: Thể bị động (受身形: V-られる)",
+          "description": "Diễn đạt hành vi bị tác động trực tiếp hoặc chịu phiền toái",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g8-1",
+              "title": "Thể bị động trực tiếp (Bị / Được tác động)",
+              "romaji": "Direct Passive Form",
+              "meaning": "Bị / Được ai đó làm V",
+              "formula": "N1 + は + N2(tác nhân) + に + V-bị động (られる)",
+              "formula_tokens": [
+                "N1",
+                "は",
+                "N2(tác nhân)",
+                "に",
+                "V-bị động (られる)"
+              ],
+              "explanation": "Nhóm 1: aれる (褒める→褒められる / 叱る→叱られる). Nhóm 2: られる. Nhóm 3: される / こられる.",
+              "level": "N4",
+              "lessonId": 18,
+              "lessonTitle": "Bài 18: Thể bị động (受身形: V-られる)",
+              "examples": [
+                {
+                  "ja": "先生に熱心な努力をみんなの前で褒められました。",
+                  "kana": "せんせいにねっしんなどりょくをみんなのまえでほめられました。",
+                  "vi": "Tôi đã được thầy giáo khen ngợi sự nỗ lực chăm chỉ trước mặt mọi người."
+                }
+              ]
+            },
+            {
+              "id": "n4-g8-2",
+              "title": "Thể bị động gián tiếp (Bị động phiền toái - 迷惑受身)",
+              "romaji": "Indirect / Adversative Passive",
+              "meaning": "Bị ai đó làm việc gì gây phiền toái, tổn hại",
+              "formula": "Tôi + は + Người gây phiền + に + Vật + を + V-bị động",
+              "formula_tokens": [
+                "Tôi",
+                "は",
+                "Người gây phiền",
+                "に",
+                "Vật",
+                "を",
+                "V-bị động"
+              ],
+              "explanation": "Đặc trưng của tiếng Nhật: thể hiện cảm xúc khó chịu, bị ảnh hưởng tiêu cực từ hành vi của người khác.",
+              "level": "N4",
+              "lessonId": 18,
+              "lessonTitle": "Bài 18: Thể bị động (受身形: V-られる)",
+              "examples": [
+                {
+                  "ja": "満員電車の中で見知らぬ人に足を踏まれて痛かった。",
+                  "kana": "まんいんでんしゃのなかでみしらぬひとにあしをふまれていたかった。",
+                  "vi": "Trên chuyến tàu điện chật ních tôi bị người lạ giẫm lên chân đau điếng."
+                }
+              ]
+            },
+            {
+              "id": "n4-g8-3",
+              "title": "N は (vật liệu/chất liệu) で／から 作られます",
+              "romaji": "N wa de / kara tsukuraremasu",
+              "meaning": "Được làm bằng vật liệu で / Làm từ chất liệu から",
+              "formula": "N + は + Vật liệu(thấy hình) + で + ／ + Chất liệu(biến chất) + から + 作られます",
+              "formula_tokens": [
+                "N",
+                "は",
+                "Vật liệu(thấy hình)",
+                "で",
+                "／",
+                "Chất liệu(biến chất)",
+                "から",
+                "作られます"
+              ],
+              "explanation": "Nếu nhìn thấy ngay vật liệu dùng 'で' (gỗ làm bàn). Nếu qua quá trình hóa học biến chất dùng 'から' (rượu làm từ gạo).",
+              "level": "N4",
+              "lessonId": 18,
+              "lessonTitle": "Bài 18: Thể bị động (受身形: V-られる)",
+              "examples": [
+                {
+                  "ja": "日本酒は上質なお米とお水から丹精込めて造られます。",
+                  "kana": "にほんしゅはじょうしつなおこめとおみずからたんせいこめてつくられます。",
+                  "vi": "Rượu Sake được ủ kỳ công từ gạo hảo hạng và nguồn nước tinh khiết."
+                }
+              ]
+            },
+            {
+              "id": "n4-g8-4",
+              "title": "N は 昔／昔から ～によって V-られました",
+              "romaji": "~ ni yotte V-raremashita",
+              "meaning": "Được sáng chế / xây dựng bởi ai",
+              "formula": "Tác phẩm / Phát minh + は + Tác giả + によって + V-bị động",
+              "formula_tokens": [
+                "Tác phẩm / Phát minh",
+                "は",
+                "Tác giả",
+                "によって",
+                "V-bị động"
+              ],
+              "explanation": "Dùng 'によって' thay cho 'に' khi nhắc đến tác giả sáng chế, phát minh công trình lịch sử.",
+              "level": "N4",
+              "lessonId": 18,
+              "lessonTitle": "Bài 18: Thể bị động (受身形: V-られる)",
+              "examples": [
+                {
+                  "ja": "この有名な小説は明治時代の文豪によって書かれました。",
+                  "kana": "このゆうめいなしょうせつはめいじじだいのぶんごうによってかかれました。",
+                  "vi": "Cuốn tiểu thuyết lừng danh này được chấp bút bởi đại văn hào thời Minh Trị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 19,
+          "title": "Bài 19: Thể sai khiến & Sai khiến bị động (使役形: V-させる)",
+          "description": "Bắt / Cho phép người khác làm việc và bị bắt buộc phải làm",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g9-1",
+              "title": "Thể sai khiến (使役形: V-せる／させる)",
+              "romaji": "Causative Form",
+              "meaning": "Bắt / Cho phép ai đó làm việc gì",
+              "formula": "Nhóm 1: aせる (読ませる) + Nhóm 2: させる (食べさせる) + Nhóm 3: させる / こさせる",
+              "formula_tokens": [
+                "Nhóm 1: aせる (読ませる)",
+                "Nhóm 2: させる (食べさせる)",
+                "Nhóm 3: させる / こさせる"
+              ],
+              "explanation": "Dùng khi người bề trên bắt ép cấp dưới/con cái làm việc hoặc cho phép đối phương làm điều họ muốn.",
+              "level": "N4",
+              "lessonId": 19,
+              "lessonTitle": "Bài 19: Thể sai khiến & Sai khiến bị động (使役形: V-させる)",
+              "examples": [
+                {
+                  "ja": "母は毎日弟に部屋の片付けと掃除をさせます。",
+                  "kana": "はははまいにちおとうとにへやのかたづけとそうじをさせます。",
+                  "vi": "Mẹ tôi ngày nào cũng bắt em trai dọn dẹp và quét dọn phòng ốc."
+                }
+              ]
+            },
+            {
+              "id": "n4-g9-2",
+              "title": "V-させていただけませんか",
+              "romaji": "V-sasete itadakemasen ka",
+              "meaning": "Xin phép cho tôi được làm V (Xin phép lịch sự cao cấp)",
+              "formula": "V-sai khiến (させて) + いただけませんか",
+              "formula_tokens": [
+                "V-sai khiến (させて)",
+                "いただけませんか"
+              ],
+              "explanation": "Mẫu câu xin phép kinh điển nơi công sở: 'Xin hãy cho phép tôi được làm...'.",
+              "level": "N4",
+              "lessonId": 19,
+              "lessonTitle": "Bài 19: Thể sai khiến & Sai khiến bị động (使役形: V-させる)",
+              "examples": [
+                {
+                  "ja": "本日は体調が優れないため、早退させていただけないでしょうか。",
+                  "kana": "ほんじつはたいちょうがすぐれないため、そうたいさせていただけないでしょうか。",
+                  "vi": "Hôm nay do sức khỏe không tốt, liệu em có thể xin phép về sớm được không ạ?"
+                }
+              ]
+            },
+            {
+              "id": "n4-g9-3",
+              "title": "Thể sai khiến bị động (使役受身: V-させられる)",
+              "romaji": "Causative-Passive Form",
+              "meaning": "Bị bắt buộc phải làm việc gì một cách miễn cưỡng",
+              "formula": "Nhóm 1: asareru (待たされる) + Nhóm 2: saserareru (食べさせられる) + Nhóm 3: させられる / こさせられる",
+              "formula_tokens": [
+                "Nhóm 1: asareru (待たされる)",
+                "Nhóm 2: saserareru (食べさせられる)",
+                "Nhóm 3: させられる / こさせられる"
+              ],
+              "explanation": "Bản thân không muốn nhưng bị người khác cưỡng chế, ép buộc phải làm nên cảm thấy khó chịu.",
+              "level": "N4",
+              "lessonId": 19,
+              "lessonTitle": "Bài 19: Thể sai khiến & Sai khiến bị động (使役形: V-させる)",
+              "examples": [
+                {
+                  "ja": "昨日の飲み会で上司に無理やりカラオケを歌わされました。",
+                  "kana": "きのうののみかいでじょうしにむりやりカラオケをうたわされました。",
+                  "vi": "Trong buổi liên hoan tối qua tôi bị sếp bắt ép hát karaoke một cách miễn cưỡng."
+                }
+              ]
+            },
+            {
+              "id": "n4-g9-4",
+              "title": "V-ずに (Văn viết của ないで)",
+              "romaji": "V-zu ni",
+              "meaning": "Không làm V1 mà làm V2",
+              "formula": "V-ない bỏ ない + ＋ + ずに",
+              "formula_tokens": [
+                "V-ない bỏ ない",
+                "＋",
+                "ずに"
+              ],
+              "explanation": "Dạng văn viết trang trọng của 'ないで'. Riêng 'する' đổi thành 'せずに'.",
+              "level": "N4",
+              "lessonId": 19,
+              "lessonTitle": "Bài 19: Thể sai khiến & Sai khiến bị động (使役形: V-させる)",
+              "examples": [
+                {
+                  "ja": "昨夜は朝まで一睡もせずに試験勉強をやり遂げました。",
+                  "kana": "さくやはあさまでいっすいもせずにしけんべんきょうをやりとげました。",
+                  "vi": "Đêm qua tôi không chợp mắt tí nào mà thức trắng ôn thi tới sáng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 20,
+          "title": "Bài 20: Kính ngữ chuẩn (Tôn kính ngữ & Khiêm nhường ngữ)",
+          "description": "Nâng cao kính trọng đối phương và hạ mình lịch sự nơi công sở",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n4-g10-1",
+              "title": "お ＋ V-thân từ ＋ になります (Tôn kính ngữ quy tắc)",
+              "romaji": "o + V-stem + ni narimasu (Honorific)",
+              "meaning": "Quý ngài / Thầy làm V (Kính trọng hành vi của người trên)",
+              "formula": "お + V-thân từ + になります",
+              "formula_tokens": [
+                "お",
+                "V-thân từ",
+                "になります"
+              ],
+              "explanation": "Nâng cao hành động của sếp, khách hàng hoặc đối tác lên một bậc trang trọng.",
+              "level": "N4",
+              "lessonId": 20,
+              "lessonTitle": "Bài 20: Kính ngữ chuẩn (Tôn kính ngữ & Khiêm nhường ngữ)",
+              "examples": [
+                {
+                  "ja": "社長はすでに新しい事業計画書をお読みになりました。",
+                  "kana": "しゃちょうはすでにあたらしいじぎょうけいかくしょをおよみになりました。",
+                  "vi": "Giám đốc đã đọc xong bản kế hoạch kinh doanh mới rồi ạ."
+                }
+              ]
+            },
+            {
+              "id": "n4-g10-2",
+              "title": "Các động từ Tôn kính ngữ đặc biệt (Sonkeigo)",
+              "romaji": "Special Honorific Verbs",
+              "meaning": "Động từ tôn kính bất quy tắc",
+              "formula": "いらっしゃる (行く/来る/いる) + おっしゃる (言う) + 召し上がる (食べる/飲む) + ご覧になる (見る) + ご存じです (知っている)",
+              "formula_tokens": [
+                "いらっしゃる (行く/来る/いる)",
+                "おっしゃる (言う)",
+                "召し上がる (食べる/飲む)",
+                "ご覧になる (見る)",
+                "ご存じです (知っている)"
+              ],
+              "explanation": "Các động từ biến đổi hoàn toàn để thể hiện sự tôn kính cao nhất với cấp trên và khách hàng.",
+              "level": "N4",
+              "lessonId": 20,
+              "lessonTitle": "Bài 20: Kính ngữ chuẩn (Tôn kính ngữ & Khiêm nhường ngữ)",
+              "examples": [
+                {
+                  "ja": "先生、こちらの温かいお茶をどうぞ召し上がってください。",
+                  "kana": "せんせい、こちらのあたたかいおちゃをどうぞめしあがってください。",
+                  "vi": "Thưa thầy, xin kính mời thầy dùng tách trà nóng này ạ."
+                }
+              ]
+            },
+            {
+              "id": "n4-g10-3",
+              "title": "お ＋ V-thân từ ＋ します／いたします (Khiêm nhường ngữ)",
+              "romaji": "o + V-stem + shimasu (Humble)",
+              "meaning": "Tôi xin phép được làm V giúp quý ngài",
+              "formula": "お / ご + V-thân từ / Danh động từ + します / いたします",
+              "formula_tokens": [
+                "お / ご",
+                "V-thân từ / Danh động từ",
+                "します / いたします"
+              ],
+              "explanation": "Hạ thấp hành động của bản thân hoặc người nhà mình để gián tiếp tôn vinh đối phương lên.",
+              "level": "N4",
+              "lessonId": 20,
+              "lessonTitle": "Bài 20: Kính ngữ chuẩn (Tôn kính ngữ & Khiêm nhường ngữ)",
+              "examples": [
+                {
+                  "ja": "重そうなお荷物を私がお持ちいたします。",
+                  "kana": "おもそうなおにもつをわたしがおもちいたします。",
+                  "vi": "Hành lý trông nặng quá, tôi xin phép được xách giúp quý khách ạ."
+                }
+              ]
+            },
+            {
+              "id": "n4-g10-4",
+              "title": "Các động từ Khiêm nhường ngữ đặc biệt (Kenjougo)",
+              "romaji": "Special Humble Verbs",
+              "meaning": "Động từ khiêm nhường bất quy tắc",
+              "formula": "参る (行く/来る) + 申す (言う) + いただく (食べる/もらう) + 拝見する (見る) + 存じる (知る/思う)",
+              "formula_tokens": [
+                "参る (行く/来る)",
+                "申す (言う)",
+                "いただく (食べる/もらう)",
+                "拝見する (見る)",
+                "存じる (知る/思う)"
+              ],
+              "explanation": "Hạ thấp hành động của người nói: Tôi tên là (と申します), tôi sẽ đến (参ります), tôi xin phép xem (拝見します).",
+              "level": "N4",
+              "lessonId": 20,
+              "lessonTitle": "Bài 20: Kính ngữ chuẩn (Tôn kính ngữ & Khiêm nhường ngữ)",
+              "examples": [
+                {
+                  "ja": "いただいた企画資料を拝見いたしました。大変素晴らしい内容です。",
+                  "kana": "いただいたきかくしりょうをはいけんいたしました。たいへんすばらしいないようです。",
+                  "vi": "Tôi đã kính cẩn xem qua tài liệu quý ngài gửi. Nội dung vô cùng xuất sắc ạ."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "levelName": "N3",
+      "textbook": "Nihongo Soumatome & Mimikara Oboeru N3 (12 Chuyên đề)",
+      "description": "Trung cấp: nguyên nhân lý do logic (わけだ・せいで・おかげで), nghĩa vụ đạo đức (わけにはいかない・ざるを得ない), thời điểm (最中に・うちに・たびに), so sánh mức độ và cảm xúc trào dâng.",
+      "totalLessons": 12,
+      "totalCards": 48,
+      "grammarLessons": [
+        {
+          "lessonId": 21,
+          "title": "Bài 21: Nguyên nhân, Lý do & Đổ lỗi (～わけだ・～せいで・～おかげで)",
+          "description": "Các cấu trúc giải thích nguồn cơn, may mắn và hệ quả tiêu cực",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g1-1",
+              "title": "～わけだ",
+              "romaji": "~ wake da",
+              "meaning": "Thảo nào, hèn chi mà... (Hiểu ra nguyên do hợp lý)",
+              "formula": "Thể thông thường (Futsukei) + わけだ",
+              "formula_tokens": [
+                "Thể thông thường (Futsukei)",
+                "わけだ"
+              ],
+              "explanation": "Dùng khi vừa phát hiện ra sự thật và hiểu ngay nguyên nhân vì sao lại có kết quả như vậy.",
+              "level": "N3",
+              "lessonId": 21,
+              "lessonTitle": "Bài 21: Nguyên nhân, Lý do & Đổ lỗi (～わけだ・～せいで・～おかげで)",
+              "examples": [
+                {
+                  "ja": "朝からずっと雪が降っている。寒いわけだ。",
+                  "kana": "あさからずっとゆきがふっている。さむいわけだ。",
+                  "vi": "Tuyết rơi suốt từ sáng tới giờ. Hèn chi mà trời rét căm căm."
+                }
+              ]
+            },
+            {
+              "id": "n3-g1-2",
+              "title": "～せいで ／ ～せいか",
+              "romaji": "~ sei de / ~ sei ka",
+              "meaning": "Tại vì, chỉ vì ~ (Đổ lỗi cho nguyên nhân xấu)",
+              "formula": "V / Tính từ / N の + せいで",
+              "formula_tokens": [
+                "V / Tính từ / N の",
+                "せいで"
+              ],
+              "explanation": "Dùng khi đổ lỗi cho một nguyên nhân xấu gây ra hậu quả tồi tệ.",
+              "level": "N3",
+              "lessonId": 21,
+              "lessonTitle": "Bài 21: Nguyên nhân, Lý do & Đổ lỗi (～わけだ・～せいで・～おかげで)",
+              "examples": [
+                {
+                  "ja": "昨夜遅くまでスマホをいじっていたせいで、今朝寝坊してしまった。",
+                  "kana": "さくやおそくまでスマホをいじっていたせいで、けさねぼうしてしまった。",
+                  "vi": "Chỉ tại bấm điện thoại tới khuya mà sáng nay tôi bị ngủ quên mất."
+                }
+              ]
+            },
+            {
+              "id": "n3-g1-3",
+              "title": "～おかげで",
+              "romaji": "~ okage de",
+              "meaning": "Nhờ có ~ mà... (Biết ơn nguyên nhân mang lại kết quả tốt)",
+              "formula": "V / Tính từ / N の + おかげで",
+              "formula_tokens": [
+                "V / Tính từ / N の",
+                "おかげで"
+              ],
+              "explanation": "Bày tỏ lòng biết ơn trước sự giúp đỡ hoặc nguyên nhân mang lại thành công, may mắn.",
+              "level": "N3",
+              "lessonId": 21,
+              "lessonTitle": "Bài 21: Nguyên nhân, Lý do & Đổ lỗi (～わけだ・～せいで・～おかげで)",
+              "examples": [
+                {
+                  "ja": "先輩が親身に教えてくれたおかげで、無事に初案件を納品できた。",
+                  "kana": "せんぱいがしんみにおしえてくれたおかげで、ぶじにはつあんけんをのうひんできた。",
+                  "vi": "Nhờ có tiền bối tận tình chỉ bảo mà tôi đã bàn giao trót lọt dự án đầu tay."
+                }
+              ]
+            },
+            {
+              "id": "n3-g1-4",
+              "title": "～ものだから ／ ～もので",
+              "romaji": "~ mono da kara / ~ mono de",
+              "meaning": "Tại vì... (Biện bạch, thanh minh lý do cá nhân)",
+              "formula": "Thể thông thường (Futsukei) + ものだから",
+              "formula_tokens": [
+                "Thể thông thường (Futsukei)",
+                "ものだから"
+              ],
+              "explanation": "Dùng để biện hộ, thanh minh trước lỗi lầm của mình trong giao tiếp hàng ngày.",
+              "level": "N3",
+              "lessonId": 21,
+              "lessonTitle": "Bài 21: Nguyên nhân, Lý do & Đổ lỗi (～わけだ・～せいで・～おかげで)",
+              "examples": [
+                {
+                  "ja": "電車の事故でダイヤが乱れていたものですから、遅刻してしまいました。",
+                  "kana": "でんしゃのじこでダイヤがみだれていたものですから、ちこくしてしまいました。",
+                  "vi": "Tại vì có tai nạn tàu làm rối loạn lịch trình nên tôi mới bị muộn ạ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 22,
+          "title": "Bài 22: Phủ định một phần & Khẳng định phán đoán (～わけではない・～わけがない)",
+          "description": "Các cấu trúc logic phản biện then chốt trong đọc hiểu N3",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g2-1",
+              "title": "～わけではない",
+              "romaji": "~ wake dewa nai",
+              "meaning": "Không hẳn là, không có nghĩa là... (Phủ định một phần)",
+              "formula": "Thể thông thường (Futsukei) + わけではない",
+              "formula_tokens": [
+                "Thể thông thường (Futsukei)",
+                "わけではない"
+              ],
+              "explanation": "Dùng để phủ định sự khái quát hóa tuyệt đối: không hẳn là ghét, không hẳn là không làm được.",
+              "level": "N3",
+              "lessonId": 22,
+              "lessonTitle": "Bài 22: Phủ định một phần & Khẳng định phán đoán (～わけではない・～わけがない)",
+              "examples": [
+                {
+                  "ja": "日本料理が嫌いなわけではないが、生魚だけは苦手なんです。",
+                  "kana": "にほんりょうりがきらいなわけではないが、なまざかなだけはにがてなんです。",
+                  "vi": "Không hẳn là tôi ghét món Nhật, chỉ là riêng cá sống thì tôi không ăn được."
+                }
+              ]
+            },
+            {
+              "id": "n3-g2-2",
+              "title": "～わけがない",
+              "romaji": "~ wake ga nai",
+              "meaning": "Tuyệt đối không có lý nào, làm sao mà có chuyện...",
+              "formula": "Thể thông thường (Futsukei) + わけがない",
+              "formula_tokens": [
+                "Thể thông thường (Futsukei)",
+                "わけがない"
+              ],
+              "explanation": "Khẳng định chắc nịch 100% điều đó là hoàn toàn bất khả thi hoặc phi lý theo lẽ thường.",
+              "level": "N3",
+              "lessonId": 22,
+              "lessonTitle": "Bài 22: Phủ định một phần & Khẳng định phán đoán (～わけではない・～わけがない)",
+              "examples": [
+                {
+                  "ja": "あんなに誠実で真面目な山田さんが嘘をつくわけがない。",
+                  "kana": "あんなにしんじつでまじめなやまださんがうそをつくわけがない。",
+                  "vi": "Người chân thành ngay thẳng như anh Yamada tuyệt đối không có lý nào lại nói dối."
+                }
+              ]
+            },
+            {
+              "id": "n3-g2-3",
+              "title": "～はずだ ／ ～はずがない",
+              "romaji": "~ hazu da / ~ hazu ga nai",
+              "meaning": "Chắc chắn là ~ / Chắc chắn không thể nào là ~",
+              "formula": "Thể thông thường (N の / な) + はずだ",
+              "formula_tokens": [
+                "Thể thông thường (N の / な)",
+                "はずだ"
+              ],
+              "explanation": "Phán đoán có căn cứ xác thực và logic rõ ràng của người nói.",
+              "level": "N3",
+              "lessonId": 22,
+              "lessonTitle": "Bài 22: Phủ định một phần & Khẳng định phán đoán (～わけではない・～わけがない)",
+              "examples": [
+                {
+                  "ja": "昨日確かにカバンに入れたはずなのに、財布が見当たらない。",
+                  "kana": "きのうたしかにかばんにいれたはずなのに、さいふがみあたらない。",
+                  "vi": "Rõ ràng hôm qua chắc chắn tôi đã bỏ vào cặp thế mà giờ lại không thấy ví đâu."
+                }
+              ]
+            },
+            {
+              "id": "n3-g2-4",
+              "title": "～に違いない",
+              "romaji": "~ ni chigainai",
+              "meaning": "Chắc chắn là ~ (Trực giác tin tưởng mãnh liệt)",
+              "formula": "Thể thông thường (bỏ だ) + に違いない",
+              "formula_tokens": [
+                "Thể thông thường (bỏ だ)",
+                "に違いない"
+              ],
+              "explanation": "Người nói tin tưởng chắc chắn vào nhận định của mình dựa trên bằng chứng gián tiếp.",
+              "level": "N3",
+              "lessonId": 22,
+              "lessonTitle": "Bài 22: Phủ định một phần & Khẳng định phán đoán (～わけではない・～わけがない)",
+              "examples": [
+                {
+                  "ja": "あれだけ猛勉強を重ねてきたのだから、彼は必ず合格するに違いない。",
+                  "kana": "あれだけもうべんきょうをかさねてきたのだから、かれはかならずごうかくするにちがいない。",
+                  "vi": "Ôn luyện bạt mạng đến mức ấy thì anh ấy chắc chắn sẽ thi đỗ thôi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 23,
+          "title": "Bài 23: Nghĩa vụ & Tình thế khó xử (～わけにはいかない・～ざるを得ない)",
+          "description": "Các cấu trúc băn khoăn về mặt đạo đức xã hội và trách nhiệm",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g3-1",
+              "title": "V-る ＋ わけにはいかない",
+              "romaji": "V-ru + wake ni wa ikanai",
+              "meaning": "Không thể làm V (Vì đạo đức / Lương tâm / Trách nhiệm)",
+              "formula": "V-thể từ điển + わけにはいかない",
+              "formula_tokens": [
+                "V-thể từ điển",
+                "わけにはいかない"
+              ],
+              "explanation": "Dù bản thân muốn làm nhưng vì chuẩn mực xã hội hoặc nghĩa vụ nên không thể làm được.",
+              "level": "N3",
+              "lessonId": 23,
+              "lessonTitle": "Bài 23: Nghĩa vụ & Tình thế khó xử (～わけにはいかない・～ざるを得ない)",
+              "examples": [
+                {
+                  "ja": "明日は大事なプレゼンの本番だから、風邪でも休むわけにはいかない。",
+                  "kana": "あすはだいじなプレゼンのほんばんだから、かぜでもやすむわけにはいかない。",
+                  "vi": "Mai là buổi thuyết trình trọng đại nên dù bị cảm tôi cũng không thể nghỉ được."
+                }
+              ]
+            },
+            {
+              "id": "n3-g3-2",
+              "title": "V-ない ＋ わけにはいかない",
+              "romaji": "V-nai + wake ni wa ikanai",
+              "meaning": "Đành phải làm V, không thể không làm V",
+              "formula": "V-ない + わけにはいかない",
+              "formula_tokens": [
+                "V-ない",
+                "わけにはいかない"
+              ],
+              "explanation": "Áp lực trách nhiệm buộc mình phải làm việc đó dù có thể không thực sự muốn.",
+              "level": "N3",
+              "lessonId": 23,
+              "lessonTitle": "Bài 23: Nghĩa vụ & Tình thế khó xử (～わけにはいかない・～ざるを得ない)",
+              "examples": [
+                {
+                  "ja": "お世話になった先輩の送別会だから、参加しないわけにはいかない。",
+                  "kana": "おせわになったせんぱいのそうべつかいだから、さんかしないわけにはいかない。",
+                  "vi": "Tiệc chia tay người anh đã cưu mang mình nên tôi không thể không đi được."
+                }
+              ]
+            },
+            {
+              "id": "n3-g3-3",
+              "title": "V-ざるを得ない",
+              "romaji": "V-zaru o enai",
+              "meaning": "Đành phải, buộc phải làm V (Không còn sự lựa chọn nào khác)",
+              "formula": "V-ない(bỏ ない) + ざるを得ない (する→せざるを得ない)",
+              "formula_tokens": [
+                "V-ない(bỏ ない) + ざるを得ない (する→せざるを得ない)"
+              ],
+              "explanation": "Tình thế éo le ép buộc bản thân phải đưa ra quyết định mà lòng không hề mong muốn.",
+              "level": "N3",
+              "lessonId": 23,
+              "lessonTitle": "Bài 23: Nghĩa vụ & Tình thế khó xử (～わけにはいかない・～ざるを得ない)",
+              "examples": [
+                {
+                  "ja": "これだけ赤字が拡大しては、事業を縮小せざるを得ない。",
+                  "kana": "これだけあかじがかくだいしては、じぎょうをしゅくしょうせざるをえない。",
+                  "vi": "Thua lỗ phình to tới mức này thì đành phải thu hẹp mảng kinh doanh thôi."
+                }
+              ]
+            },
+            {
+              "id": "n3-g3-4",
+              "title": "V-かねる",
+              "romaji": "V-kaneru",
+              "meaning": "Khó lòng mà làm được, xin phép từ chối (Văn phong từ chối nhã nhặn)",
+              "formula": "V-bỏ ます + かねる",
+              "formula_tokens": [
+                "V-bỏ ます",
+                "かねる"
+              ],
+              "explanation": "Cách từ chối khéo léo của người Nhật trong thương mại: về mặt tâm lý rất muốn nhưng điều kiện không cho phép.",
+              "level": "N3",
+              "lessonId": 23,
+              "lessonTitle": "Bài 23: Nghĩa vụ & Tình thế khó xử (～わけにはいかない・～ざるを得ない)",
+              "examples": [
+                {
+                  "ja": "お客様のご要望には大変恐縮ながら応じかねます。",
+                  "kana": "おきゃくさまのごようぼうにはたいへんきょうしゅくながらおうじかねます。",
+                  "vi": "Chúng tôi vô cùng áy náy nhưng khó lòng đáp ứng yêu cầu của quý khách."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 24,
+          "title": "Bài 24: Thời điểm & Khoảnh khắc hành động (～最中に・～うちに・～たびに)",
+          "description": "Các cấu trúc thời gian tinh tế trong tiếng Nhật trung cấp",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g4-1",
+              "title": "V-ている／Nの ＋ 最中に",
+              "romaji": "~ saichuu ni",
+              "meaning": "Đúng vào lúc đang hăng say làm việc thì... (Bị xen ngang)",
+              "formula": "V-ている / N の + 最中に",
+              "formula_tokens": [
+                "V-ている / N の",
+                "最中に"
+              ],
+              "explanation": "Đúng khoảnh khắc cao trào của hành động thì có một sự kiện bất ngờ ập đến làm gián đoạn.",
+              "level": "N3",
+              "lessonId": 24,
+              "lessonTitle": "Bài 24: Thời điểm & Khoảnh khắc hành động (～最中に・～うちに・～たびに)",
+              "examples": [
+                {
+                  "ja": "大切な会議の最中に、突然スマホが大きな音で鳴り響いた。",
+                  "kana": "たいせつなかいぎのさいちゅうに、とつぜんスマホがおおきなおとでなりひびいた。",
+                  "vi": "Đúng lúc cuộc họp quan trọng đang diễn ra thì điện thoại reo vang ầm ĩ."
+                }
+              ]
+            },
+            {
+              "id": "n3-g4-2",
+              "title": "V-る／ない／Nの ＋ うちに",
+              "romaji": "~ uchi ni",
+              "meaning": "Tranh thủ lúc còn... (Kẻo trạng thái thuận lợi qua mất)",
+              "formula": "V-る / V-ない / Tính từ / N の + うちに",
+              "formula_tokens": [
+                "V-る / V-ない / Tính từ / N の",
+                "うちに"
+              ],
+              "explanation": "Tranh thủ khi điều kiện còn đang tốt đẹp để làm ngay kẻo sau đó sẽ không còn cơ hội.",
+              "level": "N3",
+              "lessonId": 24,
+              "lessonTitle": "Bài 24: Thời điểm & Khoảnh khắc hành động (～最中に・～うちに・～たびに)",
+              "examples": [
+                {
+                  "ja": "スープが温かいうちにどうぞ召し上がってください。",
+                  "kana": "スープがあたたかいうちにどうぞめしあがってください。",
+                  "vi": "Xin mời dùng súp trong lúc còn đang nóng hổi kẻo nguội."
+                }
+              ]
+            },
+            {
+              "id": "n3-g4-3",
+              "title": "V-る／Nの ＋ たびに",
+              "romaji": "~ tabi ni",
+              "meaning": "Mỗi lần... là lại cứ... (Lặp đi lặp lại không đổi)",
+              "formula": "V-thể từ điển / N の + たびに",
+              "formula_tokens": [
+                "V-thể từ điển / N の",
+                "たびに"
+              ],
+              "explanation": "Cứ mỗi lần sự việc A xảy ra là kéo theo cùng một kết quả hoặc cảm xúc B quen thuộc.",
+              "level": "N3",
+              "lessonId": 24,
+              "lessonTitle": "Bài 24: Thời điểm & Khoảnh khắc hành động (～最中に・～うちに・～たびに)",
+              "examples": [
+                {
+                  "ja": "この古い家族写真を見るたびに、故郷の母の温もりを思い出す。",
+                  "kana": "このふるいかぞくしゃしんをみるたびに、こきょうのははのぬくもりをおもいだす。",
+                  "vi": "Mỗi lần nhìn bức ảnh gia đình xưa này là tôi lại nhớ hơi ấm của mẹ nơi quê nhà."
+                }
+              ]
+            },
+            {
+              "id": "n3-g4-4",
+              "title": "V-る／た ＋ ついでに",
+              "romaji": "~ tsuide ni",
+              "meaning": "Nhân tiện tiện thể làm việc chính kết hợp việc phụ",
+              "formula": "V-る / V-た / N の + ついでに",
+              "formula_tokens": [
+                "V-る / V-た / N の",
+                "ついでに"
+              ],
+              "explanation": "Tiện công thực hiện mục đích chính A thì làm luôn việc phụ B để đỡ tốn công sức.",
+              "level": "N3",
+              "lessonId": 24,
+              "lessonTitle": "Bài 24: Thời điểm & Khoảnh khắc hành động (～最中に・～うちに・～たびに)",
+              "examples": [
+                {
+                  "ja": "スーパーへ買い物へ行ったついでに、クリーニングの服を出してきた。",
+                  "kana": "スーパーへかいものへいったついでに、クリーニングのふくをだしてきた。",
+                  "vi": "Tiện thể đi siêu thị mua sắm tôi ghé gửi luôn quần áo giặt là."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 25,
+          "title": "Bài 25: Phạm vi đối chiếu & Quan điểm (～に対して・～に関して・～にとって)",
+          "description": "Các cấu trúc giới từ bổ nghĩa quan hệ xã hội trong kỳ thi JLPT",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g5-1",
+              "title": "N ＋ に対して",
+              "romaji": "N + ni taishite",
+              "meaning": "Đối với ai đó / Trái ngược tương phản với...",
+              "formula": "N + に対して / に対する N",
+              "formula_tokens": [
+                "N",
+                "に対して / に対する N"
+              ],
+              "explanation": "Có 2 nghĩa chính: (1) Hướng thái độ hành vi tới đối tượng; (2) So sánh tương phản 180 độ giữa hai vế.",
+              "level": "N3",
+              "lessonId": 25,
+              "lessonTitle": "Bài 25: Phạm vi đối chiếu & Quan điểm (～に対して・～に関して・～にとって)",
+              "examples": [
+                {
+                  "ja": "お客様に対しては常に丁寧な言葉遣いと礼儀を心がける。",
+                  "kana": "おきゃくさまにたいしてはつねにていねいなことばづかいとれいぎをこころがける。",
+                  "vi": "Đối với khách hàng phải luôn khắc ghi lời ăn tiếng nói nhã nhặn và lễ độ."
+                }
+              ]
+            },
+            {
+              "id": "n3-g5-2",
+              "title": "N ＋ に関して",
+              "romaji": "N + ni kanshite",
+              "meaning": "Về vấn đề N, liên quan tới N (Trang trọng hơn について)",
+              "formula": "N + に関して / に関する N",
+              "formula_tokens": [
+                "N",
+                "に関して / に関する N"
+              ],
+              "explanation": "Dùng trong văn bản báo cáo, học thuật để nói về một chủ đề nghiên cứu hoặc sự vụ.",
+              "level": "N3",
+              "lessonId": 25,
+              "lessonTitle": "Bài 25: Phạm vi đối chiếu & Quan điểm (～に対して・～に関して・～にとって)",
+              "examples": [
+                {
+                  "ja": "新製品の安全性に関する詳しい調査報告書を作成した。",
+                  "kana": "しんせいひんのあんぜんせいにかんするくわしいちょうさほうこくしょをさくせいした。",
+                  "vi": "Đã lập bản báo cáo điều tra chi tiết liên quan tới độ an toàn của sản phẩm mới."
+                }
+              ]
+            },
+            {
+              "id": "n3-g5-3",
+              "title": "N ＋ にとって",
+              "romaji": "N + ni totte",
+              "meaning": "Đối với N (Từ góc nhìn, lập trường đánh giá của N)",
+              "formula": "N(người/tổ chức) + にとって",
+              "formula_tokens": [
+                "N(người/tổ chức)",
+                "にとって"
+              ],
+              "explanation": "Đứng từ lập trường cá nhân hoặc góc nhìn của một đối tượng để đưa ra đánh giá, phán xét.",
+              "level": "N3",
+              "lessonId": 25,
+              "lessonTitle": "Bài 25: Phạm vi đối chiếu & Quan điểm (～に対して・～に関して・～にとって)",
+              "examples": [
+                {
+                  "ja": "健康はお金では決して買うことのできない、誰にとっても宝物だ。",
+                  "kana": "けんこうはおかねではけっしてかうことのできない、だれにとってもたからものだ。",
+                  "vi": "Sức khỏe là thứ tiền bạc không mua nổi, đối với bất kỳ ai cũng là báu vật."
+                }
+              ]
+            },
+            {
+              "id": "n3-g5-4",
+              "title": "N ＋ に基づいて",
+              "romaji": "N + ni motozuite",
+              "meaning": "Dựa trên cơ sở, căn cứ theo N",
+              "formula": "N + に基づいて / に基づく N",
+              "formula_tokens": [
+                "N",
+                "に基づいて / に基づく N"
+              ],
+              "explanation": "Dùng pháp luật, dữ liệu khảo sát thực tế làm căn cứ nền tảng để hành động.",
+              "level": "N3",
+              "lessonId": 25,
+              "lessonTitle": "Bài 25: Phạm vi đối chiếu & Quan điểm (～に対して・～に関して・～にとって)",
+              "examples": [
+                {
+                  "ja": "厳密なアンケート調査のデータに基づいて、新しい戦略を練る。",
+                  "kana": "げんみつなアンケートちょうさのデータにもとづいて、あたらしいせんりゃくをねる。",
+                  "vi": "Hoạch định chiến lược mới dựa trên căn cứ số liệu khảo sát chặt chẽ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 26,
+          "title": "Bài 26: Mức độ so sánh & Cực hạn (～くらい・～ほど・～くらいなら)",
+          "description": "Biểu thị mức độ đến nỗi mà và sự lựa chọn thà rằng",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g6-1",
+              "title": "～くらい ／ ～ほど",
+              "romaji": "~ kurai / ~ hodo",
+              "meaning": "Đến mức mà, đến nỗi mà... (Mức độ cao)",
+              "formula": "V / Tính từ / N + くらい / ほど",
+              "formula_tokens": [
+                "V / Tính từ / N",
+                "くらい / ほど"
+              ],
+              "explanation": "Diễn tả mức độ sự việc đạt đến độ làm người nói kinh ngạc (đau đến rơi nước mắt, bận không thở nổi).",
+              "level": "N3",
+              "lessonId": 26,
+              "lessonTitle": "Bài 26: Mức độ so sánh & Cực hạn (～くらい・～ほど・～くらいなら)",
+              "examples": [
+                {
+                  "ja": "昨日のマラソン大会は、足が棒になるほど疲れ果てました。",
+                  "kana": "きのうのマラソンたいかいは、あしがぼうになるほどつかれはてました。",
+                  "vi": "Giải chạy việt dã hôm qua mệt lả tới mức chân như khúc gỗ."
+                }
+              ]
+            },
+            {
+              "id": "n3-g6-2",
+              "title": "N ほど ～はない",
+              "romaji": "N hodo ~ wa nai",
+              "meaning": "Không có gì bằng N, không ai bằng N (So sánh tuyệt đối)",
+              "formula": "N + ほど + Tính từ + はない",
+              "formula_tokens": [
+                "N",
+                "ほど",
+                "Tính từ",
+                "はない"
+              ],
+              "explanation": "Khẳng định chủ quan của người nói rằng N là đối tượng số một về tính chất đó.",
+              "level": "N3",
+              "lessonId": 26,
+              "lessonTitle": "Bài 26: Mức độ so sánh & Cực hạn (～くらい・～ほど・～くらいなら)",
+              "examples": [
+                {
+                  "ja": "一生懸命働いた後に飲む一杯のビールほど美味いものはない。",
+                  "kana": "いっしょうけんめいはたらいたあとにのむいっぱいのビールほどあまいものはない。",
+                  "vi": "Không có thứ gì sảng khoái bằng một ly bia mát lạnh sau ngày dài làm việc hết mình."
+                }
+              ]
+            },
+            {
+              "id": "n3-g6-3",
+              "title": "V-る ＋ くらいなら",
+              "romaji": "V-ru + kurai nara",
+              "meaning": "Nếu phải làm A thì thà làm B còn hơn",
+              "formula": "V-thể từ điển + くらいなら + V2-ほうがましだ / いい",
+              "formula_tokens": [
+                "V-thể từ điển",
+                "くらいなら",
+                "V2-ほうがましだ / いい"
+              ],
+              "explanation": "So sánh 2 lựa chọn tồi tệ: thà chọn giải pháp B còn hơn là phải chịu đựng nỗi kinh hoàng A.",
+              "level": "N3",
+              "lessonId": 26,
+              "lessonTitle": "Bài 26: Mức độ so sánh & Cực hạn (～くらい・～ほど・～くらいなら)",
+              "examples": [
+                {
+                  "ja": "あんな理不尽な上司に頭を下げるくらいなら、会社を辞めたほうがましだ。",
+                  "kana": "あんなりふじんなじょうしにあたまをさげるくらいなら、かいしゃをやめたほうがましだ。",
+                  "vi": "Nếu phải cúi đầu trước tay sếp vô lý đến thế thì thà bỏ việc còn hơn."
+                }
+              ]
+            },
+            {
+              "id": "n3-g6-4",
+              "title": "～ば ～ほど",
+              "romaji": "~ ba ~ hodo",
+              "meaning": "Càng... thì lại càng...",
+              "formula": "V-ば + V-る ほど / Tính từ ほど",
+              "formula_tokens": [
+                "V-ば",
+                "V-る ほど / Tính từ ほど"
+              ],
+              "explanation": "Biểu thị sự phát triển tỉ lệ thuận: cấp độ A càng tăng thì kết quả B càng gia tăng theo.",
+              "level": "N3",
+              "lessonId": 26,
+              "lessonTitle": "Bài 26: Mức độ so sánh & Cực hạn (～くらい・～ほど・～くらいなら)",
+              "examples": [
+                {
+                  "ja": "外国語は使えば使うほど、自然と上達していくものです。",
+                  "kana": "がいこくごはつかえばつかうほど、しぜんとじょうたつしていくものです。",
+                  "vi": "Ngoại ngữ thì càng chịu khó sử dụng lại càng tự nhiên tiến bộ nhanh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 27,
+          "title": "Bài 27: Cảm xúc trào dâng (～たまらない・～てしょうがない・～てならない)",
+          "description": "Các cấu trúc diễn tả cảm xúc cơ thể và tâm trạng không kìm nén được",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g7-1",
+              "title": "V-て／Tính từ ＋ たまらない",
+              "romaji": "~ te tamaranai",
+              "meaning": "... không chịu nổi, vô cùng... (Bứt rứt ham muốn)",
+              "formula": "V-て / Tính từ-くて / で + たまらない",
+              "formula_tokens": [
+                "V-て / Tính từ-くて / で",
+                "たまらない"
+              ],
+              "explanation": "Cảm giác bản năng cơ thể hoặc khát khao mãnh liệt đến mức không thể chịu đựng được (nóng, ngứa, muốn ăn).",
+              "level": "N3",
+              "lessonId": 27,
+              "lessonTitle": "Bài 27: Cảm xúc trào dâng (～たまらない・～てしょうがない・～てならない)",
+              "examples": [
+                {
+                  "ja": "猛暑の中を長時間歩いてきたので、冷たい水が飲みたくてたまらない。",
+                  "kana": "もうしょのなかをちょうじかんあるいてきたので、つめたいみずがのみたくてたまらない。",
+                  "vi": "Đi bộ ngoài trời nắng gắt nên tôi khát nước lạnh không thể nào chịu nổi."
+                }
+              ]
+            },
+            {
+              "id": "n3-g7-2",
+              "title": "V-て／Tính từ ＋ しょうがない",
+              "romaji": "~ te shouganai",
+              "meaning": "... hết sức, không biết làm sao (Tâm lý tự nhiên trào dâng)",
+              "formula": "V-て / Tính từ-くて / で + しょうがない / 仕方がない",
+              "formula_tokens": [
+                "V-て / Tính từ-くて / で",
+                "しょうがない / 仕方がない"
+              ],
+              "explanation": "Diễn tả tâm trạng xót xa, tiếc nuối, lo lắng hoặc buồn ngủ phát sinh tự nhiên từ bên trong.",
+              "level": "N3",
+              "lessonId": 27,
+              "lessonTitle": "Bài 27: Cảm xúc trào dâng (～たまらない・～てしょうがない・～てならない)",
+              "examples": [
+                {
+                  "ja": "初めての一人暮らしは、夜になると寂しくてしょうがない。",
+                  "kana": "はじめてのひとりぐらしは、よるになるとさびしくてしょうがない。",
+                  "vi": "Lần đầu sống tự lập một mình cứ về đêm là thấy cô đơn hết sức."
+                }
+              ]
+            },
+            {
+              "id": "n3-g7-3",
+              "title": "V-て／Tính từ ＋ ならない",
+              "romaji": "~ te naranai",
+              "meaning": "Vô cùng... khôn xiết (Văn viết trang trọng hơn しょうがない)",
+              "formula": "V-て / Tính từ-くて / で + ならない",
+              "formula_tokens": [
+                "V-て / Tính từ-くて / で",
+                "ならない"
+              ],
+              "explanation": "Thường đi kèm với các từ chỉ cảm xúc tự nhiên: lo âu (心配でならない), tò mò (気になってならない).",
+              "level": "N3",
+              "lessonId": 27,
+              "lessonTitle": "Bài 27: Cảm xúc trào dâng (～たまらない・～てしょうがない・～てならない)",
+              "examples": [
+                {
+                  "ja": "故郷に残してきた高齢の両親の体調が心配でならない。",
+                  "kana": "こきょうにのこしてきたこうれいのごりょうしんのたいちょうがしんぱいでならない。",
+                  "vi": "Tôi vô cùng lo lắng khôn xiết cho sức khỏe của cha mẹ già nơi quê nhà."
+                }
+              ]
+            },
+            {
+              "id": "n3-g7-4",
+              "title": "～げ (Vẻ ngoài có nét ~)",
+              "romaji": "~ ge",
+              "meaning": "Có vẻ, đượm nét ~",
+              "formula": "Tính từ い bỏ い / Tính từ な + げ",
+              "formula_tokens": [
+                "Tính từ い bỏ い / Tính từ な",
+                "げ"
+              ],
+              "explanation": "Cách diễn đạt văn chương chỉ nét mặt, ánh mắt hoặc thái độ toát ra vẻ gì đó (buồn bã 悲しげ, tự tin 自信ありげ).",
+              "level": "N3",
+              "lessonId": 27,
+              "lessonTitle": "Bài 27: Cảm xúc trào dâng (～たまらない・～てしょうがない・～てならない)",
+              "examples": [
+                {
+                  "ja": "彼女は何か言いたげな表情でこちらを見つめていた。",
+                  "kana": "かのじょはなにかいいたげなひょうじょうでこちらをみつめていた。",
+                  "vi": "Cô ấy nhìn chăm chú vào tôi với nét mặt đượm vẻ như muốn nói điều gì."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 28,
+          "title": "Bài 28: Trạng thái tiêu cực & Duy trì (～っぱなし・～だらけ・～気味)",
+          "description": "Các hình thái diễn tả trạng thái bừa bãi, phủ kín điều xấu và hơi có dấu hiệu",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g8-1",
+              "title": "V-っぱなし",
+              "romaji": "V-ppanashi",
+              "meaning": "Cứ để nguyên như thế mà không chịu dọn / Làm suốt liên tục",
+              "formula": "V-bỏ ます + っぱなし",
+              "formula_tokens": [
+                "V-bỏ ます",
+                "っぱなし"
+              ],
+              "explanation": "Mang sắc thái phê phán khi người làm để mặc trạng thái dở dang (bật đèn cả đêm, đứng suốt trên tàu).",
+              "level": "N3",
+              "lessonId": 28,
+              "lessonTitle": "Bài 28: Trạng thái tiêu cực & Duy trì (～っぱなし・～だらけ・～気味)",
+              "examples": [
+                {
+                  "ja": "部屋のエアコンをつけっぱなしで外出してしまった。",
+                  "kana": "へやのエアコンをつけっぱなしでがいしゅつしてしまった。",
+                  "vi": "Tôi lỡ ra ngoài mà cứ để nguyên máy lạnh bật phà phà suốt."
+                }
+              ]
+            },
+            {
+              "id": "n3-g8-2",
+              "title": "N ＋ だらけ",
+              "romaji": "N + darake",
+              "meaning": "Đầy rẫy toàn là N (Toàn những thứ bẩn thỉu, xấu xí)",
+              "formula": "N(tiêu cực) + だらけ",
+              "formula_tokens": [
+                "N(tiêu cực)",
+                "だらけ"
+              ],
+              "explanation": "Bề mặt phủ kín toàn những điều khó chịu tiêu cực: đầy bùn (泥だらけ), đầy lỗi sai (間違いだらけ).",
+              "level": "N3",
+              "lessonId": 28,
+              "lessonTitle": "Bài 28: Trạng thái tiêu cực & Duy trì (～っぱなし・～だらけ・～気味)",
+              "examples": [
+                {
+                  "ja": "急いで書いた彼のレポートは誤字や脱字だらけだった。",
+                  "kana": "いそいでかいたかれのレポートはごじやだつじだらけだった。",
+                  "vi": "Bản báo cáo viết vội của cậu ta đầy rẫy toàn lỗi chính tả và sót chữ."
+                }
+              ]
+            },
+            {
+              "id": "n3-g8-3",
+              "title": "V-bỏ ます／N ＋ 気味 (ぎみ)",
+              "romaji": "~ gimi",
+              "meaning": "Hơi có chiều hướng, có triệu chứng hơi...",
+              "formula": "V-thân từ / N + 気味 (ぎみ)",
+              "formula_tokens": [
+                "V-thân từ / N",
+                "気味 (ぎみ)"
+              ],
+              "explanation": "Diễn tả trạng thái tiêu cực đang có triệu chứng chớm bắt đầu: hơi cảm (風邪気味), hơi béo lên (太り気味).",
+              "level": "N3",
+              "lessonId": 28,
+              "lessonTitle": "Bài 28: Trạng thái tiêu cực & Duy trì (～っぱなし・～だらけ・～気味)",
+              "examples": [
+                {
+                  "ja": "最近連日の残業で寝不足気味だから、今夜は早めに寝よう。",
+                  "kana": "さいきんれんじつのざんぎょうでねぶそくぎみだから、こんやははやめにねよう。",
+                  "vi": "Dạo này tăng ca liên tục nên hơi thiếu ngủ, tối nay phải ngủ sớm thôi."
+                }
+              ]
+            },
+            {
+              "id": "n3-g8-4",
+              "title": "N ＋ っぽい",
+              "romaji": "N + ppoi",
+              "meaning": "Có thiên hướng, hay... / Trông như...",
+              "formula": "N / V-thân từ / Tính từ + っぽい",
+              "formula_tokens": [
+                "N / V-thân từ / Tính từ",
+                "っぽい"
+              ],
+              "explanation": "Thiên hướng tính cách hoặc vẻ ngoài: dễ cáu giận (怒りっぽい), mau quên (忘れっぽい), trẻ con (子供っぽい).",
+              "level": "N3",
+              "lessonId": 28,
+              "lessonTitle": "Bài 28: Trạng thái tiêu cực & Duy trì (～っぱなし・～だらけ・～気味)",
+              "examples": [
+                {
+                  "ja": "年を取るにつれて、最近物忘れっぽくなって困っている。",
+                  "kana": "としをとるにつれて、さいきんものわすれっぽくなってこまっている。",
+                  "vi": "Càng nhiều tuổi dạo này càng hay mau quên đến là khổ sở."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 29,
+          "title": "Bài 29: Phương tiện, Cơ sở & Thông qua (～を通じて・～をもとに・～通りに)",
+          "description": "Các cấu trúc chỉ kênh trung gian và thực hiện y như mẫu",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g9-1",
+              "title": "N ＋ を通じて (つうじて) ／ を通して (とおして)",
+              "romaji": "N + o tsuujite / o tooshite",
+              "meaning": "Thông qua kênh trung gian N / Suốt cả khoảng thời gian N",
+              "formula": "N + を通じて / を通して",
+              "formula_tokens": [
+                "N",
+                "を通じて / を通して"
+              ],
+              "explanation": "Có 2 nghĩa: (1) Nhờ qua phương tiện trung gian (bạn bè, internet); (2) Diễn ra xuyên suốt chu kỳ thời gian (quanh năm 四季を通じて).",
+              "level": "N3",
+              "lessonId": 29,
+              "lessonTitle": "Bài 29: Phương tiện, Cơ sở & Thông qua (～を通じて・～をもとに・～通りに)",
+              "examples": [
+                {
+                  "ja": "ボランティア活動を通じて、国境を越えた生涯の友人を得た。",
+                  "kana": "ボランティアかつどうをつうじて、こっきょうをこえたしょうがいのゆうじんをえた。",
+                  "vi": "Thông qua hoạt động tình nguyện tôi đã có được những người bạn tri kỷ vượt biên giới."
+                }
+              ]
+            },
+            {
+              "id": "n3-g9-2",
+              "title": "N ＋ をもとに (して)",
+              "romaji": "N + o moto ni (shite)",
+              "meaning": "Lấy N làm chất liệu, phỏng theo N",
+              "formula": "N + をもとに / をもとにした N",
+              "formula_tokens": [
+                "N",
+                "をもとに / をもとにした N"
+              ],
+              "explanation": "Lấy sự kiện lịch sử, truyện có thật làm chất liệu cảm hứng để sáng tác phim ảnh, tác phẩm.",
+              "level": "N3",
+              "lessonId": 29,
+              "lessonTitle": "Bài 29: Phương tiện, Cơ sở & Thông qua (～を通じて・～をもとに・～通りに)",
+              "examples": [
+                {
+                  "ja": "この感動的な映画は実話をもとにして制作された名作です。",
+                  "kana": "このかんどうてきなえいがはじつわをもとにしてせいさくされためいさくです。",
+                  "vi": "Bộ phim cảm động này là kiệt tác được dựng nên dựa trên câu chuyện có thật."
+                }
+              ]
+            },
+            {
+              "id": "n3-g9-3",
+              "title": "V-る／た／Nの ＋ とおりに",
+              "romaji": "~ toori ni",
+              "meaning": "Đúng y như, làm theo đúng như...",
+              "formula": "V-る / V-た / N の + とおりに",
+              "formula_tokens": [
+                "V-る / V-た / N の",
+                "とおりに"
+              ],
+              "explanation": "Thực hiện hành động sao chép chính xác không sai lệch theo công thức, bản đồ hoặc hướng dẫn.",
+              "level": "N3",
+              "lessonId": 29,
+              "lessonTitle": "Bài 29: Phương tiện, Cơ sở & Thông qua (～を通じて・～をもとに・～通りに)",
+              "examples": [
+                {
+                  "ja": "レシピに書いてあるとおりに作ったら、上手にケーキが焼けた。",
+                  "kana": "レシピにかいてあるとおりにつくったら、じょうずにケーキがやけた。",
+                  "vi": "Làm đúng y như trong công thức hướng dẫn thì nướng bánh ngon tuyệt vời."
+                }
+              ]
+            },
+            {
+              "id": "n3-g9-4",
+              "title": "N ＋ を中心に (ちゅうしんに)",
+              "romaji": "N + o chuushin ni",
+              "meaning": "Lấy N làm trọng tâm, tâm điểm",
+              "formula": "N + を中心に / を中心として",
+              "formula_tokens": [
+                "N",
+                "を中心に / を中心として"
+              ],
+              "explanation": "Tập trung xoay quanh một cá nhân thủ lĩnh hoặc một địa bàn trung tâm cốt lõi.",
+              "level": "N3",
+              "lessonId": 29,
+              "lessonTitle": "Bài 29: Phương tiện, Cơ sở & Thông qua (～を通じて・～をもとに・～通りに)",
+              "examples": [
+                {
+                  "ja": "若手エンジニアを中心とする開発チームが新システムを立ち上げた。",
+                  "kana": "わかてエンジニアをちゅうしんとするかいはつチームがあたらしいシステムをたちあげた。",
+                  "vi": "Đội ngũ phát triển với nòng cốt là các kỹ sư trẻ đã vận hành hệ thống mới."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 30,
+          "title": "Bài 30: Điều kiện tối thiểu & Khuyên răn N3 (～さえ～ば・～べきだ・～ことだ)",
+          "description": "Các mẫu câu mệnh đề điều kiện duy nhất và lời khuyên mang tính giáo huấn",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g10-1",
+              "title": "N ＋ さえ ＋ V-ば",
+              "romaji": "N + sae + V-ba",
+              "meaning": "Chỉ cần... là đủ (Điều kiện tối thiểu duy nhất)",
+              "formula": "N + さえ + V-ば / なら",
+              "formula_tokens": [
+                "N",
+                "さえ",
+                "V-ば / なら"
+              ],
+              "explanation": "Chỉ cần thỏa mãn duy nhất một điều kiện tiên quyết này thì mọi việc phía sau sẽ êm xuôi.",
+              "level": "N3",
+              "lessonId": 30,
+              "lessonTitle": "Bài 30: Điều kiện tối thiểu & Khuyên răn N3 (～さえ～ば・～べきだ・～ことだ)",
+              "examples": [
+                {
+                  "ja": "体さえ健康であれば、どんな困難も乗り越えていける。",
+                  "kana": "からださえけんこうであれば、どんなこんなんものりこえていける。",
+                  "vi": "Chỉ cần thân thể khỏe mạnh thì bất kỳ nghịch cảnh nào cũng vượt qua được."
+                }
+              ]
+            },
+            {
+              "id": "n3-g10-2",
+              "title": "V-る ＋ べきだ ／ べきではない",
+              "romaji": "V-ru + beki da",
+              "meaning": "Nên làm / Không nên làm (Đạo lý đương nhiên theo chuẩn mực xã hội)",
+              "formula": "V-thể từ điển (する→すべき) + べきだ / べきではない",
+              "formula_tokens": [
+                "V-thể từ điển (する→すべき)",
+                "べきだ / べきではない"
+              ],
+              "explanation": "Mang sắc thái luân lý đạo đức mạnh mẽ hơn 'ほうがいい': đó là điều hiển nhiên phải làm.",
+              "level": "N3",
+              "lessonId": 30,
+              "lessonTitle": "Bài 30: Điều kiện tối thiểu & Khuyên răn N3 (～さえ～ば・～べきだ・～ことだ)",
+              "examples": [
+                {
+                  "ja": "約束した期日は何があっても絶対に守るべきだ。",
+                  "kana": "やくそくしたきじつはなにがあってもぜったいにまもるべきだ。",
+                  "vi": "Thời hạn đã hứa thì dù có chuyện gì xảy ra cũng tuyệt đối phải giữ đúng."
+                }
+              ]
+            },
+            {
+              "id": "n3-g10-3",
+              "title": "V-る／ない ＋ ことだ",
+              "romaji": "V-ru / nai + koto da",
+              "meaning": "Cách tốt nhất là nên làm V (Lời khuyên trực tiếp của người đi trước)",
+              "formula": "V-thể từ điển / V-ない + ことだ",
+              "formula_tokens": [
+                "V-thể từ điển / V-ない",
+                "ことだ"
+              ],
+              "explanation": "Người có kinh nghiệm khuyên bảo người khác giải pháp tối ưu nhất để đạt mục tiêu.",
+              "level": "N3",
+              "lessonId": 30,
+              "lessonTitle": "Bài 30: Điều kiện tối thiểu & Khuyên răn N3 (～さえ～ば・～べきだ・～ことだ)",
+              "examples": [
+                {
+                  "ja": "日本語が上手になりたければ、恥ずかしがらずに話すことだ。",
+                  "kana": "にほんごがじょうずになりたければ、はずかしがらずにはなすことだ。",
+                  "vi": "Nếu muốn giỏi tiếng Nhật thì tốt nhất là đừng có ngại ngùng mà hãy nói thật nhiều."
+                }
+              ]
+            },
+            {
+              "id": "n3-g10-4",
+              "title": "たとえ ～ ても",
+              "romaji": "tatoe ~ te mo",
+              "meaning": "Dẫu cho, cho dù... có thế nào đi chăng nữa",
+              "formula": "たとえ + V-ても / Tính từ-くても / でも",
+              "formula_tokens": [
+                "たとえ",
+                "V-ても / Tính từ-くても / でも"
+              ],
+              "explanation": "Giả sử cho một tình huống bất lợi xảy ra thì quyết tâm hoặc sự thật ở vế sau vẫn không hề lung lay.",
+              "level": "N3",
+              "lessonId": 30,
+              "lessonTitle": "Bài 30: Điều kiện tối thiểu & Khuyên răn N3 (～さえ～ば・～べきだ・～ことだ)",
+              "examples": [
+                {
+                  "ja": "たとえ周りの反対にあっても、自分の選んだ夢の道を突き進む。",
+                  "kana": "たとえまわりのはんたいにあっても、じぶんのえらんだゆめのみちをつきすすむ。",
+                  "vi": "Cho dù bị mọi người phản đối tôi vẫn kiên định dấn bước trên con đường ước mơ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 31,
+          "title": "Bài 31: Phán đoán tuyệt đối & Nguy cơ (～に決まっている・～っこない・～恐れがある)",
+          "description": "Các cấu trúc đánh giá khả năng xảy ra từ chắc nịch đến tiêu cực",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g11-1",
+              "title": "～に決まっている",
+              "romaji": "~ ni kimatte iru",
+              "meaning": "Nhất định là, chắc chắn 100% là... (Tin tưởng chủ quan)",
+              "formula": "Thể thông thường (bỏ だ) + に決まっている",
+              "formula_tokens": [
+                "Thể thông thường (bỏ だ)",
+                "に決まっている"
+              ],
+              "explanation": "Người nói khẳng định chắc như đinh đóng cột theo trực giác chủ quan của bản thân.",
+              "level": "N3",
+              "lessonId": 31,
+              "lessonTitle": "Bài 31: Phán đoán tuyệt đối & Nguy cơ (～に決まっている・～っこない・～恐れがある)",
+              "examples": [
+                {
+                  "ja": "毎日コツコツ努力してきたのだから、成功するに決まっている。",
+                  "kana": "まいにちコツコツどりょくしてきたのだから、せいこうするにきまっている。",
+                  "vi": "Ngày nào cũng kiên trì nỗ lực như thế thì chắc chắn 100% sẽ thành công thôi."
+                }
+              ]
+            },
+            {
+              "id": "n3-g11-2",
+              "title": "V-っこない",
+              "romaji": "V-kkonai",
+              "meaning": "Tuyệt đối không thể nào... nổi (Văn nói phủ định tuyệt đối)",
+              "formula": "V-bỏ ます + っこない",
+              "formula_tokens": [
+                "V-bỏ ます",
+                "っこない"
+              ],
+              "explanation": "Khẳng định một cách dứt khoát rằng hành động đó là hoàn toàn bất khả thi đối với đối tượng.",
+              "level": "N3",
+              "lessonId": 31,
+              "lessonTitle": "Bài 31: Phán đoán tuyệt đối & Nguy cơ (～に決まっている・～っこない・～恐れがある)",
+              "examples": [
+                {
+                  "ja": "こんな難解な専門書を一日で全部読めっこないよ。",
+                  "kana": "こんななんかいなせんもんしょをいちにちでぜんぶよめっこないよ。",
+                  "vi": "Cuốn sách chuyên ngành hóc búa thế này thì một ngày làm sao mà đọc hết cho nổi!"
+                }
+              ]
+            },
+            {
+              "id": "n3-g11-3",
+              "title": "V-る／Nの ＋ 恐れがある (おそれがある)",
+              "romaji": "~ osore ga aru",
+              "meaning": "E rằng, có nguy cơ xảy ra điều xấu",
+              "formula": "V-thể từ điển / N の + 恐れがある",
+              "formula_tokens": [
+                "V-thể từ điển / N の",
+                "恐れがある"
+              ],
+              "explanation": "Dùng trong bản tin thời sự hoặc cảnh báo nguy hiểm về một sự kiện tồi tệ có thể xảy đến.",
+              "level": "N3",
+              "lessonId": 31,
+              "lessonTitle": "Bài 31: Phán đoán tuyệt đối & Nguy cơ (～に決まっている・～っこない・～恐れがある)",
+              "examples": [
+                {
+                  "ja": "台風の接近に伴い、河川が氾濫する恐れがあります。",
+                  "kana": "たいふうのせっきんにともない、かせんがはんらんするおそれがあります。",
+                  "vi": "Do cơn bão đang tiến vào, có nguy cơ nước sông sẽ dâng cao tràn bờ."
+                }
+              ]
+            },
+            {
+              "id": "n3-g11-4",
+              "title": "V-かねない",
+              "romaji": "V-kanenai",
+              "meaning": "Có thể sẽ dẫn tới kết cục xấu (Lo ngại rủi ro)",
+              "formula": "V-bỏ ます + かねない",
+              "formula_tokens": [
+                "V-bỏ ます",
+                "かねない"
+              ],
+              "explanation": "Từ một nguyên nhân hiện tại, người nói lo sợ nó sẽ châm ngòi dẫn tới hậu quả tai hại.",
+              "level": "N3",
+              "lessonId": 31,
+              "lessonTitle": "Bài 31: Phán đoán tuyệt đối & Nguy cơ (～に決まっている・～っこない・～恐れがある)",
+              "examples": [
+                {
+                  "ja": "そんな無謀な運転を続けていたら、いつか大事故を起こしかねない。",
+                  "kana": "そんなむぼうなうんてんをつづけていたら、いつかだいじこをおこしかねない。",
+                  "vi": "Cứ lái xe bạt mạng như thế thì có ngày gây ra tai nạn thảm khốc chứ chẳng chơi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 32,
+          "title": "Bài 32: Đích thực, Khuynh hướng & Tiêu biểu (～にほかならない・～がち・～っぽい)",
+          "description": "Các cấu trúc nhấn mạnh bản chất cốt lõi và thói quen tiêu cực",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n3-g12-1",
+              "title": "～にほかならない",
+              "romaji": "~ ni hokanaranai",
+              "meaning": "Chính là, không gì khác ngoài... (Khẳng định bản chất cốt lõi)",
+              "formula": "N / から + にほかならない",
+              "formula_tokens": [
+                "N / から",
+                "にほかならない"
+              ],
+              "explanation": "Dùng để nhấn mạnh duy nhất nguyên nhân hoặc bản chất thực sự của sự việc mà không có lý do nào khác.",
+              "level": "N3",
+              "lessonId": 32,
+              "lessonTitle": "Bài 32: Đích thực, Khuynh hướng & Tiêu biểu (～にほかならない・～がち・～っぽい)",
+              "examples": [
+                {
+                  "ja": "今回のプロジェクトの成功は、チーム全員の団結力の結果にほかならない。",
+                  "kana": "こんかいのプロジェクトのせいこうは、チームぜんいんのだんけつりょくのけっかにほかならない。",
+                  "vi": "Thành công của dự án lần này chính là kết tinh từ sức mạnh đoàn kết của cả đội ngũ."
+                }
+              ]
+            },
+            {
+              "id": "n3-g12-2",
+              "title": "V-がち ／ N ＋ がち",
+              "romaji": "~ gachi",
+              "meaning": "Thường hay, có xu hướng hay bị... (Khuyết điểm lặp lại)",
+              "formula": "V-bỏ ます / N + がちだ / がちな N",
+              "formula_tokens": [
+                "V-bỏ ます / N",
+                "がちだ / がちな N"
+              ],
+              "explanation": "Diễn tả thói quen hoặc tình trạng tiêu cực hay tự nhiên tái diễn (hay ốm 病気がち, hay trễ 留守がち).",
+              "level": "N3",
+              "lessonId": 32,
+              "lessonTitle": "Bài 32: Đích thực, Khuynh hướng & Tiêu biểu (～にほかならない・～がち・～っぽい)",
+              "examples": [
+                {
+                  "ja": "冬場は運動不足になりがちなので、意識して体を動かそう。",
+                  "kana": "ふゆばはうんどうぶそくになりがちなので、いしきしてからだをうごかそう。",
+                  "vi": "Mùa đông thường hay bị lười vận động nên phải chủ động tập luyện cơ thể."
+                }
+              ]
+            },
+            {
+              "id": "n3-g12-3",
+              "title": "～にすぎない",
+              "romaji": "~ ni suginai",
+              "meaning": "Chẳng qua chỉ là... không hơn không kém (Hạ thấp mức độ)",
+              "formula": "N / V-thể thông thường + にすぎない",
+              "formula_tokens": [
+                "N / V-thể thông thường",
+                "にすぎない"
+              ],
+              "explanation": "Nhấn mạnh sự vật, hiện tượng chỉ ở mức độ nhỏ nhoi bình thường, không có gì to tát đáng kể.",
+              "level": "N3",
+              "lessonId": 32,
+              "lessonTitle": "Bài 32: Đích thực, Khuynh hướng & Tiêu biểu (～にほかならない・～がち・～っぽい)",
+              "examples": [
+                {
+                  "ja": "これは単なる始まりにすぎない。これからが本当の勝負だ。",
+                  "kana": "これはたんなるはじまりにすぎない。これからがほんとうのしょうぶだ。",
+                  "vi": "Đây chẳng qua mới chỉ là bước khởi đầu. Giờ mới là trận chiến thực sự."
+                }
+              ]
+            },
+            {
+              "id": "n3-g12-4",
+              "title": "～に違いない",
+              "romaji": "~ ni chigainai",
+              "meaning": "Chắc chắn là không thể sai được",
+              "formula": "Thể thông thường (bỏ だ) + に違いない",
+              "formula_tokens": [
+                "Thể thông thường (bỏ だ)",
+                "に違いない"
+              ],
+              "explanation": "Khẳng định có tính phán đoán vững chắc từ phía người nói.",
+              "level": "N3",
+              "lessonId": 32,
+              "lessonTitle": "Bài 32: Đích thực, Khuynh hướng & Tiêu biểu (～にほかならない・～がち・～っぽい)",
+              "examples": [
+                {
+                  "ja": "夜遅くまで電気がついている。まだ仕事をしているに違いない。",
+                  "kana": "よるおそくまででんきがついている。まだしごとをしているにちがいない。",
+                  "vi": "Đèn vẫn sáng trưng tới khuya muộn. Chắc chắn họ vẫn đang làm việc."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "levelName": "N2",
+      "textbook": "Nihongo Soumatome & Shinkanzen Master N2 (12 Chuyên đề)",
+      "description": "Trung cao cấp: nhân quả đanh thép (からこそ・以上は・からには), nhượng bộ sắc bén (ものの・にもかかわらず), cực hạn (極まりない・どころではない), giả định thảm họa và kính ngữ thương mại chuyên sâu.",
+      "totalLessons": 12,
+      "totalCards": 48,
+      "grammarLessons": [
+        {
+          "lessonId": 33,
+          "title": "Bài 33: Nhân quả & Quyết tâm bản lĩnh (～からこそ・～以上は・～からには)",
+          "description": "Các cấu trúc nhấn mạnh lý do cốt lõi và một khi đã làm thì phải làm đến cùng",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g1-1",
+              "title": "～からこそ",
+              "romaji": "~ kara koso",
+              "meaning": "Chính vì... nên mới... (Nhấn mạnh nguyên nhân duy nhất)",
+              "formula": "Thể thông thường (Futsukei) + からこそ",
+              "formula_tokens": [
+                "Thể thông thường (Futsukei)",
+                "からこそ"
+              ],
+              "explanation": "Nhấn mạnh chính nhờ có nguyên nhân đó mới dẫn tới kết quả đáng giá hiện tại (không thể có lý do nào khác).",
+              "level": "N2",
+              "lessonId": 33,
+              "lessonTitle": "Bài 33: Nhân quả & Quyết tâm bản lĩnh (～からこそ・～以上は・～からには)",
+              "examples": [
+                {
+                  "ja": "苦しい下積み時代を耐え抜いたからこそ、今の成功があるのだ。",
+                  "kana": "くるしいしたづみじだいをたえぬいたからこそ、いまのせいこうがあるのだ。",
+                  "vi": "Chính vì đã cắn răng chịu đựng những năm tháng gian khó tôi luyện nên mới có thành công rực rỡ hôm nay."
+                }
+              ]
+            },
+            {
+              "id": "n2-g1-2",
+              "title": "～以上 (は) ／ ～上は (うえは)",
+              "romaji": "~ ijou wa / ~ ue wa",
+              "meaning": "Một khi đã... thì đương nhiên phải... (Bổn phận, trách nhiệm danh dự)",
+              "formula": "V-thể thông thường (V-た / V-る) + 以上は / 上は",
+              "formula_tokens": [
+                "V-thể thông thường (V-た / V-る)",
+                "以上は / 上は"
+              ],
+              "explanation": "Vế trước đưa ra sự thật đã rồi, vế sau là mệnh đề biểu thị quyết tâm sắt đá, nghĩa vụ phải hoàn thành.",
+              "level": "N2",
+              "lessonId": 33,
+              "lessonTitle": "Bài 33: Nhân quả & Quyết tâm bản lĩnh (～からこそ・～以上は・～からには)",
+              "examples": [
+                {
+                  "ja": "プロジェクトのリーダーを引き受けた以上は、最後まで責任を持ってやり遂げる。",
+                  "kana": "プロジェクトのリーダーをひきうけたじょうは、さいごまでせきにんをもってやりとげる。",
+                  "vi": "Một khi đã nhận lời làm trưởng dự án thì phải gánh vác trách nhiệm đến cùng."
+                }
+              ]
+            },
+            {
+              "id": "n2-g1-3",
+              "title": "～からには",
+              "romaji": "~ kara ni wa",
+              "meaning": "Một khi đã... thì nhất định sẽ... (Ý chí quyết tâm mãnh liệt)",
+              "formula": "V-thể thông thường (V-る / V-た) + からには",
+              "formula_tokens": [
+                "V-thể thông thường (V-る / V-た)",
+                "からには"
+              ],
+              "explanation": "Tương tự 以上は nhưng mang tính cá nhân và ý chí quyết tử hơn: đã thi là phải đỗ, đã nhận là phải thắng.",
+              "level": "N2",
+              "lessonId": 33,
+              "lessonTitle": "Bài 33: Nhân quả & Quyết tâm bản lĩnh (～からこそ・～以上は・～からには)",
+              "examples": [
+                {
+                  "ja": "試合に出場するからには、悔いの残らないよう全力で優勝を目指す。",
+                  "kana": "しあいにしゅつじょうするからには、くいののこらないようぜんりょくでゆうしょうをめざす。",
+                  "vi": "Một khi đã bước vào trận đấu thì phải dốc toàn lực nhắm tới chức vô địch để không hối tiếc."
+                }
+              ]
+            },
+            {
+              "id": "n2-g1-4",
+              "title": "～ばかりに",
+              "romaji": "~ bakari ni",
+              "meaning": "Chỉ vì một lý do ngớ ngẩn/nhỏ nhoi mà dẫn tới hậu quả tai hại",
+              "formula": "Thể thông thường (V-た / Tính từ / N である) + ばかりに",
+              "formula_tokens": [
+                "Thể thông thường (V-た / Tính từ / N である)",
+                "ばかりに"
+              ],
+              "explanation": "Biểu thị sự ân hận cay đắng: chỉ vì lỡ lời một câu, chỉ vì tiếc chút tiền mà gánh chịu tổn thất lớn.",
+              "level": "N2",
+              "lessonId": 33,
+              "lessonTitle": "Bài 33: Nhân quả & Quyết tâm bản lĩnh (～からこそ・～以上は・～からには)",
+              "examples": [
+                {
+                  "ja": "うっかり秘密を口にしてしまったばかりに、親友の信頼を失ってしまった。",
+                  "kana": "うっかりひみつをくちにしてしまったばかりに、しんゆうのしんらいをうしなってしまった。",
+                  "vi": "Chỉ vì lỡ buột miệng hé lộ bí mật mà tôi đã đánh mất trọn vẹn lòng tin của người bạn thân."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 34,
+          "title": "Bài 34: Nhượng bộ & Đối lập sắc bén (～ものの・～にもかかわらず・～わりに)",
+          "description": "Các cấu trúc đối nghịch logic trong văn bản nghị luận và báo chí N2",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g2-1",
+              "title": "～ものの ／ ～とはいうものの",
+              "romaji": "~ mono no / ~ to wa iu mono no",
+              "meaning": "Mặc dù... dẫu là vậy nhưng thực tế thì...",
+              "formula": "Thể thông thường (N である / Tính từ な) + ものの",
+              "formula_tokens": [
+                "Thể thông thường (N である / Tính từ な)",
+                "ものの"
+              ],
+              "explanation": "Vế trước thừa nhận một sự thật, nhưng vế sau lại là hiện thực chưa tương xứng hoặc đi ngược kỳ vọng.",
+              "level": "N2",
+              "lessonId": 34,
+              "lessonTitle": "Bài 34: Nhượng bộ & Đối lập sắc bén (～ものの・～にもかかわらず・～わりに)",
+              "examples": [
+                {
+                  "ja": "春とはいうものの、まだまだ朝晩は身を切るような寒さが続いている。",
+                  "kana": "はるとはいうものの、まだまだあさばんはみをきるようなさむさがつづいている。",
+                  "vi": "Dẫu nói là đã vào xuân thế nhưng sớm tối trời vẫn rét căm căm buốt da cắt thịt."
+                }
+              ]
+            },
+            {
+              "id": "n2-g2-2",
+              "title": "～にもかかわらず",
+              "romaji": "~ ni mo kakawarazu",
+              "meaning": "Mặc dù, bất chấp... nhưng lại (Bất ngờ ngoài dự tính)",
+              "formula": "N / V-thể thông thường + にもかかわらず",
+              "formula_tokens": [
+                "N / V-thể thông thường",
+                "にもかかわらず"
+              ],
+              "explanation": "Nhấn mạnh sự việc vế sau diễn ra hoàn toàn trái ngược với kết quả đương nhiên được suy ra từ vế trước.",
+              "level": "N2",
+              "lessonId": 34,
+              "lessonTitle": "Bài 34: Nhượng bộ & Đối lập sắc bén (～ものの・～にもかかわらず・～わりに)",
+              "examples": [
+                {
+                  "ja": "悪天候にもかかわらず、会場には満員の観客が駆けつけた。",
+                  "kana": "あくてんこうにもかかわらず、かいじょうにはまんいんのかんきゃくがかけつけた。",
+                  "vi": "Mặc cho thời tiết khắc nghiệt bão bùng khán giả vẫn đổ dồn về chật kín khán phòng."
+                }
+              ]
+            },
+            {
+              "id": "n2-g2-3",
+              "title": "～わりに (は)",
+              "romaji": "~ wari ni (wa)",
+              "meaning": "So với mức độ tiêu chuẩn thì... (Bất cân xứng)",
+              "formula": "N の / V-thông thường / Tính từ + わりに (は)",
+              "formula_tokens": [
+                "N の / V-thông thường / Tính từ",
+                "わりに (は)"
+              ],
+              "explanation": "Đánh giá kết quả không tương xứng với tiền bạc, tuổi tác hay điều kiện bỏ ra (giá rẻ mà ngon bất ngờ, nhiều tuổi mà rất trẻ).",
+              "level": "N2",
+              "lessonId": 34,
+              "lessonTitle": "Bài 34: Nhượng bộ & Đối lập sắc bén (～ものの・～にもかかわらず・～わりに)",
+              "examples": [
+                {
+                  "ja": "このレストランは値段が手頃なわりに、料理のクオリティが非常に高い。",
+                  "kana": "このレストランはねだんがてごろなわりに、りょうりのクオリティがひじょうにたかい。",
+                  "vi": "Nhà hàng này so với mức giá bình dân thì chất lượng món ăn ngon vượt trội."
+                }
+              ]
+            },
+            {
+              "id": "n2-g2-4",
+              "title": "～くせに",
+              "romaji": "~ kuse ni",
+              "meaning": "Thế mà lại... vậy mà dám... (Trách móc, mỉa mai, khinh miệt)",
+              "formula": "N の / Tính từ な / V-thông thường + くせに",
+              "formula_tokens": [
+                "N の / Tính từ な / V-thông thường",
+                "くせに"
+              ],
+              "explanation": "Mang hàm ý mỉa mai, phê phán gay gắt hành vi bất nhất của người khác (biết mà giấu, không làm mà kêu ca).",
+              "level": "N2",
+              "lessonId": 34,
+              "lessonTitle": "Bài 34: Nhượng bộ & Đối lập sắc bén (～ものの・～にもかかわらず・～わりに)",
+              "examples": [
+                {
+                  "ja": "自分は何もしないくせに、他人の粗探しばかりして文句を言う。",
+                  "kana": "じぶんはなにもしないくせに、たにんのあらさがしばかりしてもんくをいう。",
+                  "vi": "Bản thân chẳng chịu động tay động chân thế mà cứ suốt ngày đi bới lông tìm vết chỉ trích người khác."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 35,
+          "title": "Bài 35: Giới hạn & Cực hạn N2 (～極まりない・～に限る・～どころではない)",
+          "description": "Các cấu trúc diễn tả tột cùng cảm xúc và không thể làm nổi việc khác",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g3-1",
+              "title": "～極まりない (きわまりない) ／ 極まる",
+              "romaji": "~ kiwamarinai / ~ kiwamaru",
+              "meaning": "Cực kỳ, vô cùng... không bút nào tả xiết (Mức độ tột cùng)",
+              "formula": "Tính từ な (bỏ な) + 極まりない / 極まる",
+              "formula_tokens": [
+                "Tính từ な (bỏ な)",
+                "極まりない / 極まる"
+              ],
+              "explanation": "Văn viết trang trọng diễn tả tính chất đã chạm tới ngưỡng tối đa (thất lễ tột độ 失礼極まりない, nguy hiểm vô cùng 危険極まりない).",
+              "level": "N2",
+              "lessonId": 35,
+              "lessonTitle": "Bài 35: Giới hạn & Cực hạn N2 (～極まりない・～に限る・～どころではない)",
+              "examples": [
+                {
+                  "ja": "公の場でそのような根拠のない暴言を吐くとは、無礼極まりない態度だ。",
+                  "kana": "おおやけのばでそのようなこんきょのないぼうげんをはくとは、ぶれいきわまりないたいどだ。",
+                  "vi": "Buông lời thóa mạ vô căn cứ nơi chốn công cộng là thái độ vô lễ tột cùng."
+                }
+              ]
+            },
+            {
+              "id": "n2-g3-2",
+              "title": "～に限る",
+              "romaji": "~ ni kagiru",
+              "meaning": "... là tuyệt vời nhất / ... là số một (Khẳng định chủ quan tối ưu)",
+              "formula": "N / V-る / V-ない + に限る",
+              "formula_tokens": [
+                "N / V-る / V-ない",
+                "に限る"
+              ],
+              "explanation": "Bày tỏ phán đoán chủ quan tuyệt đối của người nói rằng phương án này là thượng sách nhất.",
+              "level": "N2",
+              "lessonId": 35,
+              "lessonTitle": "Bài 35: Giới hạn & Cực hạn N2 (～極まりない・～に限る・～どころではない)",
+              "examples": [
+                {
+                  "ja": "風邪を引いた時は、温かいものを食べてぐっすり寝るに限る。",
+                  "kana": "かぜをひいたときは、あたたかいものをたべてぐっすりねるにかぎる。",
+                  "vi": "Những lúc bị cảm thì ăn đồ nóng sốt rồi đánh một giấc đẫm say là thượng sách nhất."
+                }
+              ]
+            },
+            {
+              "id": "n2-g3-3",
+              "title": "～どころではない ／ ～どころか",
+              "romaji": "~ dokoro dewa nai / ~ dokoro ka",
+              "meaning": "Tâm trí đâu mà... / Đâu chỉ có thế, trái lại còn...",
+              "formula": "N / V-る / V-ている + どころではない",
+              "formula_tokens": [
+                "N / V-る / V-ている",
+                "どころではない"
+              ],
+              "explanation": "Tình cảnh ngặt nghèo hoặc bận rộn tới mức hoàn toàn không có tâm trí, thời gian để nghĩ tới việc khác.",
+              "level": "N2",
+              "lessonId": 35,
+              "lessonTitle": "Bài 35: Giới hạn & Cực hạn N2 (～極まりない・～に限る・～どころではない)",
+              "examples": [
+                {
+                  "ja": "明日が卒論の提出締め切りで、飲み会に行くどころではない。",
+                  "kana": "あしたがそつろんのていしゅつしめきりで、のみかいにいくどころではない。",
+                  "vi": "Hạn chót nộp khóa luận tốt nghiệp là ngày mai thì tâm trí đâu mà đi nhậu nhẹt nữa!"
+                }
+              ]
+            },
+            {
+              "id": "n2-g3-4",
+              "title": "～末に (すえに)",
+              "romaji": "~ sue ni",
+              "meaning": "Sau một hồi trăn trở vất vả, cuối cùng cũng...",
+              "formula": "V-た / N の + 末に",
+              "formula_tokens": [
+                "V-た / N の",
+                "末に"
+              ],
+              "explanation": "Trải qua một thời gian dài suy nghĩ đắn đo, tranh cãi hoặc nỗ lực thì cuối cùng đưa ra kết quả kết luận.",
+              "level": "N2",
+              "lessonId": 35,
+              "lessonTitle": "Bài 35: Giới hạn & Cực hạn N2 (～極まりない・～に限る・～どころではない)",
+              "examples": [
+                {
+                  "ja": "激しい議論の末に、満場一致で新しい経営方針が採択された。",
+                  "kana": "はげしいぎろんのすえに、まんじょういっちであたらしいけいえいほうしんがさいたくされた。",
+                  "vi": "Sau hồi tranh luận nảy lửa thì phương châm kinh doanh mới đã được nhất trí thông qua."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 36,
+          "title": "Bài 36: Thời điểm then chốt & Bước ngoặt (～契機に・～を機に・～折には)",
+          "description": "Các cấu trúc chỉ nhân duyên bước ngoặt bản lề tạo đà thay đổi",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g4-1",
+              "title": "N ＋ を契機に (して) ／ を契機として",
+              "romaji": "N + o keiki ni (shite)",
+              "meaning": "Lấy N làm bước ngoặt, thời cơ bản lề để tạo đà thay đổi lớn",
+              "formula": "N + を契機に / を契機として",
+              "formula_tokens": [
+                "N",
+                "を契機に / を契機として"
+              ],
+              "explanation": "Dùng cho các sự kiện lịch sử, bước ngoặt trọng đại làm thay đổi cục diện xã hội hoặc doanh nghiệp.",
+              "level": "N2",
+              "lessonId": 36,
+              "lessonTitle": "Bài 36: Thời điểm then chốt & Bước ngoặt (～契機に・～を機に・～折には)",
+              "examples": [
+                {
+                  "ja": "海外留学を契機にして、異文化共生への関心が一段と深まった。",
+                  "kana": "かいがいりゅうがくをけいきにして、いぶんかきょうせいへのかんしんがいちだんとふかまった.",
+                  "vi": "Lấy chuyến du học nước ngoài làm bước ngoặt mà sự quan tâm tới giao lưu đa văn hóa càng sâu sắc."
+                }
+              ]
+            },
+            {
+              "id": "n2-g4-2",
+              "title": "N ＋ を機に (して)",
+              "romaji": "N + o ki ni (shite)",
+              "meaning": "Nhân dịp, nhân cơ hội này (Bắt đầu một thói quen/hành động mới)",
+              "formula": "N / V-たの + を機に",
+              "formula_tokens": [
+                "N / V-たの",
+                "を機に"
+              ],
+              "explanation": "Nhân một sự kiện đời sống (chuyển nhà, kết hôn, đổi việc) để bắt đầu một nếp sống mới.",
+              "level": "N2",
+              "lessonId": 36,
+              "lessonTitle": "Bài 36: Thời điểm then chốt & Bước ngoặt (～契機に・～を機に・～折には)",
+              "examples": [
+                {
+                  "ja": "定年退職を機に、昔から憧れていた油絵の勉強を始めた。",
+                  "kana": "ていねんたいしょくをきに、むかしからあこがれていたあぶらえのべんきょうをはじめた。",
+                  "vi": "Nhân dịp nghỉ hưu tôi đã bắt tay vào học vẽ tranh sơn dầu niềm mơ ước thuở nhỏ."
+                }
+              ]
+            },
+            {
+              "id": "n2-g4-3",
+              "title": "～折には (おりには)",
+              "romaji": "~ ori ni wa",
+              "meaning": "Khi, nhân dịp... (Văn phong thư tín thương mại trang trọng)",
+              "formula": "V-る / V-た / N の + 折には",
+              "formula_tokens": [
+                "V-る / V-た / N の",
+                "折には"
+              ],
+              "explanation": "Dạng kính ngữ văn vẻ của 'とき (khi)'. Thường dùng để mời mọc, chào đón khách hàng trong thư tín.",
+              "level": "N2",
+              "lessonId": 36,
+              "lessonTitle": "Bài 36: Thời điểm then chốt & Bước ngoặt (～契機に・～を機に・～折には)",
+              "examples": [
+                {
+                  "ja": "東京へお越しの折には、ぜひ弊社の本社へもお立ち寄りください。",
+                  "kana": "とうきょうへおこしのおりには、ぜひへいしゃのほんしゃへもおたちよりください。",
+                  "vi": "Nhân dịp quý ngài có chuyến ghé thăm Tokyo, kính mong ghé qua thăm trụ sở của chúng tôi."
+                }
+              ]
+            },
+            {
+              "id": "n2-g4-4",
+              "title": "～に際して ／ ～にあたって",
+              "romaji": "~ ni saishite / ~ ni atatte",
+              "meaning": "Nhân dịp bắt đầu sự kiện trọng đại đặc biệt",
+              "formula": "V-る / N + に際して / にあたって",
+              "formula_tokens": [
+                "V-る / N",
+                "に際して / にあたって"
+              ],
+              "explanation": "Dùng trong bài diễn văn, lời mở đầu các sự kiện long trọng: khai mạc, ký hợp đồng, xuất phát.",
+              "level": "N2",
+              "lessonId": 36,
+              "lessonTitle": "Bài 36: Thời điểm then chốt & Bước ngoặt (～契機に・～を機に・～折には)",
+              "examples": [
+                {
+                  "ja": "新社屋の完成に際して、これまで支えてくださった皆様に深く感謝いたします。",
+                  "kana": "しんしゃおくのかんせいにさいして、これまでささえてくださったみなさまにふかくかんしゃいたします。",
+                  "vi": "Nhân dịp khánh thành tòa nhà trụ sở mới, chúng tôi xin bày tỏ lòng tri ân sâu sắc tới quý vị."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 37,
+          "title": "Bài 37: Cụm quan hệ & Trọng tâm thương mại (～をめぐって・～に即して・～に沿って)",
+          "description": "Các cấu trúc liên kết nội dung hợp đồng, tranh chấp và đường lối",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g5-1",
+              "title": "N ＋ をめぐって",
+              "romaji": "N + o megutte",
+              "meaning": "Xoay quanh vấn đề N (Có tranh cãi, đối đầu, đàm phán)",
+              "formula": "N(vấn đề tranh luận) + をめぐって / をめぐる N",
+              "formula_tokens": [
+                "N(vấn đề tranh luận)",
+                "をめぐって / をめぐる N"
+              ],
+              "explanation": "Chỉ tâm điểm của một cuộc tranh luận, kiện tụng hoặc đàm phán đa phương căng thẳng.",
+              "level": "N2",
+              "lessonId": 37,
+              "lessonTitle": "Bài 37: Cụm quan hệ & Trọng tâm thương mại (～をめぐって・～に即して・～に沿って)",
+              "examples": [
+                {
+                  "ja": "遺産の相続をめぐって、親族間で激しい法廷闘争が勃発した。",
+                  "kana": "いさんのそうぞくをめぐって、しんぞくかんではげしいほうていとうそうがぼっぱつした。",
+                  "vi": "Xoay quanh việc phân chia thừa kế tài sản cuộc chiến pháp lý gay gắt giữa người nhà đã bùng nổ."
+                }
+              ]
+            },
+            {
+              "id": "n2-g5-2",
+              "title": "N ＋ に即して (そくして)",
+              "romaji": "N + ni sokushite",
+              "meaning": "Bám sát thực tế N, phù hợp với hoàn cảnh thực tế",
+              "formula": "N(thực tế/quy định) + に即して",
+              "formula_tokens": [
+                "N(thực tế/quy định)",
+                "に即して"
+              ],
+              "explanation": "Hành động, quy hoạch bám sát hiện thực khách quan mà không viển vông xa vời.",
+              "level": "N2",
+              "lessonId": 37,
+              "lessonTitle": "Bài 37: Cụm quan hệ & Trọng tâm thương mại (～をめぐって・～に即して・～に沿って)",
+              "examples": [
+                {
+                  "ja": "机上の空論ではなく、現場の生の実情に即した施策を講じるべきだ。",
+                  "kana": "きじょうのくうろんではなく、げんばのなまのじつじょうにそくしたしさくをこうじるべきだ。",
+                  "vi": "Không bàn lý thuyết suông trên giấy mà cần đưa ra chính sách bám sát thực tiễn hiện trường."
+                }
+              ]
+            },
+            {
+              "id": "n2-g5-3",
+              "title": "N ＋ に沿って (そって)",
+              "romaji": "N + ni sotte",
+              "meaning": "Men theo con đường / Dọc theo đường lối, quy chuẩn",
+              "formula": "N(đường/chính sách/hướng dẫn) + に沿って",
+              "formula_tokens": [
+                "N(đường/chính sách/hướng dẫn)",
+                "に沿って"
+              ],
+              "explanation": "Làm việc tuân thủ triệt để theo đúng lộ trình, quy chuẩn hướng dẫn định sẵn.",
+              "level": "N2",
+              "lessonId": 37,
+              "lessonTitle": "Bài 37: Cụm quan hệ & Trọng tâm thương mại (～をめぐって・～に即して・～に沿って)",
+              "examples": [
+                {
+                  "ja": "基本方針に沿って、各部署が具体的な行動計画を策定する。",
+                  "kana": "きほんほうしんにそって、かくぶしょがぐたいてきなこうどうけいかくをさくていする。",
+                  "vi": "Bám sát đường lối phương châm cơ bản các phòng ban lập kế hoạch hành động cụ thể."
+                }
+              ]
+            },
+            {
+              "id": "n2-g5-4",
+              "title": "N ＋ に応えて (こたえて)",
+              "romaji": "N + ni kotaete",
+              "meaning": "Đáp lại kỳ vọng, mong mỏi, yêu cầu của N",
+              "formula": "N(kỳ vọng/tiếng gọi) + に応えて / に応える N",
+              "formula_tokens": [
+                "N(kỳ vọng/tiếng gọi)",
+                "に応えて / に応える N"
+              ],
+              "explanation": "Hành động để thỏa mãn ước mong, tiếng cổ vũ của người hâm mộ hoặc yêu cầu của khách.",
+              "level": "N2",
+              "lessonId": 37,
+              "lessonTitle": "Bài 37: Cụm quan hệ & Trọng tâm thương mại (～をめぐって・～に即して・～に沿って)",
+              "examples": [
+                {
+                  "ja": "ファンの熱い声援に応えて、アンコールで見事な名曲を熱唱した。",
+                  "kana": "ファンのあついせいえんにこたえて、アンコールでみごとなめいきょくをねっしょうした。",
+                  "vi": "Đáp lại sự cổ vũ nồng nhiệt của khán giả người nghệ sĩ đã hát hết mình bản nhạc bất hủ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 38,
+          "title": "Bài 38: Không ngoại trừ & Bất kể (～を問わず・～抜きにしては・～もさることながら)",
+          "description": "Các cấu trúc phạm vi bao quát mọi đối tượng và điều kiện không thể thiếu",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g6-1",
+              "title": "N ＋ を問わず (をとわず)",
+              "romaji": "N + o towazu",
+              "meaning": "Bất kể, không phân biệt N (Tuổi tác, quốc tịch, giới tính)",
+              "formula": "N(cặp đối lập/phạm trù) + を問わず",
+              "formula_tokens": [
+                "N(cặp đối lập/phạm trù)",
+                "を問わず"
+              ],
+              "explanation": "Áp dụng rộng rãi bình đẳng cho tất cả mọi người không phân biệt già trẻ gái trai, trong ngoài nước.",
+              "level": "N2",
+              "lessonId": 38,
+              "lessonTitle": "Bài 38: Không ngoại trừ & Bất kể (～を問わず・～抜きにしては・～もさることながら)",
+              "examples": [
+                {
+                  "ja": "この音楽フェスは年齢や国籍を問わず、世界中から多くの人が集まる。",
+                  "kana": "このおんがくフェスはねんれいやこくせきをとわず、せかいじゅうからおおくのひとがあつまる。",
+                  "vi": "Lễ hội âm nhạc này không phân biệt tuổi tác hay quốc tịch thu hút đông đảo bạn bè toàn cầu."
+                }
+              ]
+            },
+            {
+              "id": "n2-g6-2",
+              "title": "N ＋ 抜きにしては (ぬきにしては)",
+              "romaji": "N + nuki ni shite wa",
+              "meaning": "Nếu không có N thì không thể nào có được...",
+              "formula": "N + 抜きにしては + V-khẳng định/phủ định",
+              "formula_tokens": [
+                "N",
+                "抜きにしては",
+                "V-khẳng định/phủ định"
+              ],
+              "explanation": "Khẳng định tầm quan trọng sống còn của N: thiếu đi nhân tố N thì thành công vế sau là bất khả thi.",
+              "level": "N2",
+              "lessonId": 38,
+              "lessonTitle": "Bài 38: Không ngoại trừ & Bất kể (～を問わず・～抜きにしては・～もさることながら)",
+              "examples": [
+                {
+                  "ja": "スタッフ一同の献身的な支えを抜きにしては、この映画の完成はあり得なかった。",
+                  "kana": "スタッフいちどうのけんしんてきなささえをぬきにしては、このえいがのかんせいはありえなかった。",
+                  "vi": "Nếu không có sự hỗ trợ tận tụy của cả ê-kíp thì bộ phim này không thể nào hoàn thành."
+                }
+              ]
+            },
+            {
+              "id": "n2-g6-3",
+              "title": "N1 ＋ もさることながら N2",
+              "romaji": "N1 + mo saru koto nagara N2",
+              "meaning": "N1 đã đành là quan trọng rồi nhưng N2 lại càng quan trọng hơn",
+              "formula": "N1 + もさることながら + N2",
+              "formula_tokens": [
+                "N1",
+                "もさることながら",
+                "N2"
+              ],
+              "explanation": "Thừa nhận giá trị của N1 nhưng muốn nhấn mạnh sự vượt trội và thiết yếu hơn nữa của N2.",
+              "level": "N2",
+              "lessonId": 38,
+              "lessonTitle": "Bài 38: Không ngoại trừ & Bất kể (～を問わず・～抜きにしては・～もさることながら)",
+              "examples": [
+                {
+                  "ja": "この商品はデザインの美しさもさることながら、耐久性の高さが最大の魅力だ。",
+                  "kana": "このしょうひんはデザインのうつくしさもさることながら、たいきゅうせいのたかさがさいだいのみりょくだ。",
+                  "vi": "Sản phẩm này thiết kế đẹp đã đành nhưng độ bền bỉ vượt thời gian mới là nét quyến rũ số một."
+                }
+              ]
+            },
+            {
+              "id": "n2-g6-4",
+              "title": "N ＋ にかかわらず",
+              "romaji": "N + ni kakawarazu",
+              "meaning": "Bất kể, bất chấp điều kiện thế nào thì hành động vẫn diễn ra",
+              "formula": "N / V-る・ない + にかかわらず",
+              "formula_tokens": [
+                "N / V-る・ない",
+                "にかかわらず"
+              ],
+              "explanation": "Bất kể trời mưa hay nắng, bất kể thành bại, hành động ở vế sau vẫn kiên định thực hiện.",
+              "level": "N2",
+              "lessonId": 38,
+              "lessonTitle": "Bài 38: Không ngoại trừ & Bất kể (～を問わず・～抜きにしては・～もさることながら)",
+              "examples": [
+                {
+                  "ja": "天候の良し悪しにかかわらず、マラソン大会は予定通り開催されます。",
+                  "kana": "てんこうのよしあしにかかわらず、マラソンたいかいはよていどおりかいさいされます。",
+                  "vi": "Bất kể thời tiết tốt hay xấu cuộc đua marathon vẫn sẽ diễn ra đúng theo lịch trình."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 39,
+          "title": "Bài 39: Xu hướng biến chuyển liên tục (～一方だ・～ばかりだ・～つつある)",
+          "description": "Các cấu trúc chỉ đà thay đổi một chiều không ngừng tăng hoặc giảm",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g7-1",
+              "title": "V-る ＋ 一方だ (いっぽうだ)",
+              "romaji": "V-ru + ippou da",
+              "meaning": "Càng ngày càng có xu hướng... (Biến chuyển theo một chiều)",
+              "formula": "V-thể từ điển(chỉ biến đổi) + 一方だ",
+              "formula_tokens": [
+                "V-thể từ điển(chỉ biến đổi)",
+                "一方だ"
+              ],
+              "explanation": "Diễn tả đà biến chuyển liên tục không dừng theo một chiều hướng (giá tăng, kinh tế xấu đi, dân số giảm).",
+              "level": "N2",
+              "lessonId": 39,
+              "lessonTitle": "Bài 39: Xu hướng biến chuyển liên tục (～一方だ・～ばかりだ・～つつある)",
+              "examples": [
+                {
+                  "ja": "少子高齢化が進み、地方都市の人口は減少の一途をたどる一方だ。",
+                  "kana": "しょうしこうれいかがすすみ、ちほうとしのじんこうはげんしょうのいっとをたどるいっぽうだ。",
+                  "vi": "Già hóa dân số tăng nhanh khiến dân số các đô thị địa phương ngày càng sụt giảm không phanh."
+                }
+              ]
+            },
+            {
+              "id": "n2-g7-2",
+              "title": "V-る ＋ ばかりだ",
+              "romaji": "V-ru + bakari da",
+              "meaning": "Cứ ngày một xấu đi, chỉ toàn đà đi xuống",
+              "formula": "V-thể từ điển(tiêu cực) + ばかりだ",
+              "formula_tokens": [
+                "V-thể từ điển(tiêu cực)",
+                "ばかりだ"
+              ],
+              "explanation": "Tương tự 一方だ nhưng thường mang sắc thái tiêu cực, tình trạng ngày một trở nên tồi tệ hơn.",
+              "level": "N2",
+              "lessonId": 39,
+              "lessonTitle": "Bài 39: Xu hướng biến chuyển liên tục (～一方だ・～ばかりだ・～つつある)",
+              "examples": [
+                {
+                  "ja": "景気の悪化に伴い、失業者の数は増えるばかりで改善の兆しが見えない。",
+                  "kana": "けいきのあっかにともない、しつぎょうしゃのかずはふえるばかりでかいぜんのきざしがみえない。",
+                  "vi": "Kinh tế sa sút khiến số người thất nghiệp cứ tăng lên mãi mà chưa thấy dấu hiệu khởi sắc."
+                }
+              ]
+            },
+            {
+              "id": "n2-g7-3",
+              "title": "V-bỏ ます ＋ つつある",
+              "romaji": "V-stem + tsutsu aru",
+              "meaning": "Đang dần dần từng bước... (Quá trình biến chuyển tiếp diễn)",
+              "formula": "V-thân từ + つつある",
+              "formula_tokens": [
+                "V-thân từ",
+                "つつある"
+              ],
+              "explanation": "Văn viết trang trọng chỉ quá trình phục hồi hoặc biến chuyển đang từng bước diễn ra theo thời gian.",
+              "level": "N2",
+              "lessonId": 39,
+              "lessonTitle": "Bài 39: Xu hướng biến chuyển liên tục (～一方だ・～ばかりだ・～つつある)",
+              "examples": [
+                {
+                  "ja": "長引く不況から脱し、我が国の経済は緩やかに回復しつつある。",
+                  "kana": "ながびくふきょうからだっし、わがくにのけいざいはゆるやかにかいふくしつつある。",
+                  "vi": "Thoát khỏi suy thoái kéo dài nền kinh tế nước ta đang từng bước hồi phục từ từ."
+                }
+              ]
+            },
+            {
+              "id": "n2-g7-4",
+              "title": "V-bỏ ます ＋ つつ (も)",
+              "romaji": "V-stem + tsutsu (mo)",
+              "meaning": "Dẫu biết là thế... nhưng lại cứ làm ngược lại",
+              "formula": "V-thân từ + つつ (も)",
+              "formula_tokens": [
+                "V-thân từ",
+                "つつ (も)"
+              ],
+              "explanation": "Mâu thuẫn giữa nhận thức lý trí và hành vi thực tế: dù biết thuốc lá có hại nhưng vẫn hút.",
+              "level": "N2",
+              "lessonId": 39,
+              "lessonTitle": "Bài 39: Xu hướng biến chuyển liên tục (～一方だ・～ばかりだ・～つつある)",
+              "examples": [
+                {
+                  "ja": "体に悪いと重々承知しつつも、夜遅くのラーメンをやめられない。",
+                  "kana": "からだにわるいとじゅうじゅうしょうちしつつも、よるおそくのラーメンをやめられない。",
+                  "vi": "Dẫu biết mười mươi là hại sức khỏe thế nhưng tôi vẫn không bỏ được thói quen ăn mì đêm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 40,
+          "title": "Bài 40: Động từ tình thái N2 đặc thù (～がたい・～得ない・～かねない)",
+          "description": "Các cấu trúc ghép trực tiếp sau thân động từ chỉ tính chất khó khăn và khả năng",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g8-1",
+              "title": "V-bỏ ます ＋ がたい",
+              "romaji": "V-stem + gatai",
+              "meaning": "Khó lòng mà... được (Về mặt tâm lý cảm xúc)",
+              "formula": "V-thân từ + がたい",
+              "formula_tokens": [
+                "V-thân từ",
+                "がたい"
+              ],
+              "explanation": "Khó khăn xuất phát từ nội tâm cảm xúc người nói: khó tha thứ (許しがたい), khó tin (信じがたい), khó chấp nhận.",
+              "level": "N2",
+              "lessonId": 40,
+              "lessonTitle": "Bài 40: Động từ tình thái N2 đặc thù (～がたい・～得ない・～かねない)",
+              "examples": [
+                {
+                  "ja": "長年信頼していた親友の裏切り行為は、到底信じがたい衝撃だ。",
+                  "kana": "ながねんしんらいしていたしんゆうのうらぎりこういは、とうていしんじがたいしょうげきだ。",
+                  "vi": "Hành vi đâm sau lưng của người bạn thân chí cốt là cú sốc khó lòng mà tin nổi."
+                }
+              ]
+            },
+            {
+              "id": "n2-g8-2",
+              "title": "V-bỏ ます ＋ 得る (える／うる) ／ 得ない (えない)",
+              "romaji": "V-stem + eru / enai",
+              "meaning": "Có thể xảy ra / Hoàn toàn không thể nào xảy ra",
+              "formula": "V-thân từ + 得る / 得ない",
+              "formula_tokens": [
+                "V-thân từ",
+                "得る / 得ない"
+              ],
+              "explanation": "Chỉ khả năng tồn tại của sự việc theo quy luật tự nhiên và logic: chuyện có thể xảy ra (あり得ること).",
+              "level": "N2",
+              "lessonId": 40,
+              "lessonTitle": "Bài 40: Động từ tình thái N2 đặc thù (～がたい・～得ない・～かねない)",
+              "examples": [
+                {
+                  "ja": "人間である以上、誰しもミスを犯すことは十分にあり得ることだ。",
+                  "kana": "にんげんであるいじょう、だれしもミスをおかすことはじゅうぶんにありえることだ。",
+                  "vi": "Đã là con người thì ai ai cũng hoàn toàn có thể phạm phải sai sót lầm lỡ."
+                }
+              ]
+            },
+            {
+              "id": "n2-g8-3",
+              "title": "V-bỏ ます ＋ かねる",
+              "romaji": "V-stem + kaneru",
+              "meaning": "Khó có thể / Không thể làm được (Từ chối khéo léo)",
+              "formula": "V-thân từ + かねる",
+              "formula_tokens": [
+                "V-thân từ",
+                "かねる"
+              ],
+              "explanation": "Văn phong từ chối nhã nhặn công sở: 見るに見かねる (không đành lòng đứng nhìn).",
+              "level": "N2",
+              "lessonId": 40,
+              "lessonTitle": "Bài 40: Động từ tình thái N2 đặc thù (～がたい・～得ない・～かねない)",
+              "examples": [
+                {
+                  "ja": "個人情報の保護の観点から、これ以上の開示には応じかねます。",
+                  "kana": "こじんじょうほうのほごのかんてんから、これいじょうのかいじにはおうじかねます。",
+                  "vi": "Dưới góc độ bảo mật thông tin cá nhân chúng tôi khó lòng đáp ứng công khai thêm."
+                }
+              ]
+            },
+            {
+              "id": "n2-g8-4",
+              "title": "V-bỏ ます ＋ かねない",
+              "romaji": "V-stem + kanenai",
+              "meaning": "Có thể sẽ dẫn tới hậu quả tai hại",
+              "formula": "V-thân từ + かねない",
+              "formula_tokens": [
+                "V-thân từ",
+                "かねない"
+              ],
+              "explanation": "Cảnh báo nguy cơ xấu có thể nảy sinh từ một thái độ bất cẩn ở hiện tại.",
+              "level": "N2",
+              "lessonId": 40,
+              "lessonTitle": "Bài 40: Động từ tình thái N2 đặc thù (～がたい・～得ない・～かねない)",
+              "examples": [
+                {
+                  "ja": "あんなずさんな管理を続けていたら、機密情報が外部へ漏洩しかねない。",
+                  "kana": "あんなずさんなかんりをつづけていたら、きみつじょうほうがいぶへろうえいしかねない。",
+                  "vi": "Cứ quản lý cẩu thả luộm thuộm như thế thì thông tin tuyệt mật có thể rò rỉ ra ngoài bất cứ lúc nào."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 41,
+          "title": "Bài 41: Nhận định triết lý & Khẳng định tuyệt đối (～に相違ない・～過言ではない)",
+          "description": "Các cấu trúc lập luận đanh thép của bài đọc hiểu luận thuyết N2",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g9-1",
+              "title": "～に相違ない (にそういない)",
+              "romaji": "~ ni soui nai",
+              "meaning": "Chắc chắn là... không thể sai lệch (Văn viết đanh thép của に違いない)",
+              "formula": "Thể thông thường (bỏ だ) + に相違ない",
+              "formula_tokens": [
+                "Thể thông thường (bỏ だ)",
+                "に相違ない"
+              ],
+              "explanation": "Cách khẳng định tuyệt đối trong các văn bản pháp lý, nghiên cứu và bài nghị luận xã hội.",
+              "level": "N2",
+              "lessonId": 41,
+              "lessonTitle": "Bài 41: Nhận định triết lý & Khẳng định tuyệt đối (～に相違ない・～過言ではない)",
+              "examples": [
+                {
+                  "ja": "現場に残された指紋とDNAの一致から、彼が犯人に相違ない。",
+                  "kana": "げんばにのこされたしもんとおーエヌエーのいっちから、かれがはんにんにそういない。",
+                  "vi": "Từ sự trùng khớp vân tay và DNA tại hiện trường chắc chắn anh ta chính là thủ phạm."
+                }
+              ]
+            },
+            {
+              "id": "n2-g9-2",
+              "title": "～といっても過言ではない (かごんではない)",
+              "romaji": "~ to itte mo kagon dewa nai",
+              "meaning": "Dẫu có nói là... thì cũng không hề quá lời chút nào",
+              "formula": "Thể thông thường + といっても過言ではない",
+              "formula_tokens": [
+                "Thể thông thường",
+                "といっても過言ではない"
+              ],
+              "explanation": "Đưa ra lời khen ngợi hoặc nhận định nhấn mạnh tầm vóc vĩ đại của sự việc.",
+              "level": "N2",
+              "lessonId": 41,
+              "lessonTitle": "Bài 41: Nhận định triết lý & Khẳng định tuyệt đối (～に相違ない・～過言ではない)",
+              "examples": [
+                {
+                  "ja": "スマートフォンの登場は人類のライフスタイルを根本から変えたといっても過言ではない。",
+                  "kana": "スマートフォンのとうじょうはじんるいのライフスタイルをこんぽんからかえたといってもかごんではない。",
+                  "vi": "Sự xuất hiện của smartphone dẫu có nói là đã thay đổi tận gốc lối sống nhân loại cũng không hề quá lời."
+                }
+              ]
+            },
+            {
+              "id": "n2-g9-3",
+              "title": "～にほかならない",
+              "romaji": "~ ni hokanaranai",
+              "meaning": "Chính là... không có gì khác ngoài...",
+              "formula": "N / から + にほかならない",
+              "formula_tokens": [
+                "N / から",
+                "にほかならない"
+              ],
+              "explanation": "Chỉ ra chân lý duy nhất và bản chất thực sự của sự việc.",
+              "level": "N2",
+              "lessonId": 41,
+              "lessonTitle": "Bài 41: Nhận định triết lý & Khẳng định tuyệt đối (～に相違ない・～過言ではない)",
+              "examples": [
+                {
+                  "ja": "困難にめげず挑戦し続けた彼の不屈の闘志が、この大勝利を導いたにほかならない。",
+                  "kana": "こんなんにめげずちょうせんしつづけたかれのふくつのとうしが、このだいしょうりをつちかったにほかならない。",
+                  "vi": "Ý chí chiến đấu quật cường không lùi bước trước gian truân chính là thứ đã dẫn lối tới đại thắng này."
+                }
+              ]
+            },
+            {
+              "id": "n2-g9-4",
+              "title": "～てやまない",
+              "romaji": "~ te yamanai",
+              "meaning": "Luôn luôn thành tâm... khôn nguôi (Lời cầu chúc từ đáy lòng)",
+              "formula": "V-て + やまない",
+              "formula_tokens": [
+                "V-て",
+                "やまない"
+              ],
+              "explanation": "Cầu chúc, hy vọng từ tận đáy lòng không lúc nào nguôi (mong mỏi 願ってやまない, kỳ vọng 期待してやまない).",
+              "level": "N2",
+              "lessonId": 41,
+              "lessonTitle": "Bài 41: Nhận định triết lý & Khẳng định tuyệt đối (～に相違ない・～過言ではない)",
+              "examples": [
+                {
+                  "ja": "卒業生の皆様の今後の輝かしいご活躍とご多幸を心より祈ってやみません。",
+                  "kana": "そつぎょうせいのみなさまのこんごのかがやかしいごかつやくとごたこうをこころよりいのってやみません。",
+                  "vi": "Từ đáy lòng tôi luôn tha thiết cầu chúc các tân cử nhân gặt hái nhiều thắng lợi rực rỡ và hạnh phúc."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 42,
+          "title": "Bài 42: Giả định nguy hiểm & Điều kiện không tưởng (～ものなら・～ようものなら)",
+          "description": "Các cấu trúc giả định tình huống cực đoan dẫn đến thảm họa hoặc mơ ước",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g10-1",
+              "title": "V-れる ＋ ものなら (Khả năng giả định)",
+              "romaji": "V-reru + mono nara",
+              "meaning": "Giá như mà có thể làm được V (Dù biết là bất khả thi)",
+              "formula": "V-thể khả năng + ものなら",
+              "formula_tokens": [
+                "V-thể khả năng",
+                "ものなら"
+              ],
+              "explanation": "Bày tỏ ước ao mãnh liệt cho một điều kỳ diệu dù biết trong thực tế khó lòng xảy ra.",
+              "level": "N2",
+              "lessonId": 42,
+              "lessonTitle": "Bài 42: Giả định nguy hiểm & Điều kiện không tưởng (～ものなら・～ようものなら)",
+              "examples": [
+                {
+                  "ja": "あの懐かしい少年の日に戻れるものなら、もう一度思い切り野山を駆け回りたい。",
+                  "kana": "あのなつかしいしょうねんのひにもどれるものなら、もういちどおもいきりのやまをかけまわりたい。",
+                  "vi": "Giá như mà quay lại được những ngày ấu thơ xưa tôi muốn được thỏa thích chạy nhảy trên cánh đồng."
+                }
+              ]
+            },
+            {
+              "id": "n2-g10-2",
+              "title": "V-よう ＋ ものなら (Giả định thảm họa)",
+              "romaji": "V-you + mono nara",
+              "meaning": "Nếu lỡ mà làm việc dại dột đó thì sẽ lãnh hậu quả kinh khủng ngay",
+              "formula": "V-thể ý chí + ものなら",
+              "formula_tokens": [
+                "V-thể ý chí",
+                "ものなら"
+              ],
+              "explanation": "Cảnh báo một hành động cấm kỵ: lỡ mà chạm vào, lỡ mà tiết lộ thì hậu quả tai hại vô cùng.",
+              "level": "N2",
+              "lessonId": 42,
+              "lessonTitle": "Bài 42: Giả định nguy hiểm & Điều kiện không tưởng (～ものなら・～ようものなら)",
+              "examples": [
+                {
+                  "ja": "あの大統領の前で失言しようものなら、即座に更迭されるだろう。",
+                  "kana": "あのだいとうりょうのまえでしつげんしようものなら、そくざにこうてつされるだろう。",
+                  "vi": "Nếu lỡ mà lỡ lời trước mặt ngài tổng thống thì sẽ bị cách chức ngay lập tức."
+                }
+              ]
+            },
+            {
+              "id": "n2-g10-3",
+              "title": "N ＋ なくしては ／ なしには",
+              "romaji": "N + nakushite wa / nashi ni wa",
+              "meaning": "Nếu không có N thì không thể có kết quả tốt đẹp",
+              "formula": "N + なくしては / なしには + V-phủ định",
+              "formula_tokens": [
+                "N",
+                "なくしては / なしには",
+                "V-phủ định"
+              ],
+              "explanation": "Khẳng định điều kiện tiên quyết không thể thiếu (nỗ lực, lòng tin, tình yêu).",
+              "level": "N2",
+              "lessonId": 42,
+              "lessonTitle": "Bài 42: Giả định nguy hiểm & Điều kiện không tưởng (～ものなら・～ようものなら)",
+              "examples": [
+                {
+                  "ja": "お互いの深い信頼関係なくしては、円滑なビジネスの成功はあり得ない。",
+                  "kana": "おたがいのふかいしんらいかんけいなくしては、えんかつなビジネスのせいこうはありえない。",
+                  "vi": "Nếu thiếu đi sự tin cậy sâu sắc lẫn nhau thì sự thành công suôn sẻ trong kinh doanh là không thể."
+                }
+              ]
+            },
+            {
+              "id": "n2-g10-4",
+              "title": "～ないことには",
+              "romaji": "~ nai koto ni wa",
+              "meaning": "Nếu không làm A trước thì không thể tiến hành B được",
+              "formula": "V1-ない + ことには + V2-không thể",
+              "formula_tokens": [
+                "V1-ない",
+                "ことには",
+                "V2-không thể"
+              ],
+              "explanation": "Nhấn mạnh A là bước 1 bắt buộc phải hoàn tất thì mới bàn tới chuyện bước 2.",
+              "level": "N2",
+              "lessonId": 42,
+              "lessonTitle": "Bài 42: Giả định nguy hiểm & Điều kiện không tưởng (～ものなら・～ようものなら)",
+              "examples": [
+                {
+                  "ja": "実際に現場の状況を確認してみないことには、的確な判断は下せない。",
+                  "kana": "じっさいにげんばのじょうきょうをかくにんしてみないことには、てきかくなはんだんはくだせない。",
+                  "vi": "Nếu chưa trực tiếp xuống hiện trường kiểm tra thì không thể đưa ra phán đoán chuẩn xác."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 43,
+          "title": "Bài 43: So sánh tương phản sắc nét (～に引き換え・～反面・～他方)",
+          "description": "Các cấu trúc đối sánh nhị nguyên trong bài thi JLPT N2",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g11-1",
+              "title": "～に引き換え (にひきかえ)",
+              "romaji": "~ ni hikikae",
+              "meaning": "Trái ngược hoàn toàn 180 độ so với...",
+              "formula": "N / Thể thông thường (な/である) + に引き換え",
+              "formula_tokens": [
+                "N / Thể thông thường (な/である)",
+                "に引き換え"
+              ],
+              "explanation": "So sánh sự đối lập cực đoan giữa hai đối tượng (chị sôi nổi em trầm tính, hôm qua nắng hôm nay mưa bão).",
+              "level": "N2",
+              "lessonId": 43,
+              "lessonTitle": "Bài 43: So sánh tương phản sắc nét (～に引き換え・～反面・～他方)",
+              "examples": [
+                {
+                  "ja": "社交的で友人が多い兄に引き換え、弟は極めて内向的で部屋にこもりがちだ。",
+                  "kana": "しゃこうてきでゆうじんがおおいあににひきかえ、おとうとはきわめてないこうてきでへやにこもりがちだ。",
+                  "vi": "Trái ngược với người anh giỏi xã giao nhiều bè bạn cậu em lại cực kỳ hướng nội hay ru rú trong phòng."
+                }
+              ]
+            },
+            {
+              "id": "n2-g11-2",
+              "title": "～反面 (はんめん)",
+              "romaji": "~ hanmen",
+              "meaning": "Mặt trái lại là, nhưng ngược lại thì...",
+              "formula": "V / Tính từ / N である + 反面",
+              "formula_tokens": [
+                "V / Tính từ / N である",
+                "反面"
+              ],
+              "explanation": "Hai mặt của cùng một đồng xu: thuốc chữa bệnh nhưng mặt trái có tác dụng phụ, tiện lợi nhưng mặt trái tốn tiền.",
+              "level": "N2",
+              "lessonId": 43,
+              "lessonTitle": "Bài 43: So sánh tương phản sắc nét (～に引き換え・～反面・～他方)",
+              "examples": [
+                {
+                  "ja": "都会での生活は刺激的で便利な反面、自然との触れ合いが著しく減少する。",
+                  "kana": "とかいでのせいかつはしげきてきでべんりなはんめん、しぜんとのふれあいがいちじるしくげんしょうする。",
+                  "vi": "Sống ở đô thị tiện nghi sôi động nhưng mặt trái là sự gắn kết với thiên nhiên suy giảm rõ rệt."
+                }
+              ]
+            },
+            {
+              "id": "n2-g11-3",
+              "title": "～一方で (いっぽうで)",
+              "romaji": "~ ippou de",
+              "meaning": "Mặt khác, ngược lại cùng lúc đó",
+              "formula": "Thể thông thường + 一方で",
+              "formula_tokens": [
+                "Thể thông thường",
+                "一方で"
+              ],
+              "explanation": "Đồng thời tồn tại 2 khuynh hướng đối lập nhau trong cùng một thực thể.",
+              "level": "N2",
+              "lessonId": 43,
+              "lessonTitle": "Bài 43: So sánh tương phản sắc nét (～に引き換え・～反面・～他方)",
+              "examples": [
+                {
+                  "ja": "IT技術の進化は生活を豊かにする一方で、サイバー犯罪の増加という新たな脅威を生んだ。",
+                  "kana": "アイティーぎじゅつのしんかはせいかつをゆたかにするいっぽうで、サイバーはんざいのぞうかというあらたなきょういをおうんだ。",
+                  "vi": "Công nghệ số tiến hóa giúp đời sống phong phú nhưng mặt khác lại làm nảy sinh mối họa tội phạm mạng."
+                }
+              ]
+            },
+            {
+              "id": "n2-g11-4",
+              "title": "～といえども",
+              "romaji": "~ to iedomo",
+              "meaning": "Dù là bậc cao nhân chăng nữa cũng không ngoại lệ",
+              "formula": "N / Thể thông thường + といえども",
+              "formula_tokens": [
+                "N / Thể thông thường",
+                "といえども"
+              ],
+              "explanation": "Nhấn mạnh nguyên tắc bình đẳng: dù là chuyên gia, dù là tổng thống thì cũng phải tuân thủ luật lệ.",
+              "level": "N2",
+              "lessonId": 43,
+              "lessonTitle": "Bài 43: So sánh tương phản sắc nét (～に引き換え・～反面・～他方)",
+              "examples": [
+                {
+                  "ja": "いかに経験豊富なベテラン職人といえども、油断すれば思わぬ大怪我をする。",
+                  "kana": "いかにけいけんほうふなベテランしょくにんといえども、ゆだんすればおもわぬおおけがをする。",
+                  "vi": "Dù là người thợ lão luyện dày dạn kinh nghiệm đi chăng nữa nếu chủ quan vẫn gặp chấn thương nặng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lessonId": 44,
+          "title": "Bài 44: Thư tín & Kính ngữ thương mại chuyên sâu N2 (～ご査収・～拝眉・～存じます)",
+          "description": "Các cấu trúc thư tín công sở và giao dịch hợp đồng cao cấp",
+          "cardCount": 4,
+          "cards": [
+            {
+              "id": "n2-g12-1",
+              "title": "ご ＋ Danh động từ ＋ のほどお願い申し上げます",
+              "romaji": "go + Sino-verb + no hodo onegai moushiagemasu",
+              "meaning": "Kính mong quý khách vui lòng kiểm tra / xác nhận giúp tôi",
+              "formula": "ご (査収 / 確認 / 検討) + のほどお願い申し上げます",
+              "formula_tokens": [
+                "ご (査収 / 確認 / 検討)",
+                "のほどお願い申し上げます"
+              ],
+              "explanation": "Mẫu câu văn thư kinh điển trong email doanh nghiệp: ご査収のほど (kính mong kiểm tra nhận), ご確認のほど (kính mong xác nhận).",
+              "level": "N2",
+              "lessonId": 44,
+              "lessonTitle": "Bài 44: Thư tín & Kính ngữ thương mại chuyên sâu N2 (～ご査収・～拝眉・～存じます)",
+              "examples": [
+                {
+                  "ja": "請求書のPDFを添付いたしましたので、何卒ご査収のほどお願い申し上げます。",
+                  "kana": "せいきゅうしょのピーディーエフをてんぷいたしましたので、なにとぞごさしゅうのほどおねがいもうしあげます。",
+                  "vi": "Tôi xin đính kèm file PDF hóa đơn kính mong quý công ty bớt chút thời gian kiểm tra và tiếp nhận."
+                }
+              ]
+            },
+            {
+              "id": "n2-g12-2",
+              "title": "～ていただければ幸甚に存じます (こうじんにぞんじます)",
+              "romaji": "~ te itadakereba koujin ni zonjimasu",
+              "meaning": "Nếu được quý ngài vui lòng làm giúp thì thật là phúc hạnh tột cùng",
+              "formula": "V-て + いただければ幸甚に存じます / 幸いです",
+              "formula_tokens": [
+                "V-て",
+                "いただければ幸甚に存じます / 幸いです"
+              ],
+              "explanation": "Mức độ lịch sự tối cao trong thư từ gửi đối tác lớn hoặc quan chức.",
+              "level": "N2",
+              "lessonId": 44,
+              "lessonTitle": "Bài 44: Thư tín & Kính ngữ thương mại chuyên sâu N2 (～ご査収・～拝眉・～存じます)",
+              "examples": [
+                {
+                  "ja": "ご多忙の折誠に恐縮ですが、事前に資料へお目通しいただければ幸甚に存じます。",
+                  "kana": "ごたぼうのおりまことにきょうしゅくですが、じぜんにしりょうへおめどおしいただければこうじんにぞんじます。",
+                  "vi": "Trong lúc trăm công nghìn việc nếu quý ngài duyệt mắt qua tài liệu trước thì thật là phúc hạnh biết bao."
+                }
+              ]
+            },
+            {
+              "id": "n2-g12-3",
+              "title": "～拝眉の上 (はいびのうえ)",
+              "romaji": "haibi no ue",
+              "meaning": "Hân hạnh được diện kiến gặp mặt quý ngài trực tiếp",
+              "formula": "拝眉の上 + 親しくご説明申し上げます",
+              "formula_tokens": [
+                "拝眉の上",
+                "親しくご説明申し上げます"
+              ],
+              "explanation": "Khiêm nhường ngữ cổ điển trang trọng dùng khi xin hẹn gặp mặt đối tác trực tiếp.",
+              "level": "N2",
+              "lessonId": 44,
+              "lessonTitle": "Bài 44: Thư tín & Kính ngữ thương mại chuyên sâu N2 (～ご査収・～拝眉・～存じます)",
+              "examples": [
+                {
+                  "ja": "近日中に拝眉の上、本提携案の詳細について直々にご説明申し上げる所存です。",
+                  "kana": "きんじつちゅうにはいびのうえ、ほんていけいあんのしょうさいについてじきじきにごせつめいもうしあげるしょぞんです。",
+                  "vi": "Trong những ngày tới tôi mong được diện kiến quý ngài để đích thân trình bày chi tiết về đề án hợp tác."
+                }
+              ]
+            },
+            {
+              "id": "n2-g12-4",
+              "title": "～につき",
+              "romaji": "~ ni tsuki",
+              "meaning": "Bởi vì, do... (Thông báo chính thức trên biển bảng, thông cáo)",
+              "formula": "N + につき",
+              "formula_tokens": [
+                "N",
+                "につき"
+              ],
+              "explanation": "Dùng trong thông báo chính thức giải thích nguyên do: 改装工事中につき (do đang sửa chữa), 満席につき (do hết chỗ).",
+              "level": "N2",
+              "lessonId": 44,
+              "lessonTitle": "Bài 44: Thư tín & Kính ngữ thương mại chuyên sâu N2 (～ご査収・～拝眉・～存じます)",
+              "examples": [
+                {
+                  "ja": "本日店内清掃につき、午後5時をもって営業を終了させていただきます。",
+                  "kana": "ほんじつてんないせいそうにつき、ごごごじをもってえいぎょうをしゅうりょうさせていただきます。",
+                  "vi": "Hôm nay do tổng vệ sinh cửa hàng chúng tôi xin phép kết thúc phục vụ lúc 5 giờ chiều."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
