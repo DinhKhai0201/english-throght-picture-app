@@ -65,6 +65,7 @@ function HskWordsContent() {
             audioUrl: w.audioUrl || "",
             exampleAudioUrl: w.exampleAudioUrl || "",
             imageUrl: w.imageUrl || "",
+            wordStory: w.wordStory || "",
           });
         });
       });
@@ -178,7 +179,8 @@ function HskWordsContent() {
         item.word.toLowerCase().includes(query) ||
         item.pinyin.toLowerCase().includes(query) ||
         item.meaning.toLowerCase().includes(query) ||
-        item.exampleSentence.toLowerCase().includes(query);
+        item.exampleSentence.toLowerCase().includes(query) ||
+        (item.wordStory && item.wordStory.toLowerCase().includes(query));
 
       return matchesLevel && matchesFilterType && matchesSearch;
     });
@@ -290,6 +292,38 @@ function HskWordsContent() {
               )}
               <Volume2Icon size={14} className="reply-audio-icon" />
             </div>
+          )}
+
+          {item.wordStory && (
+            <details
+              className="word-story-details"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <summary className="word-story-summary">
+                <span className="word-story-badge">💡 Mẹo nhớ &amp; Chiết tự</span>
+                <span className="word-story-hint">Xem chi tiết ▾</span>
+              </summary>
+              <div className="word-story-content">
+                {item.wordStory.split("\n").map((line, idx) => {
+                  const colonIdx = line.indexOf(":");
+                  if (colonIdx !== -1) {
+                    const label = line.slice(0, colonIdx);
+                    const rest = line.slice(colonIdx + 1);
+                    return (
+                      <p key={idx} className="word-story-line">
+                        <span className="word-story-label">{label}:</span>
+                        <span className="word-story-text">{rest}</span>
+                      </p>
+                    );
+                  }
+                  return (
+                    <p key={idx} className="word-story-line">
+                      <span className="word-story-text">{line}</span>
+                    </p>
+                  );
+                })}
+              </div>
+            </details>
           )}
         </div>
 
