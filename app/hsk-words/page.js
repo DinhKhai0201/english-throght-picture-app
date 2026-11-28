@@ -4,6 +4,7 @@ import { useState, useEffect, useMemo, Suspense } from "react";
 import SectionNav from "../components/SectionNav";
 import LessonMode from "../components/LessonMode";
 import LessonReviewModal from "../components/LessonReviewModal";
+import HanziStrokeBox from "../components/HanziStrokeBox";
 import { useSearchParams } from "next/navigation";
 import { Volume2Icon, ZapIcon } from "../components/Icons";
 import { isTextSelected, isAudioMuted, playMediaAudio } from "../lib/uiUtils";
@@ -334,6 +335,8 @@ function HskWordsContent() {
               </div>
             </details>
           )}
+
+          <HanziStrokeBox word={item.word} lang="zh" size={136} />
         </div>
 
         <StudyCardFooter

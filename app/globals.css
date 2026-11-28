@@ -7918,3 +7918,141 @@ select {
   background-color: var(--color-subtle-bg);
   color: var(--color-text-main);
 }
+
+/* ==========================================================================
+   HANZI / KANJI STROKE ORDER ANIMATION (HANZI-WRITER)
+   ========================================================================== */
+
+.hanzi-stroke-details {
+  margin-top: 8px;
+  background-color: var(--color-subtle-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  transition: all 0.2s ease;
+}
+
+.hanzi-stroke-details[open] {
+  background-color: rgba(15, 118, 110, 0.04);
+  border-color: rgba(15, 118, 110, 0.3);
+}
+
+.hanzi-stroke-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+  list-style: none;
+}
+
+.hanzi-stroke-summary::-webkit-details-marker {
+  display: none;
+}
+
+.hanzi-stroke-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.78rem;
+}
+
+.hanzi-stroke-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--color-border);
+}
+
+.hanzi-char-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.hanzi-grid-box {
+  position: relative;
+  border: 2px solid var(--color-border-strong);
+  border-radius: 10px;
+  background-color: var(--color-card-bg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  touch-action: none;
+}
+
+.hanzi-grid-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hanzi-grid-lines line {
+  stroke: var(--color-border);
+  stroke-width: 1;
+}
+
+.hanzi-writer-target {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+
+.hanzi-fallback-char {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.hanzi-char-controls {
+  display: inline-flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hanzi-ctrl-btn {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card-bg);
+  color: var(--color-text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.hanzi-ctrl-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.hanzi-ctrl-btn.active {
+  background-color: var(--color-primary-soft);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.hanzi-quiz-status {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-align: center;
+  max-width: 140px;
+}
