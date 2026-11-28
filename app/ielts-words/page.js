@@ -3,8 +3,9 @@
 import { useState, useEffect, useMemo, Suspense } from "react";
 import SectionNav from "../components/SectionNav";
 import LessonMode from "../components/LessonMode";
+import LessonReviewModal from "../components/LessonReviewModal";
 import { useSearchParams } from "next/navigation";
-import { Volume2Icon } from "../components/Icons";
+import { Volume2Icon, ZapIcon } from "../components/Icons";
 import { isTextSelected } from "../lib/uiUtils";
 import { useSpeechSynthesis } from "../hooks/useSpeechSynthesis";
 import { useStudyProgress } from "../hooks/useStudyProgress";
@@ -64,6 +65,7 @@ function IeltsWordsContent() {
   const [searchQuery, setSearchQuery] = useState(initialQuery);
   const [currentPage, setCurrentPage] = useState(initialPage);
   const [pageInput, setPageInput] = useState(initialPage.toString());
+  const [isBrowseQuizOpen, setIsBrowseQuizOpen] = useState(false);
 
   const {
     learnedIds,
@@ -379,7 +381,15 @@ function IeltsWordsContent() {
       )}
 
       {studyMode === "lesson" ? (
-        <LessonMode items={rawData} storageKey="ielts_words" learnedIds={learnedIds} renderItem={renderWordCard} />
+        <LessonMode
+          items={rawData}
+          storageKey="ielts_words"
+          learnedIds={learnedIds}
+          renderItem={renderWordCard}
+          enableReviewQuiz
+          quizLang="en-US"
+          onToggleLearned={toggleLearned}
+        />
       ) : (
         <section className="sentences-list">
           {paginatedWords.map(renderWordCard)}
@@ -387,6 +397,19 @@ function IeltsWordsContent() {
             <StudyEmptyState message="Không tìm thấy từ vựng IELTS nào phù hợp với bộ lọc hiện tại." />
           )}
         </section>
+      )}
+
+      {studyMode !== "lesson" && paginatedWords.length > 0 && (
+        <div className="lesson-review-cta-bar">
+          <button
+            type="button"
+            className="lesson-review-btn"
+            onClick={() => setIsBrowseQuizOpen(true)}
+          >
+            <ZapIcon size={18} />
+            <span>Ôn bài này (Trắc nghiệm {paginatedWords.length} từ)</span>
+          </button>
+        </div>
       )}
 
       {studyMode !== "lesson" && (
@@ -400,6 +423,17 @@ function IeltsWordsContent() {
           onChangePage={changePage}
         />
       )}
+
+      <LessonReviewModal
+        isOpen={isBrowseQuizOpen}
+        onClose={() => setIsBrowseQuizOpen(false)}
+        lessonNumber={currentPage}
+        lessonItems={paginatedWords}
+        allItems={rawData}
+        lang="en-US"
+        learnedIds={learnedIds}
+        onToggleLearned={toggleLearned}
+      />
 
       <StudyFooterTip text="Tip: Bấm vào từ vựng hoặc câu ví dụ để nghe phát âm và tăng lượt ôn tập." />
     </main>

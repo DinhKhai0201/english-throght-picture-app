@@ -3,8 +3,9 @@
 import { useState, useEffect, useMemo, Suspense } from "react";
 import SectionNav from "../components/SectionNav";
 import LessonMode from "../components/LessonMode";
+import LessonReviewModal from "../components/LessonReviewModal";
 import { useSearchParams } from "next/navigation";
-import { Volume2Icon } from "../components/Icons";
+import { Volume2Icon, ZapIcon } from "../components/Icons";
 import { isTextSelected, isAudioMuted, playMediaAudio } from "../lib/uiUtils";
 import { useSpeechSynthesis } from "../hooks/useSpeechSynthesis";
 import { useStudyProgress } from "../hooks/useStudyProgress";
@@ -40,6 +41,7 @@ function JlptWordsContent() {
   const [searchQuery, setSearchQuery] = useState(initialQuery);
   const [currentPage, setCurrentPage] = useState(initialPage);
   const [pageInput, setPageInput] = useState(initialPage.toString());
+  const [isBrowseQuizOpen, setIsBrowseQuizOpen] = useState(false);
 
   // Flatten Vocab from jlpt_vocabulary_curriculum.json
   const allWords = useMemo(() => {
@@ -357,6 +359,9 @@ function JlptWordsContent() {
           learnedIds={learnedIds}
           renderItem={renderWordCard}
           lessonSize={15}
+          enableReviewQuiz
+          quizLang="ja-JP"
+          onToggleLearned={toggleLearned}
         />
       ) : (
         <>
@@ -396,12 +401,36 @@ function JlptWordsContent() {
             )}
           </main>
 
+          {paginatedWords.length > 0 && (
+            <div className="lesson-review-cta-bar">
+              <button
+                type="button"
+                className="lesson-review-btn"
+                onClick={() => setIsBrowseQuizOpen(true)}
+              >
+                <ZapIcon size={18} />
+                <span>Ôn bài này (Trắc nghiệm {paginatedWords.length} từ)</span>
+              </button>
+            </div>
+          )}
+
           <StudyPagination
             currentPage={currentPage}
             totalPages={totalPages}
             pageInput={pageInput}
             onPageInputChange={setPageInput}
             onPageChange={changePage}
+          />
+
+          <LessonReviewModal
+            isOpen={isBrowseQuizOpen}
+            onClose={() => setIsBrowseQuizOpen(false)}
+            lessonNumber={currentPage}
+            lessonItems={paginatedWords}
+            allItems={allWords}
+            lang="ja-JP"
+            learnedIds={learnedIds}
+            onToggleLearned={toggleLearned}
           />
 
           <StudyFooterTip text="💡 Mẹo: Nhấp vào thẻ từ hoặc câu ví dụ để nghe phát âm tiếng Nhật chuẩn. Chú ý học theo Âm Hán Việt và Mẹo nhớ Kanji để ghi nhớ sâu bền vững." />

@@ -3,8 +3,9 @@
 import { useState, useEffect, useMemo, Suspense } from "react";
 import SectionNav from "../components/SectionNav";
 import LessonMode from "../components/LessonMode";
+import LessonReviewModal from "../components/LessonReviewModal";
 import { useSearchParams } from "next/navigation";
-import { Volume2Icon } from "../components/Icons";
+import { Volume2Icon, ZapIcon } from "../components/Icons";
 import { isTextSelected, isAudioMuted, playMediaAudio } from "../lib/uiUtils";
 import { useSpeechSynthesis } from "../hooks/useSpeechSynthesis";
 import { useStudyProgress } from "../hooks/useStudyProgress";
@@ -40,6 +41,7 @@ function HskWordsContent() {
   const [searchQuery, setSearchQuery] = useState(initialQuery);
   const [currentPage, setCurrentPage] = useState(initialPage);
   const [pageInput, setPageInput] = useState(initialPage.toString());
+  const [isBrowseQuizOpen, setIsBrowseQuizOpen] = useState(false);
 
   // Flatten Vocab from hsk_3_0_curriculum.json
   const allWords = useMemo(() => {
@@ -418,6 +420,9 @@ function HskWordsContent() {
           learnedIds={learnedIds}
           renderItem={renderWordCard}
           lessonSize={15}
+          enableReviewQuiz
+          quizLang="zh-CN"
+          onToggleLearned={toggleLearned}
         />
       ) : (
         <section className="sentences-list">
@@ -426,6 +431,19 @@ function HskWordsContent() {
             <StudyEmptyState message="Không tìm thấy từ vựng HSK nào phù hợp với bộ lọc hiện tại." />
           )}
         </section>
+      )}
+
+      {studyMode !== "lesson" && paginatedWords.length > 0 && (
+        <div className="lesson-review-cta-bar">
+          <button
+            type="button"
+            className="lesson-review-btn"
+            onClick={() => setIsBrowseQuizOpen(true)}
+          >
+            <ZapIcon size={18} />
+            <span>Ôn bài này (Trắc nghiệm {paginatedWords.length} từ)</span>
+          </button>
+        </div>
       )}
 
       {studyMode !== "lesson" && (
@@ -439,6 +457,17 @@ function HskWordsContent() {
           onChangePage={changePage}
         />
       )}
+
+      <LessonReviewModal
+        isOpen={isBrowseQuizOpen}
+        onClose={() => setIsBrowseQuizOpen(false)}
+        lessonNumber={currentPage}
+        lessonItems={paginatedWords}
+        allItems={allWords}
+        lang="zh-CN"
+        learnedIds={learnedIds}
+        onToggleLearned={toggleLearned}
+      />
 
       <StudyFooterTip text="Tip: Bấm vào chữ Hán hoặc câu ví dụ để nghe phát âm và tăng lượt ôn tập." />
     </main>

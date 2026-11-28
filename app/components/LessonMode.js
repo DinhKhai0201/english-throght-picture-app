@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useMemo } from "react";
+import LessonReviewModal from "./LessonReviewModal";
 import {
   BookOpenIcon,
   CheckIcon,
@@ -21,8 +22,12 @@ export default function LessonMode({
   learnedIds = new Set(),
   renderItem,
   lessonSize = LESSON_SIZE,
+  enableReviewQuiz = false,
+  quizLang = "en-US",
+  onToggleLearned,
 }) {
   const totalLessons = Math.ceil(items.length / lessonSize) || 1;
+  const [isReviewOpen, setIsReviewOpen] = useState(false);
 
   const [currentLesson, setCurrentLesson] = useState(() => {
     if (typeof window !== "undefined" && storageKey) {
@@ -232,6 +237,23 @@ export default function LessonMode({
             )}
           </button>
 
+          {enableReviewQuiz && !viewUnlearned && lessonItems.length > 0 && (
+            <button
+              type="button"
+              className="btn-toggle-unlearned"
+              style={{
+                backgroundColor: "var(--color-primary-soft)",
+                borderColor: "var(--color-primary)",
+                color: "var(--color-primary)",
+                fontWeight: 700,
+              }}
+              onClick={() => setIsReviewOpen(true)}
+            >
+              <ZapIcon size={15} />
+              <span>Ôn bài này ({lessonItems.length} từ)</span>
+            </button>
+          )}
+
           {viewUnlearned && (
             <div className="unlearned-scope-selector">
               <span className="scope-label">Phạm vi:</span>
@@ -309,6 +331,19 @@ export default function LessonMode({
         )}
       </div>
 
+      {!viewUnlearned && enableReviewQuiz && lessonItems.length > 0 && (
+        <div className="lesson-review-cta-bar">
+          <button
+            type="button"
+            className="lesson-review-btn"
+            onClick={() => setIsReviewOpen(true)}
+          >
+            <ZapIcon size={18} />
+            <span>Ôn bài này (Trắc nghiệm {lessonItems.length} từ)</span>
+          </button>
+        </div>
+      )}
+
       {!viewUnlearned && (
         <div className="lesson-bottom-nav">
           <button
@@ -345,6 +380,19 @@ export default function LessonMode({
             <ArrowRightIcon size={14} />
           </button>
         </div>
+      )}
+
+      {enableReviewQuiz && (
+        <LessonReviewModal
+          isOpen={isReviewOpen}
+          onClose={() => setIsReviewOpen(false)}
+          lessonNumber={lesson}
+          lessonItems={lessonItems}
+          allItems={items}
+          lang={quizLang}
+          learnedIds={learnedIds}
+          onToggleLearned={onToggleLearned}
+        />
       )}
     </div>
   );
