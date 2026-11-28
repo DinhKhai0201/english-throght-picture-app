@@ -381,13 +381,25 @@ function JlptGrammarContent() {
   });
 
   return (
-    <div className="app-container">
+    <main className="container">
       <SectionNav />
 
+      <StudyHeroHeader
+        eyebrow="JLPT N5 → N2 • Ngữ Pháp Chuẩn"
+        title="Ngữ Pháp JLPT N5 - N2 Chuẩn Giáo Trình"
+        subtitle="Hệ thống 176 cấu trúc ngữ pháp then chốt chia theo bài học Minna no Nihongo & Soumatome với công thức kết nối, giải thích logic dễ hiểu và ví dụ thực tế"
+        statLabel="Tiến trình học ngữ pháp JLPT"
+        learnedCount={learnedIds.size}
+        totalCount={allGrammar.length}
+        unitLabel="mẫu"
+        onReset={resetProgress}
+      />
+
       <StudyModeStrip
-        storageKey="jlpt_grammar"
-        studyMode={studyMode}
-        onSwitchMode={switchStudyMode}
+        mode={studyMode}
+        onChange={switchStudyMode}
+        lessonLabel="Học theo bài (10 mẫu/bài)"
+        ariaLabel="Chế độ học ngữ pháp JLPT"
       />
 
       {studyMode === "lesson" ? (
@@ -400,20 +412,10 @@ function JlptGrammarContent() {
         />
       ) : (
         <>
-          <StudyHeroHeader
-            title="Ngữ Pháp JLPT N5 - N2 Chuẩn Giáo Trình"
-            subtitle="Hệ thống 176 cấu trúc ngữ pháp then chốt chia theo bài học Minna no Nihongo & Soumatome với công thức kết nối, giải thích logic dễ hiểu và ví dụ thực tế"
-            learnedCount={learnedIds.size}
-            totalCount={allGrammar.length}
-            onResetProgress={resetProgress}
-          />
-
           <StudyControlPanel
-            tabs={levelTabs}
-            activeTab={activeLevel}
-            onTabChange={handleLevelChange}
             searchQuery={searchQuery}
             onSearchChange={handleSearchChange}
+            searchPlaceholder="Tìm mẫu ngữ pháp, công thức, ý nghĩa hoặc ví dụ..."
             voices={voices}
             selectedVoice={selectedVoice}
             onVoiceChange={setSelectedVoice}
@@ -421,33 +423,52 @@ function JlptGrammarContent() {
             onRateChange={setSpeechRate}
           />
 
-          <StudyFilterTabs
-            filterType={filterType}
-            onFilterChange={handleFilterChange}
-            totalCount={allGrammar.length}
-            learnedCount={learnedIds.size}
-          />
+          <section className="category-tabs" aria-label="Cấp độ JLPT">
+            {levelTabs.map((t) => (
+              <button
+                type="button"
+                key={t.id}
+                onClick={() => handleLevelChange(t.id)}
+                className={`category-pill ${activeLevel === t.id ? "active" : ""}`}
+              >
+                {t.label} ({t.count})
+              </button>
+            ))}
+          </section>
 
-          <main className="cards-grid">
+          <div className="filter-difficulty-row">
+            <StudyFilterTabs
+              filterType={filterType}
+              onFilterChange={handleFilterChange}
+              allCount={filteredGrammar.length}
+              unlearnedCount={allGrammar.filter((g) => !learnedIds.has(g.id)).length}
+              learnedCount={learnedIds.size}
+              inline
+            />
+          </div>
+
+          <section className="sentences-list">
             {paginatedGrammar.length > 0 ? (
               paginatedGrammar.map(renderGrammarCard)
             ) : (
               <StudyEmptyState message="Không tìm thấy cấu trúc ngữ pháp JLPT nào phù hợp với điều kiện tìm kiếm." />
             )}
-          </main>
+          </section>
 
           <StudyPagination
             currentPage={currentPage}
             totalPages={totalPages}
+            totalItems={filteredGrammar.length}
+            unitLabel="mẫu"
             pageInput={pageInput}
-            onPageInputChange={setPageInput}
-            onPageChange={changePage}
+            setPageInput={setPageInput}
+            onChangePage={changePage}
           />
-
-          <StudyFooterTip text="💡 Mẹo: Nhấp vào câu ví dụ để nghe phát âm tiếng Nhật chuẩn. Chú ý cấu trúc kết nối và dạng biến đổi của động từ/tính từ trước mẫu câu." />
         </>
       )}
-    </div>
+
+      <StudyFooterTip text="💡 Mẹo: Nhấp vào câu ví dụ để nghe phát âm tiếng Nhật chuẩn. Chú ý cấu trúc kết nối và dạng biến đổi của động từ/tính từ trước mẫu câu." />
+    </main>
   );
 }
 

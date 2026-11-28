@@ -60,6 +60,19 @@ export default function LessonMode({
       const totalCount = bItems.length;
       const unlearnedCount = totalCount - learnedCount;
       const isCompleted = totalCount > 0 && learnedCount === totalCount;
+
+      const levels = [];
+      for (const it of bItems) {
+        const lv = it.level;
+        if (lv && !levels.includes(lv)) levels.push(lv);
+      }
+      let levelLabel = "";
+      if (levels.length === 1) {
+        levelLabel = levels[0];
+      } else if (levels.length > 1) {
+        levelLabel = `${levels[0]}–${levels[levels.length - 1]}`;
+      }
+
       return {
         lessonNum: i + 1,
         bStart: bStart + 1,
@@ -68,6 +81,7 @@ export default function LessonMode({
         totalCount,
         unlearnedCount,
         isCompleted,
+        levelLabel,
       };
     });
   }, [items, totalLessons, lessonSize, learnedIds]);
@@ -130,7 +144,7 @@ export default function LessonMode({
         <div className="lesson-title-row">
           <span className="lesson-title">
             <BookOpenIcon size={17} />
-            Bài {lesson} / {totalLessons}
+            {currentLessonStat.levelLabel ? `[${currentLessonStat.levelLabel}] ` : ""}Bài {lesson} / {totalLessons}
           </span>
           <span className="lesson-range">
             (#{startIdx + 1} – #{Math.min(startIdx + lessonSize, items.length)})
@@ -180,7 +194,7 @@ export default function LessonMode({
           >
             {lessonStats.map((st) => (
               <option key={st.lessonNum} value={st.lessonNum}>
-                Bài {st.lessonNum} ({st.isCompleted ? `Xong ${st.totalCount}/${st.totalCount}` : `${st.learnedCount}/${st.totalCount} • Còn ${st.unlearnedCount}`})
+                {st.levelLabel ? `[${st.levelLabel}] ` : ""}Bài {st.lessonNum} ({st.isCompleted ? `Xong ${st.totalCount}/${st.totalCount}` : `${st.learnedCount}/${st.totalCount} • Còn ${st.unlearnedCount}`})
               </option>
             ))}
           </select>

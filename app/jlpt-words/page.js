@@ -65,6 +65,7 @@ function JlptWordsContent() {
             exampleKana: w.exampleKana || "",
             exampleTranslation: w.exampleTranslation || "",
             memoryTip: w.memoryTip || "",
+            wordStory: w.wordStory || "",
           });
         });
       });
@@ -308,14 +309,34 @@ function JlptWordsContent() {
             </div>
           )}
 
-          {item.memoryTip && (
-            <details className="word-story-details">
+          {(item.wordStory || item.memoryTip) && (
+            <details
+              className="word-story-details"
+              onClick={(e) => e.stopPropagation()}
+            >
               <summary className="word-story-summary">
-                <span className="word-story-badge">💡 Mẹo nhớ Kanji & Từ vựng</span>
-                <span className="word-story-hint">Mở chi tiết ▾</span>
+                <span className="word-story-badge">💡 Mẹo nhớ &amp; Chiết tự Kanji</span>
+                <span className="word-story-hint">Xem chi tiết ▾</span>
               </summary>
-              <div className="word-story-body">
-                <p className="word-story-text">{item.memoryTip}</p>
+              <div className="word-story-content">
+                {(item.wordStory || item.memoryTip).split("\n").map((line, idx) => {
+                  const colonIdx = line.indexOf(":");
+                  if (colonIdx !== -1) {
+                    const label = line.slice(0, colonIdx);
+                    const rest = line.slice(colonIdx + 1);
+                    return (
+                      <p key={idx} className="word-story-line">
+                        <span className="word-story-label">{label}:</span>
+                        <span className="word-story-text">{rest}</span>
+                      </p>
+                    );
+                  }
+                  return (
+                    <p key={idx} className="word-story-line">
+                      <span className="word-story-text">{line}</span>
+                    </p>
+                  );
+                })}
               </div>
             </details>
           )}
@@ -343,13 +364,25 @@ function JlptWordsContent() {
   });
 
   return (
-    <div className="app-container">
+    <main className="container">
       <SectionNav />
 
+      <StudyHeroHeader
+        eyebrow="JLPT N5 → N2 • Giáo Trình Chuẩn"
+        title="Từ Vựng JLPT N5 - N2 Chuẩn Giáo Trình"
+        subtitle="Kho từ vựng 1.420 từ chia theo bài học Minna no Nihongo (N5-N4) và Soumatome (N3-N2) với Kanji, Âm Hán Việt, Kana, Ví dụ thực tế & Chiết tự Kanji"
+        statLabel="Tiến trình học từ vựng JLPT"
+        learnedCount={learnedIds.size}
+        totalCount={allWords.length}
+        unitLabel="từ"
+        onReset={resetProgress}
+      />
+
       <StudyModeStrip
-        storageKey="jlpt_words"
-        studyMode={studyMode}
-        onSwitchMode={switchStudyMode}
+        mode={studyMode}
+        onChange={switchStudyMode}
+        lessonLabel="Học theo bài (15 từ/bài)"
+        ariaLabel="Chế độ học từ vựng JLPT"
       />
 
       {studyMode === "lesson" ? (
@@ -365,20 +398,10 @@ function JlptWordsContent() {
         />
       ) : (
         <>
-          <StudyHeroHeader
-            title="Từ Vựng JLPT N5 - N2 Chuẩn Giáo Trình"
-            subtitle="Kho từ vựng 1.420 từ chia theo bài học Minna no Nihongo (N5-N4) và Soumatome (N3-N2) với Kanji, Âm Hán Việt, Kana, Ví dụ thực tế & Mẹo ghi nhớ"
-            learnedCount={learnedIds.size}
-            totalCount={allWords.length}
-            onResetProgress={resetProgress}
-          />
-
           <StudyControlPanel
-            tabs={levelTabs}
-            activeTab={activeLevel}
-            onTabChange={handleLevelChange}
             searchQuery={searchQuery}
             onSearchChange={handleSearchChange}
+            searchPlaceholder="Tìm Kanji, Kana, Romaji, Hán Việt hoặc nghĩa..."
             voices={voices}
             selectedVoice={selectedVoice}
             onVoiceChange={setSelectedVoice}
@@ -386,20 +409,37 @@ function JlptWordsContent() {
             onRateChange={setSpeechRate}
           />
 
-          <StudyFilterTabs
-            filterType={filterType}
-            onFilterChange={handleFilterChange}
-            totalCount={allWords.length}
-            learnedCount={learnedIds.size}
-          />
+          <section className="category-tabs" aria-label="Cấp độ JLPT">
+            {levelTabs.map((t) => (
+              <button
+                type="button"
+                key={t.id}
+                onClick={() => handleLevelChange(t.id)}
+                className={`category-pill ${activeLevel === t.id ? "active" : ""}`}
+              >
+                {t.label} ({t.count})
+              </button>
+            ))}
+          </section>
 
-          <main className="cards-grid">
+          <div className="filter-difficulty-row">
+            <StudyFilterTabs
+              filterType={filterType}
+              onFilterChange={handleFilterChange}
+              allCount={filteredWords.length}
+              unlearnedCount={allWords.filter((w) => !learnedIds.has(w.id)).length}
+              learnedCount={learnedIds.size}
+              inline
+            />
+          </div>
+
+          <section className="sentences-list">
             {paginatedWords.length > 0 ? (
               paginatedWords.map(renderWordCard)
             ) : (
               <StudyEmptyState message="Không tìm thấy từ vựng JLPT nào phù hợp với điều kiện tìm kiếm." />
             )}
-          </main>
+          </section>
 
           {paginatedWords.length > 0 && (
             <div className="lesson-review-cta-bar">
@@ -417,9 +457,11 @@ function JlptWordsContent() {
           <StudyPagination
             currentPage={currentPage}
             totalPages={totalPages}
+            totalItems={filteredWords.length}
+            unitLabel="từ"
             pageInput={pageInput}
-            onPageInputChange={setPageInput}
-            onPageChange={changePage}
+            setPageInput={setPageInput}
+            onChangePage={changePage}
           />
 
           <LessonReviewModal
@@ -432,11 +474,11 @@ function JlptWordsContent() {
             learnedIds={learnedIds}
             onToggleLearned={toggleLearned}
           />
-
-          <StudyFooterTip text="💡 Mẹo: Nhấp vào thẻ từ hoặc câu ví dụ để nghe phát âm tiếng Nhật chuẩn. Chú ý học theo Âm Hán Việt và Mẹo nhớ Kanji để ghi nhớ sâu bền vững." />
         </>
       )}
-    </div>
+
+      <StudyFooterTip text="💡 Mẹo: Nhấp vào thẻ từ hoặc câu ví dụ để nghe phát âm tiếng Nhật chuẩn. Chú ý học theo Âm Hán Việt và Mẹo nhớ Kanji để ghi nhớ sâu bền vững." />
+    </main>
   );
 }
 
