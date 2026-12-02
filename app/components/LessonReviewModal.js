@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useMemo, useCallback } from "react";
-import { Volume2Icon, CheckIcon, XIcon, ZapIcon, RotateCcwIcon } from "./Icons";
+import { Volume2Icon, CheckIcon, XIcon, ZapIcon, RotateCcwIcon, ArrowRightIcon } from "./Icons";
 import { isAudioMuted, playMediaAudio, playAudioFeedback } from "../lib/uiUtils";
 import { useSpeechSynthesis } from "../hooks/useSpeechSynthesis";
 
@@ -330,6 +330,19 @@ export default function LessonReviewModal({
             <span className="quiz-modal-counter">
               Đã nhớ: <strong>{masteredCount}</strong>/{totalUniqueWords} từ
             </span>
+            {!isFinished && selectedOptionId !== null && (
+              <span className={`quiz-inline-status ${isCorrect ? "correct" : "wrong"}`}>
+                {isCorrect ? (
+                  <>
+                    <CheckIcon size={13} /> Chính xác!
+                  </>
+                ) : (
+                  <>
+                    <XIcon size={13} /> Chưa đúng — sẽ hỏi lại!
+                  </>
+                )}
+              </span>
+            )}
           </div>
 
           <button
@@ -487,7 +500,6 @@ export default function LessonReviewModal({
                   </div>
                 ) : (
                   <div className="quiz-meaning-prompt">
-                    <div className="quiz-prompt-label">Chọn từ đúng với nghĩa sau:</div>
                     <h2 className="quiz-meaning-text">{currentItem.meaning}</h2>
                     {currentItem.synonyms && currentItem.synonyms.length > 0 && (
                       <p className="quiz-synonyms-hint">
@@ -542,50 +554,17 @@ export default function LessonReviewModal({
                 })}
               </div>
 
-              {/* Compact Feedback Bar */}
+              {/* Floating Next Button on Right Side */}
               {selectedOptionId !== null && (
-                <div className={`quiz-feedback-box ${isCorrect ? "correct" : "wrong"}`}>
-                  <div className="quiz-feedback-top">
-                    <div className="quiz-feedback-status">
-                      {isCorrect ? (
-                        <>
-                          <CheckIcon size={16} />
-                          <span>Chính xác!</span>
-                        </>
-                      ) : (
-                        <>
-                          <XIcon size={16} />
-                          <span>Chưa đúng — sẽ hỏi lại!</span>
-                        </>
-                      )}
-                    </div>
-
-                    <div className="quiz-feedback-actions">
-                      <button
-                        type="button"
-                        className="quiz-mini-audio-btn"
-                        onClick={() => speakWord(currentItem, "-reveal")}
-                        title="Nghe lại từ"
-                      >
-                        <Volume2Icon size={15} />
-                        <span>Nghe</span>
-                      </button>
-                      {onToggleLearned && !learnedIds.has(currentItem.id) && isCorrect && (
-                        <button
-                          type="button"
-                          className="quiz-mark-learned-btn"
-                          onClick={() => onToggleLearned(currentItem.id)}
-                        >
-                          <CheckIcon size={14} />
-                          <span>Đã thuộc</span>
-                        </button>
-                      )}
-                      <button type="button" className="quiz-next-btn" onClick={handleNext}>
-                        <span>{queue.length <= 1 && isCorrect ? "Xem kết quả" : "Tiếp (Enter)"}</span>
-                      </button>
-                    </div>
-                  </div>
-                </div>
+                <button
+                  type="button"
+                  className="quiz-float-next-btn"
+                  onClick={handleNext}
+                  title={queue.length <= 1 && isCorrect ? "Xem kết quả (Enter)" : "Câu tiếp theo (Enter)"}
+                  aria-label="Câu tiếp theo"
+                >
+                  <ArrowRightIcon size={22} />
+                </button>
               )}
             </>
           ) : null}
