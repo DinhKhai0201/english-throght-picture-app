@@ -39,12 +39,25 @@ export default function LessonMode({
 
   const [viewUnlearned, setViewUnlearned] = useState(false);
   const [unlearnedScope, setUnlearnedScope] = useState("up_to_current");
+  const [unlearnedSortOrder, setUnlearnedSortOrder] = useState(() => {
+    if (typeof window !== "undefined" && storageKey) {
+      const saved = localStorage.getItem(`${storageKey}_unlearned_sort`);
+      if (saved === "asc" || saved === "desc") return saved;
+    }
+    return "asc";
+  });
 
   useEffect(() => {
     if (typeof window !== "undefined" && storageKey) {
       localStorage.setItem(`${storageKey}_lesson`, currentLesson.toString());
     }
   }, [currentLesson, storageKey]);
+
+  useEffect(() => {
+    if (typeof window !== "undefined" && storageKey) {
+      localStorage.setItem(`${storageKey}_unlearned_sort`, unlearnedSortOrder);
+    }
+  }, [unlearnedSortOrder, storageKey]);
 
   const lesson = Math.min(Math.max(1, currentLesson), Math.max(1, totalLessons));
   const startIdx = (lesson - 1) * lessonSize;
@@ -125,6 +138,14 @@ export default function LessonMode({
     }
   };
 
+  const rawUnlearnedItems = unlearnedScope === "up_to_current" ? unlearnedUpToCurrent : allUnlearned;
+  const displayedUnlearnedItems = useMemo(() => {
+    if (unlearnedSortOrder === "desc") {
+      return [...rawUnlearnedItems].reverse();
+    }
+    return rawUnlearnedItems;
+  }, [rawUnlearnedItems, unlearnedSortOrder]);
+
   if (items.length === 0) {
     return (
       <div className="empty-state">
@@ -135,8 +156,6 @@ export default function LessonMode({
       </div>
     );
   }
-
-  const displayedUnlearnedItems = unlearnedScope === "up_to_current" ? unlearnedUpToCurrent : allUnlearned;
 
   return (
     <div className="lesson-mode-wrapper">
@@ -284,6 +303,31 @@ export default function LessonMode({
                 onClick={() => setUnlearnedScope("all")}
               >
                 Tất cả ({allUnlearned.length})
+              </button>
+              <button
+                type="button"
+                className={`scope-pill ${unlearnedSortOrder === "desc" ? "active" : ""}`}
+                onClick={() => setUnlearnedSortOrder((prev) => (prev === "asc" ? "desc" : "asc"))}
+                title="Đổi thứ tự sắp xếp danh sách ôn tập (nhỏ → lớn hoặc lớn → nhỏ)"
+                style={{ display: "inline-flex", alignItems: "center", gap: "4px" }}
+              >
+                <svg
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m21 16-4 4-4-4" />
+                  <path d="M17 20V4" />
+                  <path d="m3 8 4-4 4 4" />
+                  <path d="M7 4v16" />
+                </svg>
+                <span>{unlearnedSortOrder === "desc" ? "Bài lớn → nhỏ" : "Bài nhỏ → lớn"}</span>
               </button>
             </div>
           )}

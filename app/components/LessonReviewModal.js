@@ -542,7 +542,7 @@ export default function LessonReviewModal({
                 })}
               </div>
 
-              {/* Feedback & Deep Memory Reinforcement */}
+              {/* Compact Feedback Bar */}
               {selectedOptionId !== null && (
                 <div className={`quiz-feedback-box ${isCorrect ? "correct" : "wrong"}`}>
                   <div className="quiz-feedback-top">
@@ -555,7 +555,7 @@ export default function LessonReviewModal({
                       ) : (
                         <>
                           <XIcon size={16} />
-                          <span>Chưa đúng — từ này sẽ được hỏi lại để bạn nhớ lâu hơn!</span>
+                          <span>Chưa đúng — sẽ hỏi lại!</span>
                         </>
                       )}
                     </div>
@@ -568,7 +568,7 @@ export default function LessonReviewModal({
                         title="Nghe lại từ"
                       >
                         <Volume2Icon size={15} />
-                        <span>Nghe từ</span>
+                        <span>Nghe</span>
                       </button>
                       {onToggleLearned && !learnedIds.has(currentItem.id) && isCorrect && (
                         <button
@@ -577,44 +577,14 @@ export default function LessonReviewModal({
                           onClick={() => onToggleLearned(currentItem.id)}
                         >
                           <CheckIcon size={14} />
-                          <span>Đánh dấu đã thuộc</span>
+                          <span>Đã thuộc</span>
                         </button>
                       )}
+                      <button type="button" className="quiz-next-btn" onClick={handleNext}>
+                        <span>{queue.length <= 1 && isCorrect ? "Xem kết quả" : "Tiếp (Enter)"}</span>
+                      </button>
                     </div>
                   </div>
-
-                  <div className="quiz-feedback-detail">
-                    <div className="quiz-feedback-word-line">
-                      <strong>{currentItem.word}</strong>
-                      {getReadingSubtext(currentItem) && (
-                        <span className="quiz-feedback-reading">
-                          {getReadingSubtext(currentItem)}
-                        </span>
-                      )}
-                      {currentItem.sinoVietnamese && (
-                        <span className="word-sino-badge">🏷️ {currentItem.sinoVietnamese}</span>
-                      )}
-                      <span>— {currentItem.meaning}</span>
-                    </div>
-
-                    {currentItem.exampleSentence && (
-                      <div
-                        className="quiz-feedback-example"
-                        onClick={() => speakExample(currentItem)}
-                        title="Bấm để nghe câu ví dụ"
-                      >
-                        <Volume2Icon size={13} />
-                        <span>
-                          {currentItem.exampleSentence}
-                          {currentItem.exampleTranslation && ` (${currentItem.exampleTranslation})`}
-                        </span>
-                      </div>
-                    )}
-                  </div>
-
-                  <button type="button" className="quiz-next-btn" onClick={handleNext}>
-                    <span>{queue.length <= 1 && isCorrect ? "Xem kết quả" : "Câu tiếp theo (Enter)"}</span>
-                  </button>
                 </div>
               )}
             </>
