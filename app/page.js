@@ -42,6 +42,7 @@ export default function Home() {
   const [ieltsCount, setIeltsCount] = useState(0);
   const [interviewCount, setInterviewCount] = useState(0);
   const [speakingDaysCount, setSpeakingDaysCount] = useState(0);
+  const [totalSpeakingWordsCount, setTotalSpeakingWordsCount] = useState(0);
   const [listenDrillFound, setListenDrillFound] = useState(0);
   const [listenDrillFirstTry, setListenDrillFirstTry] = useState(0);
   const [ieltsListeningCount, setIeltsListeningCount] = useState(0);
@@ -128,6 +129,13 @@ export default function Home() {
         const speakingStored = localStorage.getItem("ielts_speaking_completed_days");
         if (speakingStored) setSpeakingDaysCount(JSON.parse(speakingStored).length);
       } catch (e) {}
+      try {
+        const totalSpeakingStored = localStorage.getItem("ielts_total_speaking_progress");
+        if (totalSpeakingStored) {
+          const parsed = JSON.parse(totalSpeakingStored);
+          setTotalSpeakingWordsCount(Array.isArray(parsed) ? parsed.length : Object.keys(parsed).length);
+        }
+      } catch (e) {}
     }
   }, []);
 
@@ -143,6 +151,7 @@ export default function Home() {
   const totalIelts = Array.isArray(ieltsData) ? ieltsData.length : 3517;
   const totalInterview = interviewData.total_questions || 155;
   const totalSpeakingDays = speakingData.days?.length || 30;
+  const totalSpeaking800 = 800;
   const totalReadingTests = 304;
 
   const en300Percent = Math.round((en300Count / totalEn300) * 100);
@@ -157,6 +166,7 @@ export default function Home() {
   const ieltsPercent = Math.round((ieltsCount / totalIelts) * 100);
   const interviewPercent = Math.round((interviewCount / totalInterview) * 100);
   const speakingPercent = Math.round((speakingDaysCount / totalSpeakingDays) * 100);
+  const totalSpeaking800Percent = Math.round((totalSpeakingWordsCount / totalSpeaking800) * 100);
   const ieltsListeningPercent = Math.round((ieltsListeningCount / 210) * 100);
   const readingPercent = Math.round((ieltsReadingCount / totalReadingTests) * 100);
   const drillPercent = Math.min(100, Math.round((listenDrillFound / 50) * 100));
@@ -174,6 +184,7 @@ export default function Home() {
     ieltsCount +
     interviewCount +
     speakingDaysCount +
+    totalSpeakingWordsCount +
     ieltsReadingCount;
   const totalAll =
     totalEn300 +
@@ -188,6 +199,7 @@ export default function Home() {
     totalIelts +
     totalInterview +
     totalSpeakingDays +
+    totalSpeaking800 +
     totalReadingTests;
   const totalOverallPercent = Math.round((totalLearned / totalAll) * 100);
 
@@ -250,6 +262,18 @@ export default function Home() {
           statValue: `${speakingDaysCount}/${totalSpeakingDays} ngày (${speakingPercent}%)`,
           percent: speakingPercent,
           cta: "Vào luyện nói",
+          Icon: MicIcon,
+        },
+        {
+          href: "/ielts-total-speaking",
+          code: "IELTS",
+          badge: "Total Speaking • 80 Topics & 800 Từ",
+          title: "IELTS Plus Total Speaking",
+          desc: "80 Language Banks, câu hỏi Part 1–2–3, cấu trúc trả lời chuẩn và 800 từ vựng/cụm diễn đạt.",
+          statLabel: "Tiến độ",
+          statValue: `${totalSpeakingWordsCount}/${totalSpeaking800} (${totalSpeaking800Percent}%)`,
+          percent: totalSpeaking800Percent,
+          cta: "Học 80 Topics",
           Icon: MicIcon,
         },
         {

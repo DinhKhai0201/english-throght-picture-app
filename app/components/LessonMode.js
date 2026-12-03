@@ -21,6 +21,7 @@ export default function LessonMode({
   storageKey,
   learnedIds = new Set(),
   renderItem,
+  renderLessonHeaderExtra,
   lessonSize = LESSON_SIZE,
   enableReviewQuiz = false,
   quizLang = "en-US",
@@ -385,7 +386,10 @@ export default function LessonMode({
             )}
           </div>
         ) : (
-          lessonItems.map((item, idx) => renderItem(item, startIdx + idx))
+          <>
+            {renderLessonHeaderExtra && renderLessonHeaderExtra(lesson, lessonItems)}
+            {lessonItems.map((item, idx) => renderItem(item, startIdx + idx))}
+          </>
         )}
       </div>
 

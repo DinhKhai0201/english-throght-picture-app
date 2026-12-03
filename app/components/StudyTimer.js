@@ -12,6 +12,7 @@ const ROUTE_TIMER_MAP = {
   "/ielts-listening": { key: "ielts_listening", label: "IELTS Nghe" },
   "/ielts-reading": { key: "ielts_reading", label: "IELTS Đọc" },
   "/ielts-speaking": { key: "ielts_speaking", label: "Speaking" },
+  "/ielts-total-speaking": { key: "ielts_total_speaking", label: "Total Speak" },
   "/ielts-words": { key: "ielts_words", label: "IELTS Từ" },
   "/grammar": { key: "en_grammar", label: "EN Ngữ pháp" },
   "/english-300": { key: "english_300", label: "300 Câu EN" },

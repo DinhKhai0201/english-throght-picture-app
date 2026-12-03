@@ -29,6 +29,7 @@ export const SECTIONS = [
   { href: "/ielts-listening", label: "IELTS Listening", Icon: TargetIcon, lang: "en" },
   { href: "/ielts-reading", label: "IELTS Reading", Icon: FileTextIcon, lang: "en" },
   { href: "/ielts-speaking", label: "Speaking 30D", Icon: MicIcon, lang: "en" },
+  { href: "/ielts-total-speaking", label: "Total Speaking", Icon: MicIcon, lang: "en" },
   { href: "/ielts-words", label: "IELTS Words", Icon: BookOpenIcon, lang: "en" },
   { href: "/grammar", label: "Grammar → 8.0", Icon: AwardIcon, lang: "en" },
 
