@@ -59,6 +59,10 @@ function IeltsTotalSpeakingContent() {
       (t.vocabulary || []).forEach((w) => {
         list.push({
           ...w,
+          ipa: w.ipa || "",
+          meaningVi: w.meaningVi || "",
+          meaningEn: w.meaning || "",
+          meaning: w.meaningVi || w.meaning || "",
           level: `Topic ${t.topicNumber}: ${t.title}`,
           topicQuestions: t.questions || [],
         });
@@ -173,7 +177,9 @@ function IeltsTotalSpeakingContent() {
       const matchesSearch =
         query === "" ||
         item.word.toLowerCase().includes(query) ||
+        (item.ipa && item.ipa.toLowerCase().includes(query)) ||
         item.meaning.toLowerCase().includes(query) ||
+        (item.meaningEn && item.meaningEn.toLowerCase().includes(query)) ||
         item.topicTitle.toLowerCase().includes(query) ||
         (item.exampleSentence && item.exampleSentence.toLowerCase().includes(query));
 
@@ -241,13 +247,28 @@ function IeltsTotalSpeakingContent() {
           <div className="english-wrapper">
             <div className="word-title-row">
               <h2 className="english-text english-text--word">{item.word}</h2>
+              {item.ipa && <span className="word-ipa">{item.ipa}</span>}
             </div>
             <button type="button" className="play-button" aria-label="Nghe phát âm">
               <Volume2Icon size={18} className={isPlaying ? "playing-animation" : ""} />
             </button>
           </div>
 
-          <p className="vietnamese-text vietnamese-text--word">{item.meaning}</p>
+          <p className="vietnamese-text vietnamese-text--word">
+            {item.meaningVi || item.meaning}
+          </p>
+          {item.meaningEn && item.meaningVi && (
+            <p
+              style={{
+                fontSize: "0.84rem",
+                color: "var(--color-text-muted)",
+                margin: "2px 0 8px",
+                lineHeight: 1.45,
+              }}
+            >
+              {item.meaningEn}
+            </p>
+          )}
 
           {item.exampleSentence && (
             <div
