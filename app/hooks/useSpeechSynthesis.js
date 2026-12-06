@@ -106,7 +106,7 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
           try {
             window.__ETP_CURRENT_AUDIO__.pause();
             window.__ETP_CURRENT_AUDIO__.currentTime = 0;
-          } catch (err) { }
+          } catch (err) {}
           window.__ETP_CURRENT_AUDIO__ = null;
         }
       }
@@ -128,13 +128,13 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
       try {
         window.__ETP_CURRENT_AUDIO__.pause();
         window.__ETP_CURRENT_AUDIO__.currentTime = 0;
-      } catch (e) { }
+      } catch (e) {}
       window.__ETP_CURRENT_AUDIO__ = null;
     }
     if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
       try {
         window.speechSynthesis.cancel();
-      } catch (e) { }
+      } catch (e) {}
     }
   }, []);
 
@@ -183,7 +183,7 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
       const startNative = () => {
         try {
           if (synth.paused) synth.resume();
-        } catch (e) { }
+        } catch (e) {}
 
         const allAvailable = synth.getVoices();
         const currentVoices =
@@ -220,7 +220,7 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
           if (!started) {
             try {
               synth.cancel();
-            } catch (e) { }
+            } catch (e) {}
             if (!useLocalFallback) {
               playNativeSpeech(text, id, rate, true);
             } else if (text.length <= 300) {
@@ -264,7 +264,7 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
       if (synth.speaking || synth.pending) {
         try {
           synth.cancel();
-        } catch (e) { }
+        } catch (e) {}
         speakTimerRef.current = setTimeout(startNative, 60);
       } else {
         startNative();
