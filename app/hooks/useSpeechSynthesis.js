@@ -3,12 +3,16 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { isAudioMuted } from "../lib/uiUtils";
 
+function isMacDesktopEnv() {
+  if (typeof window === "undefined" || typeof navigator === "undefined") return false;
+  const ua = navigator.userAgent || "";
+  const isMac = /Macintosh|Mac OS X/i.test(ua) && !/iPhone|iPad|iPod/i.test(ua);
+  return isMac;
+}
+
 function pickPreferredVoice(filteredVoices, langPrefix, preferUk) {
   if (!filteredVoices || filteredVoices.length === 0) return null;
 
-  // On macOS / Brave / Desktop PWA, local system voices (localService === true)
-  // are far more reliable than remote "Google ..." voices which can fail silently
-  // when blocked by privacy shields or offline PWA mode.
   const localVoices = filteredVoices.filter((v) => v.localService);
   const pool = localVoices.length > 0 ? localVoices : filteredVoices;
 
@@ -90,9 +94,10 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
   const langPrefix = lang.slice(0, 2).toLowerCase();
 
   useEffect(() => {
-    if (typeof window === "undefined" || !window.speechSynthesis) return;
+    if (typeof window === "undefined") return;
 
     const updateVoices = () => {
+      if (!window.speechSynthesis) return;
       const available = window.speechSynthesis.getVoices();
       if (!available || available.length === 0) return;
 
@@ -107,11 +112,13 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
       }
     };
 
-    updateVoices();
-    if (typeof window.speechSynthesis.addEventListener === "function") {
-      window.speechSynthesis.addEventListener("voiceschanged", updateVoices);
-    } else {
-      window.speechSynthesis.onvoiceschanged = updateVoices;
+    if (window.speechSynthesis) {
+      updateVoices();
+      if (typeof window.speechSynthesis.addEventListener === "function") {
+        window.speechSynthesis.addEventListener("voiceschanged", updateVoices);
+      } else {
+        window.speechSynthesis.onvoiceschanged = updateVoices;
+      }
     }
 
     const handleMuteChange = (e) => {
@@ -119,50 +126,53 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
         if (speakTimerRef.current) clearTimeout(speakTimerRef.current);
         setPlayingId(null);
         if (window.speechSynthesis) window.speechSynthesis.cancel();
+        if (window.__ETP_CURRENT_AUDIO__) {
+          try {
+            window.__ETP_CURRENT_AUDIO__.pause();
+            window.__ETP_CURRENT_AUDIO__.currentTime = 0;
+          } catch (err) {}
+          window.__ETP_CURRENT_AUDIO__ = null;
+        }
       }
     };
     window.addEventListener("etp-audio-mute-change", handleMuteChange);
 
     return () => {
       if (speakTimerRef.current) clearTimeout(speakTimerRef.current);
-      if (typeof window.speechSynthesis.removeEventListener === "function") {
+      if (window.speechSynthesis && typeof window.speechSynthesis.removeEventListener === "function") {
         window.speechSynthesis.removeEventListener("voiceschanged", updateVoices);
       }
       window.removeEventListener("etp-audio-mute-change", handleMuteChange);
     };
   }, [langPrefix, preferUk]);
 
-  const playSpeech = useCallback(
-    (text, id = "active", rateOverride) => {
-      if (typeof window === "undefined" || !window.speechSynthesis || !text) return;
+  const stopAnyAudio = useCallback(() => {
+    if (typeof window === "undefined") return;
+    if (window.__ETP_CURRENT_AUDIO__) {
+      try {
+        window.__ETP_CURRENT_AUDIO__.pause();
+        window.__ETP_CURRENT_AUDIO__.currentTime = 0;
+      } catch (e) {}
+      window.__ETP_CURRENT_AUDIO__ = null;
+    }
+    if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch (e) {}
+    }
+  }, []);
 
-      if (speakTimerRef.current) {
-        clearTimeout(speakTimerRef.current);
-        speakTimerRef.current = null;
-      }
-
-      if (isAudioMuted()) {
-        try {
-          window.speechSynthesis.cancel();
-        } catch (e) {}
-        setPlayingId(null);
+  const playNativeSpeech = useCallback(
+    (text, id, rate, onFailFallback) => {
+      if (typeof window === "undefined" || !window.speechSynthesis) {
+        if (onFailFallback) onFailFallback();
         return;
       }
 
       const synth = window.speechSynthesis;
-      const wasBusy = synth.speaking || synth.pending;
-
-      if (wasBusy) {
+      const startNative = () => {
         try {
-          synth.cancel();
-        } catch (e) {}
-      }
-
-      const startSpeaking = (useFallbackLocal = false) => {
-        try {
-          if (synth.paused) {
-            synth.resume();
-          }
+          if (synth.paused) synth.resume();
         } catch (e) {}
 
         const allAvailable = synth.getVoices();
@@ -173,38 +183,46 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
 
         const utterance = new SpeechSynthesisUtterance(text);
         utterance.lang = lang;
-        utterance.rate = rateOverride || speechRate;
+        utterance.rate = rate;
         utterance.volume = 1;
 
         let chosenVoice = null;
-        if (useFallbackLocal) {
-          chosenVoice =
-            currentVoices.find((v) => v.localService) ||
-            allAvailable.find((v) => v.localService && v.lang.toLowerCase().startsWith(langPrefix)) ||
-            null;
-        } else if (selectedVoice) {
+        if (selectedVoice) {
           chosenVoice = currentVoices.find((v) => v.name === selectedVoice) || null;
         } else if (currentVoices.length > 0) {
           chosenVoice = pickPreferredVoice(currentVoices, langPrefix, preferUk);
         }
-
         if (chosenVoice) {
           utterance.voice = chosenVoice;
         }
 
-        // Keep strong reference to prevent Chromium GC before onstart/onend fires
         utteranceRef.current = utterance;
         window.__ETP_ACTIVE_UTTERANCE__ = utterance;
 
-        utterance.onstart = () => setPlayingId(id);
+        let started = false;
+        const watchdog = setTimeout(() => {
+          if (!started && onFailFallback) {
+            try {
+              synth.cancel();
+            } catch (e) {}
+            onFailFallback();
+          }
+        }, 450);
+
+        utterance.onstart = () => {
+          started = true;
+          clearTimeout(watchdog);
+          setPlayingId(id);
+        };
         utterance.onend = () => {
+          clearTimeout(watchdog);
           setPlayingId(null);
           if (utteranceRef.current === utterance) utteranceRef.current = null;
         };
         utterance.onerror = (ev) => {
-          // If remote voice (e.g. Google TTS in Brave/PWA) failed, retry once with local macOS/system voice
-          if (!useFallbackLocal && ev?.error !== "canceled" && ev?.error !== "interrupted") {
-            startSpeaking(true);
+          clearTimeout(watchdog);
+          if (ev?.error !== "canceled" && ev?.error !== "interrupted" && onFailFallback) {
+            onFailFallback();
             return;
           }
           setPlayingId(null);
@@ -215,15 +233,96 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
         synth.speak(utterance);
       };
 
-      // On macOS Chromium / PWA Desktop, calling speak() in the exact same tick
-      // after cancel() can silently drop the new utterance.
-      if (wasBusy) {
-        speakTimerRef.current = setTimeout(() => startSpeaking(false), 60);
+      if (synth.speaking || synth.pending) {
+        try {
+          synth.cancel();
+        } catch (e) {}
+        speakTimerRef.current = setTimeout(startNative, 60);
       } else {
-        startSpeaking(false);
+        startNative();
       }
     },
-    [lang, langPrefix, preferUk, speechRate, selectedVoice, voices]
+    [lang, langPrefix, preferUk, selectedVoice, voices]
+  );
+
+  const playApiMp3 = useCallback(
+    (text, id, rate, allowNativeFallback = true) => {
+      if (typeof window === "undefined") return;
+      const apiLang = preferUk && langPrefix === "en" ? "en-GB" : lang;
+      const url = `/api/tts?lang=${encodeURIComponent(apiLang)}&text=${encodeURIComponent(text)}`;
+      const audio = new Audio(url);
+      audio.playbackRate = Math.min(2, Math.max(0.5, rate || 1));
+      window.__ETP_CURRENT_AUDIO__ = audio;
+      setPlayingId(id);
+
+      audio.onended = () => {
+        setPlayingId(null);
+        if (window.__ETP_CURRENT_AUDIO__ === audio) {
+          window.__ETP_CURRENT_AUDIO__ = null;
+        }
+      };
+
+      audio.onerror = () => {
+        if (window.__ETP_CURRENT_AUDIO__ === audio) {
+          window.__ETP_CURRENT_AUDIO__ = null;
+        }
+        if (allowNativeFallback) {
+          playNativeSpeech(text, id, rate, null);
+        } else {
+          setPlayingId(null);
+        }
+      };
+
+      audio.play().catch(() => {
+        if (window.__ETP_CURRENT_AUDIO__ === audio) {
+          window.__ETP_CURRENT_AUDIO__ = null;
+        }
+        if (allowNativeFallback) {
+          playNativeSpeech(text, id, rate, null);
+        } else {
+          setPlayingId(null);
+        }
+      });
+    },
+    [lang, langPrefix, preferUk, playNativeSpeech]
+  );
+
+  const playSpeech = useCallback(
+    (text, id = "active", rateOverride) => {
+      if (typeof window === "undefined" || !text) return;
+
+      if (speakTimerRef.current) {
+        clearTimeout(speakTimerRef.current);
+        speakTimerRef.current = null;
+      }
+
+      stopAnyAudio();
+
+      if (isAudioMuted()) {
+        setPlayingId(null);
+        return;
+      }
+
+      const rate = rateOverride || speechRate;
+
+      // On macOS Desktop / PWA Desktop, native speechSynthesis is frequently silent
+      // in Chromium/Brave sandboxes; use real HTML5 MP3 audio via /api/tts directly
+      // (with native speechSynthesis fallback if offline).
+      if (isMacDesktopEnv() && text.length <= 300) {
+        playApiMp3(text, id, rate, true);
+        return;
+      }
+
+      // On Mobile or long passages, use native speechSynthesis with /api/tts fallback
+      playNativeSpeech(text, id, rate, () => {
+        if (text.length <= 300) {
+          playApiMp3(text, id, rate, false);
+        } else {
+          setPlayingId(null);
+        }
+      });
+    },
+    [speechRate, stopAnyAudio, playApiMp3, playNativeSpeech]
   );
 
   return {

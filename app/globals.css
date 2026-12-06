@@ -1372,6 +1372,11 @@ select {
   color: var(--color-primary);
 }
 
+.sentence-card .play-button,
+.reply-audio-icon {
+  display: none !important;
+}
+
 .reply-audio-icon {
   color: var(--color-primary);
   margin-left: auto;

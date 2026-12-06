@@ -288,7 +288,6 @@ function HskWordsContent() {
                 incrementStudyCount(item.id);
               }}
             >
-              <span className="reply-label">Ví dụ</span>
               <span className="reply-text">&quot;{item.exampleSentence}&quot;</span>
               {item.examplePinyin && (
                 <span className="example-pinyin-line">

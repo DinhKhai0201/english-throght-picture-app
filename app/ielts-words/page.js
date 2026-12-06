@@ -260,7 +260,6 @@ function IeltsWordsContent() {
                 incrementStudyCount(item.id);
               }}
             >
-              <span className="reply-label">Ví dụ</span>
               <span className="reply-text">&quot;{item.exampleSentence}&quot;</span>
               <Volume2Icon size={14} className="reply-audio-icon" />
             </div>
