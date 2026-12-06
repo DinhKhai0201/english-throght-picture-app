@@ -3,6 +3,11 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { isAudioMuted } from "../lib/uiUtils";
 
+function isIosDevice() {
+  if (typeof navigator === "undefined") return false;
+  return /iPhone|iPad|iPod/i.test(navigator.userAgent || "");
+}
+
 function pickPreferredVoice(filteredVoices, langPrefix, preferUk) {
   if (!filteredVoices || filteredVoices.length === 0) return null;
 
@@ -216,6 +221,7 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
         window.__ETP_ACTIVE_UTTERANCE__ = utterance;
 
         let started = false;
+        const watchdogMs = isIosDevice() ? 2000 : 800;
         const watchdog = setTimeout(() => {
           if (!started) {
             try {
@@ -229,7 +235,7 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
               setPlayingId(null);
             }
           }
-        }, 700);
+        }, watchdogMs);
 
         utterance.onstart = () => {
           started = true;
@@ -265,7 +271,13 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
         try {
           synth.cancel();
         } catch (e) {}
-        speakTimerRef.current = setTimeout(startNative, 60);
+        // On iOS Safari/PWA, speak() must stay synchronous inside the user click gesture.
+        // On macOS Chromium, a brief 60ms delay prevents cancel() from dropping the next speak().
+        if (isIosDevice()) {
+          startNative();
+        } else {
+          speakTimerRef.current = setTimeout(startNative, 60);
+        }
       } else {
         startNative();
       }
