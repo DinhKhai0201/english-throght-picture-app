@@ -36,6 +36,7 @@ function pickPreferredVoice(filteredVoices, langPrefix, preferUk) {
       filteredVoices.find(
         (v) =>
           v.name.includes("Google UK English Female") ||
+          v.name.includes("Google UK English Male") ||
           v.name.includes("Google UK English") ||
           v.name.includes("Google US English") ||
           v.name.includes("Serena") ||
@@ -50,8 +51,7 @@ function pickPreferredVoice(filteredVoices, langPrefix, preferUk) {
       (v) =>
         v.name.includes("Google US English") ||
         v.name.includes("Google UK English Female") ||
-        v.name.includes("Google UK English") ||
-        v.name.includes("Natural") ||
+        v.name.includes("Google UK English Male") ||
         v.name.includes("Samantha") ||
         v.name.includes("Karen")
     ) || filteredVoices[0]
@@ -68,10 +68,9 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
   const langPrefix = lang.slice(0, 2).toLowerCase();
 
   useEffect(() => {
-    if (typeof window === "undefined") return;
+    if (typeof window === "undefined" || !window.speechSynthesis) return;
 
     const updateVoices = () => {
-      if (!window.speechSynthesis) return;
       const available = window.speechSynthesis.getVoices();
       if (!available || available.length === 0) return;
 
@@ -86,75 +85,41 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
       }
     };
 
-    if (window.speechSynthesis) {
-      updateVoices();
-      if (typeof window.speechSynthesis.addEventListener === "function") {
-        window.speechSynthesis.addEventListener("voiceschanged", updateVoices);
-      } else {
-        window.speechSynthesis.onvoiceschanged = updateVoices;
-      }
+    updateVoices();
+    if (typeof window.speechSynthesis.addEventListener === "function") {
+      window.speechSynthesis.addEventListener("voiceschanged", updateVoices);
+    } else {
+      window.speechSynthesis.onvoiceschanged = updateVoices;
     }
 
     const handleMuteChange = (e) => {
       if (e.detail?.isMuted) {
         setPlayingId(null);
         if (window.speechSynthesis) window.speechSynthesis.cancel();
-        if (window.__ETP_CURRENT_AUDIO__) {
-          try {
-            window.__ETP_CURRENT_AUDIO__.pause();
-            window.__ETP_CURRENT_AUDIO__.currentTime = 0;
-          } catch (err) {}
-          window.__ETP_CURRENT_AUDIO__ = null;
-        }
       }
     };
     window.addEventListener("etp-audio-mute-change", handleMuteChange);
 
     return () => {
-      if (window.speechSynthesis && typeof window.speechSynthesis.removeEventListener === "function") {
+      if (typeof window.speechSynthesis.removeEventListener === "function") {
         window.speechSynthesis.removeEventListener("voiceschanged", updateVoices);
       }
       window.removeEventListener("etp-audio-mute-change", handleMuteChange);
     };
   }, [langPrefix, preferUk]);
 
-  const playApiMp3 = useCallback(
-    (text, id, rate) => {
-      if (typeof window === "undefined") return;
-      const apiLang = preferUk && langPrefix === "en" ? "en-GB" : lang;
-      const url = `/api/tts?lang=${encodeURIComponent(apiLang)}&text=${encodeURIComponent(text)}`;
-      const audio = new Audio(url);
-      audio.playbackRate = Math.min(2, Math.max(0.5, rate || 1));
-      window.__ETP_CURRENT_AUDIO__ = audio;
-      setPlayingId(id);
-
-      audio.onended = () => {
-        setPlayingId(null);
-        if (window.__ETP_CURRENT_AUDIO__ === audio) window.__ETP_CURRENT_AUDIO__ = null;
-      };
-      audio.onerror = () => {
-        setPlayingId(null);
-        if (window.__ETP_CURRENT_AUDIO__ === audio) window.__ETP_CURRENT_AUDIO__ = null;
-      };
-      audio.play().catch(() => {
-        setPlayingId(null);
-        if (window.__ETP_CURRENT_AUDIO__ === audio) window.__ETP_CURRENT_AUDIO__ = null;
-      });
-    },
-    [lang, langPrefix, preferUk]
-  );
-
   const playNativeSpeech = useCallback(
-    (text, id, rate, fallbackStep = 0) => {
-      if (typeof window === "undefined" || !window.speechSynthesis) {
-        if (text.length <= 300) playApiMp3(text, id, rate);
-        return;
-      }
+    (text, id, rate, useLocalFallback = false) => {
+      if (typeof window === "undefined" || !window.speechSynthesis || !text) return;
 
       const synth = window.speechSynthesis;
       try {
-        synth.cancel();
-        if (synth.paused) synth.resume();
+        if (synth.speaking || synth.pending) {
+          synth.cancel();
+        }
+        if (synth.paused) {
+          synth.resume();
+        }
       } catch (e) {}
 
       const allAvailable = synth.getVoices();
@@ -169,7 +134,7 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
       utterance.volume = 1;
 
       let chosenVoice = null;
-      if (fallbackStep === 1) {
+      if (useLocalFallback) {
         chosenVoice =
           currentVoices.find(
             (v) => v.localService && !v.name.includes("Albert") && !v.name.includes("Fred")
@@ -186,7 +151,6 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
         utterance.voice = chosenVoice;
       }
 
-      // Keep strong reference to prevent V8 GC before speech finishes
       utteranceRef.current = utterance;
       window.__ETP_ACTIVE_UTTERANCE__ = utterance;
 
@@ -196,50 +160,33 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
         if (utteranceRef.current === utterance) utteranceRef.current = null;
       };
       utterance.onerror = (ev) => {
-        if (ev?.error !== "canceled" && ev?.error !== "interrupted") {
-          if (fallbackStep === 0) {
-            playNativeSpeech(text, id, rate, 1);
-            return;
-          }
-          if (text.length <= 300) {
-            playApiMp3(text, id, rate);
-            return;
-          }
+        if (!useLocalFallback && ev?.error !== "canceled" && ev?.error !== "interrupted") {
+          playNativeSpeech(text, id, rate, true);
+          return;
         }
         setPlayingId(null);
         if (utteranceRef.current === utterance) utteranceRef.current = null;
       };
 
-      setPlayingId(id);
       synth.speak(utterance);
     },
-    [lang, langPrefix, preferUk, selectedVoice, voices, playApiMp3]
+    [lang, langPrefix, preferUk, selectedVoice, voices]
   );
 
   const playSpeech = useCallback(
     (text, id = "active", rateOverride) => {
-      if (typeof window === "undefined" || !text) return;
-
-      if (window.__ETP_CURRENT_AUDIO__) {
-        try {
-          window.__ETP_CURRENT_AUDIO__.pause();
-          window.__ETP_CURRENT_AUDIO__.currentTime = 0;
-        } catch (e) {}
-        window.__ETP_CURRENT_AUDIO__ = null;
-      }
+      if (typeof window === "undefined" || !window.speechSynthesis || !text) return;
 
       if (isAudioMuted()) {
-        if (window.speechSynthesis) {
-          try {
-            window.speechSynthesis.cancel();
-          } catch (e) {}
-        }
+        try {
+          window.speechSynthesis.cancel();
+        } catch (e) {}
         setPlayingId(null);
         return;
       }
 
       const rate = rateOverride || speechRate;
-      playNativeSpeech(text, id, rate, 0);
+      playNativeSpeech(text, id, rate, false);
     },
     [speechRate, playNativeSpeech]
   );
