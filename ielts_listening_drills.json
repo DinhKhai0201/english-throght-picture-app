@@ -13,7 +13,7 @@
           "display": "Smith",
           "type": "name",
           "spelling_tts": "S - M - I - T - H",
-          "full_tts": "Smith, that's S - M - I - T - H",
+          "full_tts": "Smith. ... S - M - I - T - H",
           "meaning_vi": "Họ Smith (Họ phổ biến nhất nước Anh)",
           "trap_note": "Họ siêu phổ biến, đôi khi trong bài thi người bản xứ không đánh vần."
         },
@@ -23,7 +23,7 @@
           "display": "Campbell",
           "type": "name",
           "spelling_tts": "C - A - M - P - B - E - double L",
-          "full_tts": "Campbell, spelt C - A - M - P - B - E - double L",
+          "full_tts": "Campbell. ... C - A - M - P - B - E - double L",
           "meaning_vi": "Họ Campbell",
           "trap_note": "Chữ 'p' câm khi phát âm, nhưng chính tả bắt buộc có 'p' và 'double L'."
         },
@@ -33,7 +33,7 @@
           "display": "Macfarlane",
           "type": "name",
           "spelling_tts": "M - A - C - F - A - R - L - A - N - E",
-          "full_tts": "Macfarlane, that's M - A - C - F - A - R - L - A - N - E",
+          "full_tts": "Macfarlane. ... M - A - C - F - A - R - L - A - N - E",
           "meaning_vi": "Họ Macfarlane (Gốc Scotland)",
           "trap_note": "Bẫy âm 'ar' và đuôi 'lane' có chữ e cuối."
         },
@@ -43,7 +43,7 @@
           "display": "Gallagher",
           "type": "name",
           "spelling_tts": "G - A - double L - A - G - H - E - R",
-          "full_tts": "Gallagher, G - A - double L - A - G - H - E - R",
+          "full_tts": "Gallagher. ... G - A - double L - A - G - H - E - R",
           "meaning_vi": "Họ Gallagher",
           "trap_note": "Phân biệt G và J; chú ý double L và âm gh."
         },
@@ -53,7 +53,7 @@
           "display": "Featherstone",
           "type": "name",
           "spelling_tts": "F - E - A - T - H - E - R - S - T - O - N - E",
-          "full_tts": "Featherstone, F - E - A - T - H - E - R - S - T - O - N - E",
+          "full_tts": "Featherstone. ... F - E - A - T - H - E - R - S - T - O - N - E",
           "meaning_vi": "Họ Featherstone",
           "trap_note": "Tên dài, nghe kỹ cặp 'ea' và đuôi 'stone'."
         },
@@ -63,7 +63,7 @@
           "display": "Richardson",
           "type": "name",
           "spelling_tts": "R - I - C - H - A - R - D - S - O - N",
-          "full_tts": "Richardson, R - I - C - H - A - R - D - S - O - N",
+          "full_tts": "Richardson. ... R - I - C - H - A - R - D - S - O - N",
           "meaning_vi": "Họ Richardson",
           "trap_note": "Đuôi là -son chứ không phải -sen."
         },
@@ -73,7 +73,7 @@
           "display": "Abercrombie",
           "type": "name",
           "spelling_tts": "A - B - E - R - C - R - O - M - B - I - E",
-          "full_tts": "Abercrombie, A - B - E - R - C - R - O - M - B - I - E",
+          "full_tts": "Abercrombie. ... A - B - E - R - C - R - O - M - B - I - E",
           "meaning_vi": "Họ Abercrombie",
           "trap_note": "Bẫy âm 'bie' ở đuôi (i-e chứ không phải y)."
         },
@@ -83,7 +83,7 @@
           "display": "Henderson",
           "type": "name",
           "spelling_tts": "H - E - N - D - E - R - S - O - N",
-          "full_tts": "Henderson, H - E - N - D - E - R - S - O - N",
+          "full_tts": "Henderson. ... H - E - N - D - E - R - S - O - N",
           "meaning_vi": "Họ Henderson",
           "trap_note": "Chú ý đuôi -son."
         },
@@ -93,7 +93,7 @@
           "display": "Montgomery",
           "type": "name",
           "spelling_tts": "M - O - N - T - G - O - M - E - R - Y",
-          "full_tts": "Montgomery, M - O - N - T - G - O - M - E - R - Y",
+          "full_tts": "Montgomery. ... M - O - N - T - G - O - M - E - R - Y",
           "meaning_vi": "Họ Montgomery",
           "trap_note": "Chữ 't' và 'g' đứng cạnh nhau, đuôi -ery."
         },
@@ -103,7 +103,7 @@
           "display": "Faulkner",
           "type": "name",
           "spelling_tts": "F - A - U - L - K - N - E - R",
-          "full_tts": "Faulkner, that's F - A - U - L - K - N - E - R",
+          "full_tts": "Faulkner. ... F - A - U - L - K - N - E - R",
           "meaning_vi": "Họ Faulkner",
           "trap_note": "Chữ 'l' câm khi đọc /fɔːknər/, nhưng phải viết chữ l."
         },
@@ -113,7 +113,7 @@
           "display": "Beaumont",
           "type": "name",
           "spelling_tts": "B - E - A - U - M - O - N - T",
-          "full_tts": "Beaumont, spelt B - E - A - U - M - O - N - T",
+          "full_tts": "Beaumont. ... B - E - A - U - M - O - N - T",
           "meaning_vi": "Họ Beaumont (Gốc Pháp)",
           "trap_note": "Âm /boʊmɒnt/ viết là Beau-mont."
         },
@@ -123,7 +123,7 @@
           "display": "Willoughby",
           "type": "name",
           "spelling_tts": "W - I - double L - O - U - G - H - B - Y",
-          "full_tts": "Willoughby, W - I - double L - O - U - G - H - B - Y",
+          "full_tts": "Willoughby. ... W - I - double L - O - U - G - H - B - Y",
           "meaning_vi": "Họ Willoughby",
           "trap_note": "Bẫy chữ 'ough' và double L."
         },
@@ -133,7 +133,7 @@
           "display": "Cunningham",
           "type": "name",
           "spelling_tts": "C - U - double N - I - N - G - H - A - M",
-          "full_tts": "Cunningham, C - U - double N - I - N - G - H - A - M",
+          "full_tts": "Cunningham. ... C - U - double N - I - N - G - H - A - M",
           "meaning_vi": "Họ Cunningham",
           "trap_note": "Double n ở giữa, đuôi -ham."
         },
@@ -143,7 +143,7 @@
           "display": "Davenport",
           "type": "name",
           "spelling_tts": "D - A - V - E - N - P - O - R - T",
-          "full_tts": "Davenport, D - A - V - E - N - P - O - R - T",
+          "full_tts": "Davenport. ... D - A - V - E - N - P - O - R - T",
           "meaning_vi": "Họ Davenport",
           "trap_note": "Bẫy âm v và p."
         },
@@ -153,7 +153,7 @@
           "display": "Sinclair",
           "type": "name",
           "spelling_tts": "S - I - N - C - L - A - I - R",
-          "full_tts": "Sinclair, S - I - N - C - L - A - I - R",
+          "full_tts": "Sinclair. ... S - I - N - C - L - A - I - R",
           "meaning_vi": "Họ Sinclair",
           "trap_note": "Đuôi là -clair (c-l-a-i-r)."
         },
@@ -163,7 +163,7 @@
           "display": "Harrington",
           "type": "name",
           "spelling_tts": "H - A - double R - I - N - G - T - O - N",
-          "full_tts": "Harrington, H - A - double R - I - N - G - T - O - N",
+          "full_tts": "Harrington. ... H - A - double R - I - N - G - T - O - N",
           "meaning_vi": "Họ Harrington",
           "trap_note": "Double r ở giữa."
         },
@@ -173,7 +173,7 @@
           "display": "Fitzpatrick",
           "type": "name",
           "spelling_tts": "F - I - T - Z - P - A - T - R - I - C - K",
-          "full_tts": "Fitzpatrick, F - I - T - Z - P - A - T - R - I - C - K",
+          "full_tts": "Fitzpatrick. ... F - I - T - Z - P - A - T - R - I - C - K",
           "meaning_vi": "Họ Fitzpatrick (Gốc Ireland)",
           "trap_note": "Tiền tố Fitz- (f-i-t-z) và Patrick."
         },
@@ -183,7 +183,7 @@
           "display": "Carmichael",
           "type": "name",
           "spelling_tts": "C - A - R - M - I - C - H - A - E - L",
-          "full_tts": "Carmichael, C - A - R - M - I - C - H - A - E - L",
+          "full_tts": "Carmichael. ... C - A - R - M - I - C - H - A - E - L",
           "meaning_vi": "Họ Carmichael",
           "trap_note": "Đuôi -chael (c-h-a-e-l)."
         },
@@ -193,7 +193,7 @@
           "display": "Blackwood",
           "type": "name",
           "spelling_tts": "B - L - A - C - K - W - O - O - D",
-          "full_tts": "Blackwood, B - L - A - C - K - W - O - O - D",
+          "full_tts": "Blackwood. ... B - L - A - C - K - W - O - O - D",
           "meaning_vi": "Họ Blackwood",
           "trap_note": "Black ghép với wood."
         },
@@ -203,7 +203,7 @@
           "display": "Reynolds",
           "type": "name",
           "spelling_tts": "R - E - Y - N - O - L - D - S",
-          "full_tts": "Reynolds, that's R - E - Y - N - O - L - D - S",
+          "full_tts": "Reynolds. ... R - E - Y - N - O - L - D - S",
           "meaning_vi": "Họ Reynolds",
           "trap_note": "Chữ y sau e: Rey-nolds."
         },
@@ -213,7 +213,7 @@
           "display": "Fletcher",
           "type": "name",
           "spelling_tts": "F - L - E - T - C - H - E - R",
-          "full_tts": "Fletcher, F - L - E - T - C - H - E - R",
+          "full_tts": "Fletcher. ... F - L - E - T - C - H - E - R",
           "meaning_vi": "Họ Fletcher",
           "trap_note": "Có chữ t trước ch: Flet-cher."
         },
@@ -223,7 +223,7 @@
           "display": "Patterson",
           "type": "name",
           "spelling_tts": "P - A - double T - E - R - S - O - N",
-          "full_tts": "Patterson, P - A - double T - E - R - S - O - N",
+          "full_tts": "Patterson. ... P - A - double T - E - R - S - O - N",
           "meaning_vi": "Họ Patterson",
           "trap_note": "Double t, đuôi -son."
         },
@@ -233,7 +233,7 @@
           "display": "Zimmerman",
           "type": "name",
           "spelling_tts": "Z - I - double M - E - R - M - A - N",
-          "full_tts": "Zimmerman, Z - I - double M - E - R - M - A - N",
+          "full_tts": "Zimmerman. ... Z - I - double M - E - R - M - A - N",
           "meaning_vi": "Họ Zimmerman",
           "trap_note": "Double m ở giữa."
         },
@@ -243,7 +243,7 @@
           "display": "O'Connor",
           "type": "name",
           "spelling_tts": "O - apostrophe - C - O - double N - O - R",
-          "full_tts": "O'Connor, that is O apostrophe C - O - double N - O - R",
+          "full_tts": "O'Connor. ... that is O apostrophe C - O - double N - O - R",
           "meaning_vi": "Họ O'Connor",
           "trap_note": "Có dấu nháy đơn và double n."
         },
@@ -253,7 +253,7 @@
           "display": "Mackenzie",
           "type": "name",
           "spelling_tts": "M - A - C - K - E - N - Z - I - E",
-          "full_tts": "Mackenzie, M - A - C - K - E - N - Z - I - E",
+          "full_tts": "Mackenzie. ... M - A - C - K - E - N - Z - I - E",
           "meaning_vi": "Họ Mackenzie",
           "trap_note": "Đuôi -zie (z-i-e)."
         },
@@ -263,7 +263,7 @@
           "display": "Buchanan",
           "type": "name",
           "spelling_tts": "B - U - C - H - A - N - A - N",
-          "full_tts": "Buchanan, B - U - C - H - A - N - A - N",
+          "full_tts": "Buchanan. ... B - U - C - H - A - N - A - N",
           "meaning_vi": "Họ Buchanan",
           "trap_note": "Âm /bjuːˈkænən/, viết Bu-chan-an."
         },
@@ -273,7 +273,7 @@
           "display": "Sutherland",
           "type": "name",
           "spelling_tts": "S - U - T - H - E - R - L - A - N - D",
-          "full_tts": "Sutherland, S - U - T - H - E - R - L - A - N - D",
+          "full_tts": "Sutherland. ... S - U - T - H - E - R - L - A - N - D",
           "meaning_vi": "Họ Sutherland",
           "trap_note": "Có âm th: Suther-land."
         },
@@ -283,7 +283,7 @@
           "display": "Ferguson",
           "type": "name",
           "spelling_tts": "F - E - R - G - U - S - O - N",
-          "full_tts": "Ferguson, that is F - E - R - G - U - S - O - N",
+          "full_tts": "Ferguson. ... that is F - E - R - G - U - S - O - N",
           "meaning_vi": "Họ Ferguson",
           "trap_note": "Đuôi -son."
         },
@@ -293,7 +293,7 @@
           "display": "Lennox",
           "type": "name",
           "spelling_tts": "L - E - double N - O - X",
-          "full_tts": "Lennox, L - E - double N - O - X",
+          "full_tts": "Lennox. ... L - E - double N - O - X",
           "meaning_vi": "Họ Lennox",
           "trap_note": "Double n, kết thúc bằng x."
         },
@@ -303,7 +303,7 @@
           "display": "Livingstone",
           "type": "name",
           "spelling_tts": "L - I - V - I - N - G - S - T - O - N - E",
-          "full_tts": "Livingstone, L - I - V - I - N - G - S - T - O - N - E",
+          "full_tts": "Livingstone. ... L - I - V - I - N - G - S - T - O - N - E",
           "meaning_vi": "Họ Livingstone",
           "trap_note": "Livingstone có chữ e ở cuối."
         },
@@ -346,7 +346,7 @@
           "display": "Crescent",
           "type": "street",
           "spelling_tts": "C - R - E - S - C - E - N - T",
-          "full_tts": "Crescent, that's C - R - E - S - C - E - N - T",
+          "full_tts": "Crescent. ... C - R - E - S - C - E - N - T",
           "meaning_vi": "Đường hình bán nguyệt (Loại đường thường gặp)",
           "trap_note": "Chữ 'sc' trong crescent hay bị viết thiếu c hoặc s."
         },
@@ -407,7 +407,7 @@
           "display": "Church Lane",
           "type": "street",
           "spelling_tts": "C - H - U - R - C - H",
-          "full_tts": "Church Lane, that's C - H - U - R - C - H Lane",
+          "full_tts": "Church Lane. ... C - H - U - R - C - H Lane",
           "meaning_vi": "Ngõ Nhà Thờ",
           "trap_note": "Lane nghĩa là đường nhỏ, ngõ nhỏ."
         },
@@ -417,7 +417,7 @@
           "display": "Victoria Road",
           "type": "street",
           "spelling_tts": "V - I - C - T - O - R - I - A",
-          "full_tts": "Victoria Road, V - I - C - T - O - R - I - A Road",
+          "full_tts": "Victoria Road. ... V - I - C - T - O - R - I - A Road",
           "meaning_vi": "Đường Victoria",
           "trap_note": "Tên Nữ hoàng Victoria, cực hay gặp."
         },
@@ -427,7 +427,7 @@
           "display": "Station Avenue",
           "type": "street",
           "spelling_tts": "S - T - A - T - I - O - N",
-          "full_tts": "Station Avenue, S - T - A - T - I - O - N Avenue",
+          "full_tts": "Station Avenue. ... S - T - A - T - I - O - N Avenue",
           "meaning_vi": "Đại lộ Nhà Ga",
           "trap_note": "Đuôi -tion."
         },
@@ -437,7 +437,7 @@
           "display": "Green Gardens",
           "type": "street",
           "spelling_tts": "G - R - E - E - N",
-          "full_tts": "Green Gardens, G - R - E - E - N Gardens",
+          "full_tts": "Green Gardens. ... G - R - E - E - N Gardens",
           "meaning_vi": "Khu vườn Green",
           "trap_note": "Gardens thường có chữ s."
         },
@@ -447,7 +447,7 @@
           "display": "Castle Court",
           "type": "street",
           "spelling_tts": "C - A - S - T - L - E",
-          "full_tts": "Castle Court, C - A - S - T - L - E Court",
+          "full_tts": "Castle Court. ... C - A - S - T - L - E Court",
           "meaning_vi": "Khu toà án Castle",
           "trap_note": "Chữ t câm trong castle."
         },
@@ -457,7 +457,7 @@
           "display": "Meadow Way",
           "type": "street",
           "spelling_tts": "M - E - A - D - O - W",
-          "full_tts": "Meadow Way, M - E - A - D - O - W Way",
+          "full_tts": "Meadow Way. ... M - E - A - D - O - W Way",
           "meaning_vi": "Đường Đồng Cỏ",
           "trap_note": "Chữ e-a-d-o-w."
         },
@@ -477,7 +477,7 @@
           "display": "MK42 8TX",
           "type": "postcode",
           "spelling_tts": "M - K - 4 - 2 - 8 - T - X",
-          "full_tts": "MK42 8TX, that's M - K - 4 - 2 - 8 - T - X",
+          "full_tts": "MK42 8TX. ... M - K - 4 - 2 - 8 - T - X",
           "meaning_vi": "Mã bưu điện Milton Keynes",
           "trap_note": "Bẫy phân biệt M vs N và T vs D."
         },
@@ -497,7 +497,7 @@
           "display": "EC1A 1BB",
           "type": "postcode",
           "spelling_tts": "E - C - 1 - A, 1 - double B",
-          "full_tts": "EC1A 1BB, that's E - C - 1 - A, 1 - double B",
+          "full_tts": "EC1A 1BB. ... E - C - 1 - A, 1 - double B",
           "meaning_vi": "Mã bưu điện Trung tâm London",
           "trap_note": "Bẫy âm E vs C và double B."
         },
@@ -517,7 +517,7 @@
           "display": "EH1 1YZ",
           "type": "postcode",
           "spelling_tts": "E - H - 1, 1 - Y - Z",
-          "full_tts": "EH1 1YZ, E - H - 1, 1 - Y - Z",
+          "full_tts": "EH1 1YZ. ... E - H - 1, 1 - Y - Z",
           "meaning_vi": "Mã bưu điện Edinburgh, Scotland",
           "trap_note": "Phân biệt Z (zed trong tiếng Anh-Anh)."
         },
@@ -547,7 +547,7 @@
           "display": "G12 8QQ",
           "type": "postcode",
           "spelling_tts": "G - 1 - 2, 8 - double Q",
-          "full_tts": "G12 8QQ, that's G - 1 - 2, 8 - double Q",
+          "full_tts": "G12 8QQ. ... G - 1 - 2, 8 - double Q",
           "meaning_vi": "Mã bưu điện Glasgow, Scotland",
           "trap_note": "Double Q."
         },
@@ -567,7 +567,7 @@
           "display": "M1 4BT",
           "type": "postcode",
           "spelling_tts": "M - 1, 4 - B - T",
-          "full_tts": "M1 4BT, M - 1, 4 - B - T",
+          "full_tts": "M1 4BT. ... M - 1, 4 - B - T",
           "meaning_vi": "Mã bưu điện Manchester",
           "trap_note": "Mã ngắn gọn trung tâm Manchester."
         },
@@ -587,7 +587,7 @@
           "display": "B1 1TT",
           "type": "postcode",
           "spelling_tts": "B - 1, 1 - double T",
-          "full_tts": "B1 1TT, B - 1, 1 - double T",
+          "full_tts": "B1 1TT. ... B - 1, 1 - double T",
           "meaning_vi": "Mã bưu điện Birmingham",
           "trap_note": "Double T."
         },
@@ -597,7 +597,7 @@
           "display": "NE1 7RU",
           "type": "postcode",
           "spelling_tts": "N - E - 1, 7 - R - U",
-          "full_tts": "NE1 7RU, N - E - 1, 7 - R - U",
+          "full_tts": "NE1 7RU. ... N - E - 1, 7 - R - U",
           "meaning_vi": "Mã bưu điện Newcastle",
           "trap_note": "Bẫy N và M, R và U."
         },
@@ -617,7 +617,7 @@
           "display": "PL4 8AA",
           "type": "postcode",
           "spelling_tts": "P - L - 4, 8 - double A",
-          "full_tts": "PL4 8AA, P - L - 4, 8 - double A",
+          "full_tts": "PL4 8AA. ... P - L - 4, 8 - double A",
           "meaning_vi": "Mã bưu điện Plymouth",
           "trap_note": "Số 8 và chữ A đứng cạnh nhau."
         },
@@ -637,7 +637,7 @@
           "display": "SO14 0YN",
           "type": "postcode",
           "spelling_tts": "S - O - 1 - 4, 0 - Y - N",
-          "full_tts": "SO14 0YN, S - O - 1 - 4, 0 - Y - N",
+          "full_tts": "SO14 0YN. ... S - O - 1 - 4, 0 - Y - N",
           "meaning_vi": "Mã bưu điện Southampton",
           "trap_note": "Chữ O và số 0."
         },
@@ -647,7 +647,7 @@
           "display": "BN1 1EE",
           "type": "postcode",
           "spelling_tts": "B - N - 1, 1 - double E",
-          "full_tts": "BN1 1EE, B - N - 1, 1 - double E",
+          "full_tts": "BN1 1EE. ... B - N - 1, 1 - double E",
           "meaning_vi": "Mã bưu điện Brighton",
           "trap_note": "Double E."
         },
@@ -667,7 +667,7 @@
           "display": "NR2 1TF",
           "type": "postcode",
           "spelling_tts": "N - R - 2, 1 - T - F",
-          "full_tts": "NR2 1TF, N - R - 2, 1 - T - F",
+          "full_tts": "NR2 1TF. ... N - R - 2, 1 - T - F",
           "meaning_vi": "Mã bưu điện Norwich",
           "trap_note": "Phân biệt T và F."
         },
@@ -677,7 +677,7 @@
           "display": "PE1 1HA",
           "type": "postcode",
           "spelling_tts": "P - E - 1, 1 - H - A",
-          "full_tts": "PE1 1HA, P - E - 1, 1 - H - A",
+          "full_tts": "PE1 1HA. ... P - E - 1, 1 - H - A",
           "meaning_vi": "Mã bưu điện Peterborough",
           "trap_note": "Bẫy H và A."
         },
@@ -697,7 +697,7 @@
           "display": "NG1 1AA",
           "type": "postcode",
           "spelling_tts": "N - G - 1, 1 - double A",
-          "full_tts": "NG1 1AA, N - G - 1, 1 - double A",
+          "full_tts": "NG1 1AA. ... N - G - 1, 1 - double A",
           "meaning_vi": "Mã bưu điện Nottingham",
           "trap_note": "Double A."
         },
@@ -717,7 +717,7 @@
           "display": "YO1 7HH",
           "type": "postcode",
           "spelling_tts": "Y - O - 1, 7 - double H",
-          "full_tts": "YO1 7HH, Y - O - 1, 7 - double H",
+          "full_tts": "YO1 7HH. ... Y - O - 1, 7 - double H",
           "meaning_vi": "Mã bưu điện York",
           "trap_note": "Double H."
         },
@@ -737,7 +737,7 @@
           "display": "GL1 2TG",
           "type": "postcode",
           "spelling_tts": "G - L - 1, 2 - T - G",
-          "full_tts": "GL1 2TG, G - L - 1, 2 - T - G",
+          "full_tts": "GL1 2TG. ... G - L - 1, 2 - T - G",
           "meaning_vi": "Mã bưu điện Gloucester",
           "trap_note": "T và G."
         },
@@ -747,7 +747,7 @@
           "display": "LN1 1XZ",
           "type": "postcode",
           "spelling_tts": "L - N - 1, 1 - X - Z",
-          "full_tts": "LN1 1XZ, that's L - N - 1, 1 - X - Z",
+          "full_tts": "LN1 1XZ. ... L - N - 1, 1 - X - Z",
           "meaning_vi": "Mã bưu điện Lincoln",
           "trap_note": "X và Z."
         },
@@ -757,7 +757,7 @@
           "display": "NSW 2000",
           "type": "postcode",
           "spelling_tts": "N - S - W, 2 - triple zero",
-          "full_tts": "Sydney, NSW 2000. That's N - S - W, 2 - triple zero",
+          "full_tts": "Sydney, NSW 2000. ... N - S - W, 2 - triple zero",
           "meaning_vi": "Mã bang & bưu điện Sydney (Úc)",
           "trap_note": "Format bưu điện Úc: Tên bang + 4 chữ số."
         }

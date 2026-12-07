@@ -413,8 +413,8 @@ export function generateNamePrompt() {
   return {
     target: name,
     display: name,
-    // Read name directly, then spell letters clearly without filler intro
-    tts: `${name}. ${spell}`,
+    // Read name directly, then pause 2 beats before spelling letters clearly
+    tts: `${name}. ... ${spell}`,
     slowTts: spell,
     accepted: [name, altClean],
     hint: `Đánh vần: ${spell}`,

@@ -3,11 +3,6 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { isAudioMuted } from "../lib/uiUtils";
 
-function isIosDevice() {
-  if (typeof navigator === "undefined") return false;
-  return /iPhone|iPad|iPod/i.test(navigator.userAgent || "");
-}
-
 function pickPreferredVoice(filteredVoices, langPrefix, preferUk) {
   if (!filteredVoices || filteredVoices.length === 0) return null;
 
@@ -69,9 +64,7 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
   const [speechRate, setSpeechRate] = useState(defaultRate);
   const [playingId, setPlayingId] = useState(null);
 
-  const speakTimerRef = useRef(null);
   const utteranceRef = useRef(null);
-
   const langPrefix = lang.slice(0, 2).toLowerCase();
 
   useEffect(() => {
@@ -104,7 +97,6 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
 
     const handleMuteChange = (e) => {
       if (e.detail?.isMuted) {
-        if (speakTimerRef.current) clearTimeout(speakTimerRef.current);
         setPlayingId(null);
         if (window.speechSynthesis) window.speechSynthesis.cancel();
         if (window.__ETP_CURRENT_AUDIO__) {
@@ -119,29 +111,12 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
     window.addEventListener("etp-audio-mute-change", handleMuteChange);
 
     return () => {
-      if (speakTimerRef.current) clearTimeout(speakTimerRef.current);
       if (window.speechSynthesis && typeof window.speechSynthesis.removeEventListener === "function") {
         window.speechSynthesis.removeEventListener("voiceschanged", updateVoices);
       }
       window.removeEventListener("etp-audio-mute-change", handleMuteChange);
     };
   }, [langPrefix, preferUk]);
-
-  const stopAnyAudio = useCallback(() => {
-    if (typeof window === "undefined") return;
-    if (window.__ETP_CURRENT_AUDIO__) {
-      try {
-        window.__ETP_CURRENT_AUDIO__.pause();
-        window.__ETP_CURRENT_AUDIO__.currentTime = 0;
-      } catch (e) {}
-      window.__ETP_CURRENT_AUDIO__ = null;
-    }
-    if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
-      try {
-        window.speechSynthesis.cancel();
-      } catch (e) {}
-    }
-  }, []);
 
   const playApiMp3 = useCallback(
     (text, id, rate) => {
@@ -155,132 +130,88 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
 
       audio.onended = () => {
         setPlayingId(null);
-        if (window.__ETP_CURRENT_AUDIO__ === audio) {
-          window.__ETP_CURRENT_AUDIO__ = null;
-        }
+        if (window.__ETP_CURRENT_AUDIO__ === audio) window.__ETP_CURRENT_AUDIO__ = null;
       };
-
       audio.onerror = () => {
         setPlayingId(null);
-        if (window.__ETP_CURRENT_AUDIO__ === audio) {
-          window.__ETP_CURRENT_AUDIO__ = null;
-        }
+        if (window.__ETP_CURRENT_AUDIO__ === audio) window.__ETP_CURRENT_AUDIO__ = null;
       };
-
       audio.play().catch(() => {
         setPlayingId(null);
-        if (window.__ETP_CURRENT_AUDIO__ === audio) {
-          window.__ETP_CURRENT_AUDIO__ = null;
-        }
+        if (window.__ETP_CURRENT_AUDIO__ === audio) window.__ETP_CURRENT_AUDIO__ = null;
       });
     },
     [lang, langPrefix, preferUk]
   );
 
   const playNativeSpeech = useCallback(
-    (text, id, rate, useLocalFallback = false) => {
+    (text, id, rate, fallbackStep = 0) => {
       if (typeof window === "undefined" || !window.speechSynthesis) {
         if (text.length <= 300) playApiMp3(text, id, rate);
         return;
       }
 
       const synth = window.speechSynthesis;
-      const startNative = () => {
-        try {
-          if (synth.paused) synth.resume();
-        } catch (e) {}
+      try {
+        synth.cancel();
+        if (synth.paused) synth.resume();
+      } catch (e) {}
 
-        const allAvailable = synth.getVoices();
-        const currentVoices =
-          voices.length > 0
-            ? voices
-            : allAvailable.filter((v) => v.lang.toLowerCase().startsWith(langPrefix));
+      const allAvailable = synth.getVoices();
+      const currentVoices =
+        voices.length > 0
+          ? voices
+          : allAvailable.filter((v) => v.lang.toLowerCase().startsWith(langPrefix));
 
-        const utterance = new SpeechSynthesisUtterance(text);
-        utterance.lang = lang;
-        utterance.rate = rate;
-        utterance.volume = 1;
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = lang;
+      utterance.rate = rate;
+      utterance.volume = 1;
 
-        let chosenVoice = null;
-        if (useLocalFallback) {
-          chosenVoice =
-            currentVoices.find((v) => v.localService && !v.name.includes("Albert") && !v.name.includes("Fred")) ||
-            currentVoices.find((v) => v.localService) ||
-            null;
-        } else if (selectedVoice) {
-          chosenVoice = currentVoices.find((v) => v.name === selectedVoice) || null;
-        } else if (currentVoices.length > 0) {
-          chosenVoice = pickPreferredVoice(currentVoices, langPrefix, preferUk);
-        }
+      let chosenVoice = null;
+      if (fallbackStep === 1) {
+        chosenVoice =
+          currentVoices.find(
+            (v) => v.localService && !v.name.includes("Albert") && !v.name.includes("Fred")
+          ) ||
+          currentVoices.find((v) => v.localService) ||
+          null;
+      } else if (selectedVoice) {
+        chosenVoice = currentVoices.find((v) => v.name === selectedVoice) || null;
+      } else if (currentVoices.length > 0) {
+        chosenVoice = pickPreferredVoice(currentVoices, langPrefix, preferUk);
+      }
 
-        if (chosenVoice) {
-          utterance.voice = chosenVoice;
-        }
+      if (chosenVoice) {
+        utterance.voice = chosenVoice;
+      }
 
-        utteranceRef.current = utterance;
-        window.__ETP_ACTIVE_UTTERANCE__ = utterance;
+      // Keep strong reference to prevent V8 GC before speech finishes
+      utteranceRef.current = utterance;
+      window.__ETP_ACTIVE_UTTERANCE__ = utterance;
 
-        let started = false;
-        const watchdogMs = isIosDevice() ? 2000 : 800;
-        const watchdog = setTimeout(() => {
-          if (!started) {
-            try {
-              synth.cancel();
-            } catch (e) {}
-            if (!useLocalFallback) {
-              playNativeSpeech(text, id, rate, true);
-            } else if (text.length <= 300) {
-              playApiMp3(text, id, rate);
-            } else {
-              setPlayingId(null);
-            }
+      utterance.onstart = () => setPlayingId(id);
+      utterance.onend = () => {
+        setPlayingId(null);
+        if (utteranceRef.current === utterance) utteranceRef.current = null;
+      };
+      utterance.onerror = (ev) => {
+        if (ev?.error !== "canceled" && ev?.error !== "interrupted") {
+          if (fallbackStep === 0) {
+            playNativeSpeech(text, id, rate, 1);
+            return;
           }
-        }, watchdogMs);
-
-        utterance.onstart = () => {
-          started = true;
-          clearTimeout(watchdog);
-          setPlayingId(id);
-        };
-        utterance.onend = () => {
-          clearTimeout(watchdog);
-          setPlayingId(null);
-          if (utteranceRef.current === utterance) utteranceRef.current = null;
-        };
-        utterance.onerror = (ev) => {
-          clearTimeout(watchdog);
-          if (ev?.error !== "canceled" && ev?.error !== "interrupted") {
-            if (!useLocalFallback) {
-              playNativeSpeech(text, id, rate, true);
-              return;
-            }
-            if (text.length <= 300) {
-              playApiMp3(text, id, rate);
-              return;
-            }
+          if (text.length <= 300) {
+            playApiMp3(text, id, rate);
+            return;
           }
-          setPlayingId(null);
-          if (utteranceRef.current === utterance) utteranceRef.current = null;
-        };
-
-        setPlayingId(id);
-        synth.speak(utterance);
+        }
+        setPlayingId(null);
+        if (utteranceRef.current === utterance) utteranceRef.current = null;
       };
 
-      if (synth.speaking || synth.pending) {
-        try {
-          synth.cancel();
-        } catch (e) {}
-        // On iOS Safari/PWA, speak() must stay synchronous inside the user click gesture.
-        // On macOS Chromium, a brief 60ms delay prevents cancel() from dropping the next speak().
-        if (isIosDevice()) {
-          startNative();
-        } else {
-          speakTimerRef.current = setTimeout(startNative, 60);
-        }
-      } else {
-        startNative();
-      }
+      setPlayingId(id);
+      synth.speak(utterance);
     },
     [lang, langPrefix, preferUk, selectedVoice, voices, playApiMp3]
   );
@@ -289,22 +220,28 @@ export function useSpeechSynthesis({ lang = "en-US", defaultRate = 0.9, preferUk
     (text, id = "active", rateOverride) => {
       if (typeof window === "undefined" || !text) return;
 
-      if (speakTimerRef.current) {
-        clearTimeout(speakTimerRef.current);
-        speakTimerRef.current = null;
+      if (window.__ETP_CURRENT_AUDIO__) {
+        try {
+          window.__ETP_CURRENT_AUDIO__.pause();
+          window.__ETP_CURRENT_AUDIO__.currentTime = 0;
+        } catch (e) {}
+        window.__ETP_CURRENT_AUDIO__ = null;
       }
 
-      stopAnyAudio();
-
       if (isAudioMuted()) {
+        if (window.speechSynthesis) {
+          try {
+            window.speechSynthesis.cancel();
+          } catch (e) {}
+        }
         setPlayingId(null);
         return;
       }
 
       const rate = rateOverride || speechRate;
-      playNativeSpeech(text, id, rate, false);
+      playNativeSpeech(text, id, rate, 0);
     },
-    [speechRate, stopAnyAudio, playNativeSpeech]
+    [speechRate, playNativeSpeech]
   );
 
   return {
