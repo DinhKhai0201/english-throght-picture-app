@@ -11,6 +11,7 @@ import {
   MessageSquareIcon,
   LayersIcon,
   MicIcon,
+  AwardIcon,
 } from "../components/Icons";
 import { isTextSelected } from "../lib/uiUtils";
 import { useSpeechSynthesis } from "../hooks/useSpeechSynthesis";
@@ -38,6 +39,7 @@ import {
   JA_ENRICH_MAP,
   JA_PATTERN_BUILDERS,
   JA_ROLEPLAYS,
+  JA_MISS_WORLD,
 } from "../lib/japaneseCommModules";
 
 const REGISTER_MAP = {
@@ -54,7 +56,7 @@ const TIER_LABELS = {
   advanced: "Nâng cao (N3–N2)",
 };
 
-const VALID_MODES = ["browse", "lesson", "roleplay", "patterns", "pronunciation"];
+const VALID_MODES = ["browse", "lesson", "roleplay", "patterns", "pronunciation", "miss_world"];
 
 export default function JapanesePage() {
   const chunks = useMemo(
@@ -215,6 +217,7 @@ export default function JapanesePage() {
     { id: "roleplay", label: "15 Hội thoại (N5→N2)", icon: <MessageSquareIcon size={15} /> },
     { id: "patterns", label: "12 Mẫu ghép câu", icon: <LayersIcon size={15} /> },
     { id: "pronunciation", label: "Phát âm nền tảng", icon: <MicIcon size={15} /> },
+    { id: "miss_world", label: "Miss World VN", icon: <AwardIcon size={15} /> },
   ];
 
   const extraRecallControls = (
@@ -384,6 +387,112 @@ export default function JapanesePage() {
 
       {viewMode === "pronunciation" && (
         <JapanesePronunciationView data={JA_PRONUNCIATION} playingId={playingId} onPlaySpeech={playSpeech} />
+      )}
+
+      {viewMode === "miss_world" && (
+        <section className="sentences-list" style={{ gap: "18px" }}>
+          {/* Full 30s Stage Introduction Speech */}
+          <article
+            className={`sentence-card ${playingId === JA_MISS_WORLD.fullSpeech.id ? "playing" : ""}`}
+            style={{
+              padding: "20px",
+              borderColor: "var(--color-primary-border)",
+              background: "linear-gradient(135deg, var(--color-card-bg), var(--color-primary-soft))",
+            }}
+          >
+            <div className="card-top" style={{ marginBottom: "10px" }}>
+              <span className="card-index">👑 Miss World Việt Nam</span>
+              <span className="card-category">{JA_MISS_WORLD.fullSpeech.title}</span>
+              <span className="difficulty-badge difficulty-beginner">Sân khấu</span>
+            </div>
+
+            <div
+              className="card-body"
+              onClick={() => {
+                if (isTextSelected()) return;
+                playSpeech(JA_MISS_WORLD.fullSpeech.japanese, JA_MISS_WORLD.fullSpeech.id);
+                incrementStudyCount(JA_MISS_WORLD.fullSpeech.id);
+              }}
+            >
+              <div className="english-wrapper">
+                <h2 className="english-text" style={{ fontSize: "1.12rem", lineHeight: 1.6 }}>
+                  {JA_MISS_WORLD.fullSpeech.japanese}
+                </h2>
+              </div>
+              <p className="comm-kana-line" style={{ marginTop: "6px" }}>
+                {JA_MISS_WORLD.fullSpeech.kana}
+              </p>
+              <p className="comm-romaji-line">{JA_MISS_WORLD.fullSpeech.romaji}</p>
+              <p className="vietnamese-text" style={{ marginTop: "8px" }}>
+                {JA_MISS_WORLD.fullSpeech.vi}
+              </p>
+            </div>
+          </article>
+
+          {/* 4 Categorized Groups */}
+          {JA_MISS_WORLD.groups.map((grp) => (
+            <div key={grp.id} style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: "10px",
+                  flexWrap: "wrap",
+                  padding: "4px 2px",
+                }}
+              >
+                <h3 style={{ margin: 0, fontSize: "1.02rem", fontWeight: 800, color: "var(--color-primary)" }}>
+                  {grp.title}
+                </h3>
+                <span className="difficulty-badge difficulty-intermediate">{grp.badge}</span>
+              </div>
+
+              {grp.items.map((item) => {
+                const isItemPlaying = playingId === item.id;
+                const isItemLearned = learnedIds.has(item.id);
+                return (
+                  <article
+                    key={item.id}
+                    className={`sentence-card ${isItemLearned ? "learned" : ""} ${isItemPlaying ? "playing" : ""}`}
+                  >
+                    <div className="card-top">
+                      <span className="card-index">Miss World VN</span>
+                      <span className="card-category">{grp.badge}</span>
+                    </div>
+
+                    <div
+                      className="card-body"
+                      onClick={() => {
+                        if (isTextSelected()) return;
+                        playSpeech(item.japanese, item.id);
+                        incrementStudyCount(item.id);
+                      }}
+                    >
+                      <div className="english-wrapper">
+                        <h2 className="english-text">{item.japanese}</h2>
+                      </div>
+                      <p className="comm-kana-line">{item.kana}</p>
+                      <p className="comm-romaji-line">{item.romaji}</p>
+                      <p className="vietnamese-text">{item.vi}</p>
+                      {item.tip && (
+                        <div className="card-usage-note" style={{ marginTop: "6px" }}>
+                          <span>💡 {item.tip}</span>
+                        </div>
+                      )}
+                    </div>
+
+                    <StudyCardFooter
+                      isLearned={isItemLearned}
+                      onToggleLearned={() => toggleLearned(item.id)}
+                      studyCount={studyCounts[item.id] || 0}
+                    />
+                  </article>
+                );
+              })}
+            </div>
+          ))}
+        </section>
       )}
 
       <StudyFooterTip text='Tip: Dùng "Che chữ tự nói" hoặc tab "15 Hội thoại" để luyện đủ 3 sắc thái Bạn bè, Lịch sự và Kính ngữ.' />
