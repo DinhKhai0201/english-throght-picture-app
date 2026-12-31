@@ -1,0 +1,5933 @@
+{
+  "schemaVersion": "1.0.0",
+  "course": {
+    "id": "english-speaking-handbook",
+    "titleEn": "English Speaking Handbook",
+    "titleVi": "Giáo trình tự học tiếng Anh giao tiếp",
+    "descriptionVi": "30 chủ đề thực tế từ giao tiếp hằng ngày đến phỏng vấn nghề nghiệp",
+    "targetLanguages": [
+      "en",
+      "vi"
+    ],
+    "level": {
+      "core": [
+        "A2",
+        "B1"
+      ],
+      "extension": [
+        "B2"
+      ]
+    },
+    "learningGoalVi": "Dành cho người đã có nền tảng tiếng Anh cơ bản nhưng muốn nói tự nhiên, phản xạ nhanh và diễn đạt ý rõ ràng. Tài liệu hướng tới khoảng A2–B1 và mở rộng một số từ, cụm từ B2 để tập thảo luận và phỏng vấn."
+  },
+  "statistics": {
+    "lessons": 30,
+    "vocabularyEntries": 300,
+    "usefulPhrases": 180,
+    "grammarFocusSections": 30,
+    "sampleAnswers": 30,
+    "dialogues": 30,
+    "dialogueTurns": 180,
+    "conversationQuestions": 180
+  },
+  "studyGuide": {
+    "durationMinutes": {
+      "min": 35,
+      "max": 45
+    },
+    "steps": [
+      {
+        "order": 1,
+        "titleEn": "Preparation",
+        "titleVi": "Chuẩn bị",
+        "durationMinutes": {
+          "min": 10,
+          "max": 10
+        },
+        "instructionVi": "Đọc 10 từ vựng và 6 cụm từ. Đọc thành tiếng từng ví dụ, chọn 5 mục bạn muốn dùng ngay."
+      },
+      {
+        "order": 2,
+        "titleEn": "First attempt",
+        "titleVi": "Nói lần đầu",
+        "durationMinutes": {
+          "min": 5,
+          "max": 5
+        },
+        "instructionVi": "Trả lời một câu hỏi bằng kiến thức hiện có trong 60–90 giây. Đừng dừng lại vì lỗi nhỏ."
+      },
+      {
+        "order": 3,
+        "titleEn": "Conversation",
+        "titleVi": "Hội thoại",
+        "durationMinutes": {
+          "min": 10,
+          "max": 15
+        },
+        "instructionVi": "Luyện đoạn hội thoại, đổi vai, sau đó yêu cầu người luyện cùng hỏi sâu thêm: Why? How? Can you give me an example?"
+      },
+      {
+        "order": 4,
+        "titleEn": "Feedback",
+        "titleVi": "Nhận phản hồi",
+        "durationMinutes": {
+          "min": 5,
+          "max": 5
+        },
+        "instructionVi": "Sau khi nói xong, sửa 2–3 lỗi có ảnh hưởng nhất về ngữ pháp, cách dùng từ, độ rõ khi phát âm; ghi lại phiên bản tự nhiên hơn."
+      },
+      {
+        "order": 5,
+        "titleEn": "Speak again",
+        "titleVi": "Nói lại",
+        "durationMinutes": {
+          "min": 5,
+          "max": 5
+        },
+        "instructionVi": "Trả lời lần nữa bằng lời của mình, không đọc thuộc câu mẫu. Cố gắng dùng 3 cụm từ mới."
+      }
+    ],
+    "principlesVi": "Nói ý chính trước, giải thích lý do, đưa ví dụ thật và kết luận. Không cần dùng từ khó nếu từ đơn giản diễn đạt rõ hơn. Ôn sau 1, 3 và 7 ngày bằng cách tự nhớ rồi nói lại.",
+    "reviewIntervalsDays": [
+      1,
+      3,
+      7
+    ],
+    "coachPromptEn": "Act as my English speaking coach. Ask me one question at a time about Lesson [number]. Let me finish before correcting me. Give brief feedback on grammar, word choice, fluency and pronunciation when you can hear it. Ask follow-up questions and help me use the target vocabulary. Then let me answer again."
+  },
+  "lessons": [
+    {
+      "id": "lesson-01",
+      "number": 1,
+      "slug": "animals-and-pets",
+      "titleEn": "Animals & Pets",
+      "titleVi": "Động vật và thú cưng",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-01-vocab-01",
+          "word": "loyal",
+          "meaningVi": "trung thành",
+          "exampleEn": "Dogs are incredibly loyal."
+        },
+        {
+          "id": "lesson-01-vocab-02",
+          "word": "affectionate",
+          "meaningVi": "giàu tình cảm",
+          "exampleEn": "My cat is very affectionate."
+        },
+        {
+          "id": "lesson-01-vocab-03",
+          "word": "playful",
+          "meaningVi": "tinh nghịch, thích chơi",
+          "exampleEn": "Puppies are usually playful."
+        },
+        {
+          "id": "lesson-01-vocab-04",
+          "word": "obedient",
+          "meaningVi": "biết nghe lời",
+          "exampleEn": "A well-trained dog can be obedient."
+        },
+        {
+          "id": "lesson-01-vocab-05",
+          "word": "breed",
+          "meaningVi": "giống (động vật)",
+          "exampleEn": "What breed is your dog?"
+        },
+        {
+          "id": "lesson-01-vocab-06",
+          "word": "adopt",
+          "meaningVi": "nhận nuôi",
+          "exampleEn": "I'd like to adopt a puppy someday."
+        },
+        {
+          "id": "lesson-01-vocab-07",
+          "word": "companionship",
+          "meaningVi": "sự bầu bạn",
+          "exampleEn": "Pets offer companionship."
+        },
+        {
+          "id": "lesson-01-vocab-08",
+          "word": "habitat",
+          "meaningVi": "môi trường sống",
+          "exampleEn": "Wild animals need a safe habitat."
+        },
+        {
+          "id": "lesson-01-vocab-09",
+          "word": "shelter",
+          "meaningVi": "trại cứu hộ",
+          "exampleEn": "She volunteers at an animal shelter."
+        },
+        {
+          "id": "lesson-01-vocab-10",
+          "word": "vet",
+          "meaningVi": "bác sĩ thú y",
+          "exampleEn": "We took our dog to the vet."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-01-phrase-01",
+          "phrase": "be an animal lover",
+          "meaningVi": "là người yêu động vật"
+        },
+        {
+          "id": "lesson-01-phrase-02",
+          "phrase": "take care of a pet",
+          "meaningVi": "chăm sóc thú cưng"
+        },
+        {
+          "id": "lesson-01-phrase-03",
+          "phrase": "form a strong bond with",
+          "meaningVi": "gắn bó sâu sắc với"
+        },
+        {
+          "id": "lesson-01-phrase-04",
+          "phrase": "provide emotional support",
+          "meaningVi": "hỗ trợ về tinh thần"
+        },
+        {
+          "id": "lesson-01-phrase-05",
+          "phrase": "reduce stress and loneliness",
+          "meaningVi": "giảm căng thẳng và cô đơn"
+        },
+        {
+          "id": "lesson-01-phrase-06",
+          "phrase": "develop a sense of responsibility",
+          "meaningVi": "phát triển tinh thần trách nhiệm"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "like + danh từ số nhiều: I like dogs. / be into + danh từ: I'm really into dogs. / when it comes to + danh từ: When it comes to pets, I prefer dogs."
+      },
+      "sampleAnswer": {
+        "questionEn": "Why do you like dogs?",
+        "answerEn": "I'm a big animal lover, especially when it comes to dogs. I love them because they're loyal, affectionate and playful. They can provide companionship and emotional support, particularly when we feel lonely. However, having a pet is a serious commitment, because animals need time, attention and proper care. Taking care of them can also help us develop a sense of responsibility."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-01-dialogue-01",
+          "speaker": "A",
+          "textEn": "Have you ever owned a pet?"
+        },
+        {
+          "id": "lesson-01-dialogue-02",
+          "speaker": "B",
+          "textEn": "Yes, I used to have a dog when I was younger."
+        },
+        {
+          "id": "lesson-01-dialogue-03",
+          "speaker": "A",
+          "textEn": "What did you enjoy most about having him?"
+        },
+        {
+          "id": "lesson-01-dialogue-04",
+          "speaker": "B",
+          "textEn": "I loved taking him for walks. We formed a really strong bond."
+        },
+        {
+          "id": "lesson-01-dialogue-05",
+          "speaker": "A",
+          "textEn": "Would you adopt another dog?"
+        },
+        {
+          "id": "lesson-01-dialogue-06",
+          "speaker": "B",
+          "textEn": "Definitely, if I had enough time to look after one."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-01-question-01",
+          "textEn": "Why do you like dogs or cats?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-01-question-02",
+          "textEn": "Have you ever owned a pet?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-01-question-03",
+          "textEn": "What benefits do pets bring?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-01-question-04",
+          "textEn": "What challenges do pet owners face?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-01-question-05",
+          "textEn": "Should people adopt rather than buy pets? Why?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-01-question-06",
+          "textEn": "How can we protect wildlife?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-02",
+      "number": 2,
+      "slug": "personal-introduction-and-small-talk",
+      "titleEn": "Personal Introduction & Small Talk",
+      "titleVi": "Giới thiệu bản thân và xã giao",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-02-vocab-01",
+          "word": "hometown",
+          "meaningVi": "quê quán",
+          "exampleEn": "My hometown is a coastal city."
+        },
+        {
+          "id": "lesson-02-vocab-02",
+          "word": "background",
+          "meaningVi": "nền tảng, quá trình",
+          "exampleEn": "I have a background in technology."
+        },
+        {
+          "id": "lesson-02-vocab-03",
+          "word": "currently",
+          "meaningVi": "hiện tại",
+          "exampleEn": "I'm currently studying English."
+        },
+        {
+          "id": "lesson-02-vocab-04",
+          "word": "outgoing",
+          "meaningVi": "hòa đồng",
+          "exampleEn": "I'm quite outgoing once I feel comfortable."
+        },
+        {
+          "id": "lesson-02-vocab-05",
+          "word": "reserved",
+          "meaningVi": "kín đáo, ít nói",
+          "exampleEn": "I'm a little reserved at first."
+        },
+        {
+          "id": "lesson-02-vocab-06",
+          "word": "passionate",
+          "meaningVi": "đam mê",
+          "exampleEn": "I'm passionate about learning new things."
+        },
+        {
+          "id": "lesson-02-vocab-07",
+          "word": "strength",
+          "meaningVi": "điểm mạnh",
+          "exampleEn": "Patience is one of my strengths."
+        },
+        {
+          "id": "lesson-02-vocab-08",
+          "word": "interest",
+          "meaningVi": "mối quan tâm",
+          "exampleEn": "Technology is one of my main interests."
+        },
+        {
+          "id": "lesson-02-vocab-09",
+          "word": "goal",
+          "meaningVi": "mục tiêu",
+          "exampleEn": "My goal is to speak English confidently."
+        },
+        {
+          "id": "lesson-02-vocab-10",
+          "word": "occasion",
+          "meaningVi": "dịp",
+          "exampleEn": "It was a special occasion."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-02-phrase-01",
+          "phrase": "be originally from",
+          "meaningVi": "vốn đến từ"
+        },
+        {
+          "id": "lesson-02-phrase-02",
+          "phrase": "have a lot in common",
+          "meaningVi": "có nhiều điểm chung"
+        },
+        {
+          "id": "lesson-02-phrase-03",
+          "phrase": "get to know someone",
+          "meaningVi": "làm quen, tìm hiểu ai đó"
+        },
+        {
+          "id": "lesson-02-phrase-04",
+          "phrase": "in my spare time",
+          "meaningVi": "vào thời gian rảnh"
+        },
+        {
+          "id": "lesson-02-phrase-05",
+          "phrase": "step out of my comfort zone",
+          "meaningVi": "bước ra khỏi vùng an toàn"
+        },
+        {
+          "id": "lesson-02-phrase-06",
+          "phrase": "nice to finally meet you",
+          "meaningVi": "rất vui cuối cùng cũng được gặp bạn"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Hiện tại đơn cho thông tin ổn định: I live in Vietnam. Hiện tại tiếp diễn cho mục tiêu đang theo đuổi: I'm learning English."
+      },
+      "sampleAnswer": {
+        "questionEn": "Tell me a little about yourself.",
+        "answerEn": "I'm from Vietnam, and I'm currently working on improving my English. I'm interested in technology and personal development, and I enjoy learning practical skills. In my spare time, I like spending time with friends or discovering new things online. I'd describe myself as curious and determined. My main goal is to become more confident when communicating with people from different backgrounds."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-02-dialogue-01",
+          "speaker": "A",
+          "textEn": "Hi, I don't think we've met before. I'm Alex."
+        },
+        {
+          "id": "lesson-02-dialogue-02",
+          "speaker": "B",
+          "textEn": "Nice to meet you, Alex. I'm Linh."
+        },
+        {
+          "id": "lesson-02-dialogue-03",
+          "speaker": "A",
+          "textEn": "Are you from around here?"
+        },
+        {
+          "id": "lesson-02-dialogue-04",
+          "speaker": "B",
+          "textEn": "Yes, I grew up nearby. How about you?"
+        },
+        {
+          "id": "lesson-02-dialogue-05",
+          "speaker": "A",
+          "textEn": "I'm visiting for a few days."
+        },
+        {
+          "id": "lesson-02-dialogue-06",
+          "speaker": "B",
+          "textEn": "That's great! How are you finding the city so far?"
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-02-question-01",
+          "textEn": "Where are you from?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-02-question-02",
+          "textEn": "How would your friends describe you?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-02-question-03",
+          "textEn": "What do you usually do in your spare time?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-02-question-04",
+          "textEn": "What is something you are passionate about?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-02-question-05",
+          "textEn": "What goal are you working toward?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-02-question-06",
+          "textEn": "What do you ask when meeting a new person?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-03",
+      "number": 3,
+      "slug": "family-and-relationships",
+      "titleEn": "Family & Relationships",
+      "titleVi": "Gia đình và các mối quan hệ",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-03-vocab-01",
+          "word": "relative",
+          "meaningVi": "họ hàng",
+          "exampleEn": "We often visit our relatives."
+        },
+        {
+          "id": "lesson-03-vocab-02",
+          "word": "sibling",
+          "meaningVi": "anh chị em ruột",
+          "exampleEn": "I have two siblings."
+        },
+        {
+          "id": "lesson-03-vocab-03",
+          "word": "upbringing",
+          "meaningVi": "sự nuôi dạy",
+          "exampleEn": "My upbringing shaped my values."
+        },
+        {
+          "id": "lesson-03-vocab-04",
+          "word": "supportive",
+          "meaningVi": "hay động viên, hỗ trợ",
+          "exampleEn": "My family is very supportive."
+        },
+        {
+          "id": "lesson-03-vocab-05",
+          "word": "generation",
+          "meaningVi": "thế hệ",
+          "exampleEn": "Each generation has different experiences."
+        },
+        {
+          "id": "lesson-03-vocab-06",
+          "word": "household",
+          "meaningVi": "hộ gia đình",
+          "exampleEn": "Everyone helps out in our household."
+        },
+        {
+          "id": "lesson-03-vocab-07",
+          "word": "trust",
+          "meaningVi": "sự tin tưởng",
+          "exampleEn": "Trust is essential in any relationship."
+        },
+        {
+          "id": "lesson-03-vocab-08",
+          "word": "conflict",
+          "meaningVi": "mâu thuẫn",
+          "exampleEn": "We try to resolve conflicts calmly."
+        },
+        {
+          "id": "lesson-03-vocab-09",
+          "word": "independent",
+          "meaningVi": "độc lập",
+          "exampleEn": "I became more independent as I grew up."
+        },
+        {
+          "id": "lesson-03-vocab-10",
+          "word": "respect",
+          "meaningVi": "sự tôn trọng",
+          "exampleEn": "Mutual respect matters to me."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-03-phrase-01",
+          "phrase": "get along well with",
+          "meaningVi": "hòa hợp với"
+        },
+        {
+          "id": "lesson-03-phrase-02",
+          "phrase": "spend quality time together",
+          "meaningVi": "dành thời gian ý nghĩa bên nhau"
+        },
+        {
+          "id": "lesson-03-phrase-03",
+          "phrase": "be there for someone",
+          "meaningVi": "luôn ở bên hỗ trợ ai đó"
+        },
+        {
+          "id": "lesson-03-phrase-04",
+          "phrase": "see things differently",
+          "meaningVi": "nhìn nhận vấn đề khác nhau"
+        },
+        {
+          "id": "lesson-03-phrase-05",
+          "phrase": "work through disagreements",
+          "meaningVi": "cùng giải quyết bất đồng"
+        },
+        {
+          "id": "lesson-03-phrase-06",
+          "phrase": "maintain a healthy relationship",
+          "meaningVi": "duy trì mối quan hệ lành mạnh"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "each other / one another diễn đạt sự tương hỗ: We support each other. Although mở đầu mệnh đề tương phản: Although we disagree, we still respect each other."
+      },
+      "sampleAnswer": {
+        "questionEn": "What makes a family relationship strong?",
+        "answerEn": "I think a strong family relationship is built on trust and mutual respect. Family members don't always agree, especially when they belong to different generations. However, they can listen to one another and work through disagreements. I also think spending quality time together is important, even if everyone has a busy schedule."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-03-dialogue-01",
+          "speaker": "A",
+          "textEn": "Are you close to your family?"
+        },
+        {
+          "id": "lesson-03-dialogue-02",
+          "speaker": "B",
+          "textEn": "Yes, we try to have dinner together whenever possible."
+        },
+        {
+          "id": "lesson-03-dialogue-03",
+          "speaker": "A",
+          "textEn": "Do you always agree with your parents?"
+        },
+        {
+          "id": "lesson-03-dialogue-04",
+          "speaker": "B",
+          "textEn": "Not always. Sometimes we see things differently."
+        },
+        {
+          "id": "lesson-03-dialogue-05",
+          "speaker": "A",
+          "textEn": "How do you deal with that?"
+        },
+        {
+          "id": "lesson-03-dialogue-06",
+          "speaker": "B",
+          "textEn": "I try to listen first and explain my point of view calmly."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-03-question-01",
+          "textEn": "Who are you closest to in your family?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-03-question-02",
+          "textEn": "How often do you spend time together?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-03-question-03",
+          "textEn": "What values did your family teach you?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-03-question-04",
+          "textEn": "Do generations think differently?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-03-question-05",
+          "textEn": "How can friends support each other?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-03-question-06",
+          "textEn": "What makes a good friendship?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-04",
+      "number": 4,
+      "slug": "daily-routine-and-time-management",
+      "titleEn": "Daily Routine & Time Management",
+      "titleVi": "Sinh hoạt và quản lý thời gian",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-04-vocab-01",
+          "word": "routine",
+          "meaningVi": "thói quen sinh hoạt",
+          "exampleEn": "I try to follow a regular routine."
+        },
+        {
+          "id": "lesson-04-vocab-02",
+          "word": "schedule",
+          "meaningVi": "lịch trình",
+          "exampleEn": "My schedule is quite flexible."
+        },
+        {
+          "id": "lesson-04-vocab-03",
+          "word": "productive",
+          "meaningVi": "làm việc hiệu quả",
+          "exampleEn": "I'm more productive in the morning."
+        },
+        {
+          "id": "lesson-04-vocab-04",
+          "word": "deadline",
+          "meaningVi": "hạn chót",
+          "exampleEn": "I have a deadline on Friday."
+        },
+        {
+          "id": "lesson-04-vocab-05",
+          "word": "priority",
+          "meaningVi": "ưu tiên",
+          "exampleEn": "My top priority is finishing this task."
+        },
+        {
+          "id": "lesson-04-vocab-06",
+          "word": "distracted",
+          "meaningVi": "mất tập trung",
+          "exampleEn": "I get distracted by my phone."
+        },
+        {
+          "id": "lesson-04-vocab-07",
+          "word": "habit",
+          "meaningVi": "thói quen",
+          "exampleEn": "Reading is a daily habit for me."
+        },
+        {
+          "id": "lesson-04-vocab-08",
+          "word": "errand",
+          "meaningVi": "việc vặt cần đi làm",
+          "exampleEn": "I need to run a few errands."
+        },
+        {
+          "id": "lesson-04-vocab-09",
+          "word": "procrastinate",
+          "meaningVi": "trì hoãn",
+          "exampleEn": "I sometimes procrastinate."
+        },
+        {
+          "id": "lesson-04-vocab-10",
+          "word": "balance",
+          "meaningVi": "sự cân bằng",
+          "exampleEn": "It's important to find a balance."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-04-phrase-01",
+          "phrase": "stick to a routine",
+          "meaningVi": "duy trì nếp sinh hoạt"
+        },
+        {
+          "id": "lesson-04-phrase-02",
+          "phrase": "make time for something",
+          "meaningVi": "dành thời gian cho việc gì"
+        },
+        {
+          "id": "lesson-04-phrase-03",
+          "phrase": "put something off",
+          "meaningVi": "trì hoãn việc gì"
+        },
+        {
+          "id": "lesson-04-phrase-04",
+          "phrase": "stay on top of tasks",
+          "meaningVi": "theo sát, kiểm soát công việc"
+        },
+        {
+          "id": "lesson-04-phrase-05",
+          "phrase": "take a short break",
+          "meaningVi": "nghỉ một lát"
+        },
+        {
+          "id": "lesson-04-phrase-06",
+          "phrase": "make the most of my time",
+          "meaningVi": "tận dụng tốt thời gian"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Trạng từ tần suất thường đứng trước động từ chính: I usually wake up early; đứng sau be: I'm usually busy."
+      },
+      "sampleAnswer": {
+        "questionEn": "How do you manage a busy day?",
+        "answerEn": "I usually start by making a short list of my priorities. I try to finish the most important tasks first, because I'm more productive in the morning. When I feel distracted, I put my phone away and take a short break if necessary. I don't always stick to my schedule perfectly, but having a plan helps me avoid unnecessary stress."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-04-dialogue-01",
+          "speaker": "A",
+          "textEn": "Are you free this afternoon?"
+        },
+        {
+          "id": "lesson-04-dialogue-02",
+          "speaker": "B",
+          "textEn": "I have a few errands to run, but I'm free after four."
+        },
+        {
+          "id": "lesson-04-dialogue-03",
+          "speaker": "A",
+          "textEn": "How do you manage everything?"
+        },
+        {
+          "id": "lesson-04-dialogue-04",
+          "speaker": "B",
+          "textEn": "I make a to-do list every morning."
+        },
+        {
+          "id": "lesson-04-dialogue-05",
+          "speaker": "A",
+          "textEn": "Does that always work?"
+        },
+        {
+          "id": "lesson-04-dialogue-06",
+          "speaker": "B",
+          "textEn": "Not always, but it helps me stay focused."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-04-question-01",
+          "textEn": "What is your typical weekday like?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-04-question-02",
+          "textEn": "Are you a morning person or a night owl?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-04-question-03",
+          "textEn": "How do you avoid distractions?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-04-question-04",
+          "textEn": "Do you prefer a fixed or flexible schedule?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-04-question-05",
+          "textEn": "What habit would you like to improve?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-04-question-06",
+          "textEn": "How do you make time for English?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-05",
+      "number": 5,
+      "slug": "hobbies-entertainment-and-sports",
+      "titleEn": "Hobbies, Entertainment & Sports",
+      "titleVi": "Sở thích, giải trí và thể thao",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-05-vocab-01",
+          "word": "unwind",
+          "meaningVi": "thư giãn",
+          "exampleEn": "Music helps me unwind."
+        },
+        {
+          "id": "lesson-05-vocab-02",
+          "word": "leisure",
+          "meaningVi": "thời gian thư giãn",
+          "exampleEn": "Reading is my favorite leisure activity."
+        },
+        {
+          "id": "lesson-05-vocab-03",
+          "word": "creative",
+          "meaningVi": "sáng tạo",
+          "exampleEn": "Photography is a creative hobby."
+        },
+        {
+          "id": "lesson-05-vocab-04",
+          "word": "genre",
+          "meaningVi": "thể loại",
+          "exampleEn": "What genre of films do you like?"
+        },
+        {
+          "id": "lesson-05-vocab-05",
+          "word": "plot",
+          "meaningVi": "cốt truyện",
+          "exampleEn": "The film has an interesting plot."
+        },
+        {
+          "id": "lesson-05-vocab-06",
+          "word": "recommendation",
+          "meaningVi": "lời giới thiệu",
+          "exampleEn": "Thanks for the recommendation."
+        },
+        {
+          "id": "lesson-05-vocab-07",
+          "word": "competitive",
+          "meaningVi": "có tính cạnh tranh",
+          "exampleEn": "He's quite competitive in sports."
+        },
+        {
+          "id": "lesson-05-vocab-08",
+          "word": "outdoors",
+          "meaningVi": "ngoài trời",
+          "exampleEn": "I enjoy spending time outdoors."
+        },
+        {
+          "id": "lesson-05-vocab-09",
+          "word": "recreational",
+          "meaningVi": "mang tính giải trí",
+          "exampleEn": "Swimming is a recreational activity for me."
+        },
+        {
+          "id": "lesson-05-vocab-10",
+          "word": "challenging",
+          "meaningVi": "đầy thử thách",
+          "exampleEn": "Learning guitar can be challenging."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-05-phrase-01",
+          "phrase": "be a big fan of",
+          "meaningVi": "rất hâm mộ, yêu thích"
+        },
+        {
+          "id": "lesson-05-phrase-02",
+          "phrase": "take up a new hobby",
+          "meaningVi": "bắt đầu một sở thích mới"
+        },
+        {
+          "id": "lesson-05-phrase-03",
+          "phrase": "be in the mood for",
+          "meaningVi": "có tâm trạng muốn làm gì"
+        },
+        {
+          "id": "lesson-05-phrase-04",
+          "phrase": "get into shape",
+          "meaningVi": "cải thiện thể lực"
+        },
+        {
+          "id": "lesson-05-phrase-05",
+          "phrase": "help me clear my mind",
+          "meaningVi": "giúp tôi thư giãn đầu óc"
+        },
+        {
+          "id": "lesson-05-phrase-06",
+          "phrase": "lose track of time",
+          "meaningVi": "quên mất thời gian"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "enjoy / avoid / finish + V-ing: I enjoy watching films. would like + to V: I'd like to try photography."
+      },
+      "sampleAnswer": {
+        "questionEn": "What do you do to relax?",
+        "answerEn": "After a long day, I usually listen to music or watch a film. I'm a big fan of comedies because they help me unwind. I also enjoy walking outdoors when the weather is pleasant. I think hobbies are important because they give us a chance to forget about work and explore our interests. I'd like to take up photography in the future."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-05-dialogue-01",
+          "speaker": "A",
+          "textEn": "What are you in the mood for tonight?"
+        },
+        {
+          "id": "lesson-05-dialogue-02",
+          "speaker": "B",
+          "textEn": "Maybe a comedy. I need something relaxing."
+        },
+        {
+          "id": "lesson-05-dialogue-03",
+          "speaker": "A",
+          "textEn": "Have you watched anything good recently?"
+        },
+        {
+          "id": "lesson-05-dialogue-04",
+          "speaker": "B",
+          "textEn": "Yes, I saw a great film last weekend."
+        },
+        {
+          "id": "lesson-05-dialogue-05",
+          "speaker": "A",
+          "textEn": "Would you recommend it?"
+        },
+        {
+          "id": "lesson-05-dialogue-06",
+          "speaker": "B",
+          "textEn": "Definitely, especially if you enjoy light-hearted stories."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-05-question-01",
+          "textEn": "What do you enjoy doing after work?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-05-question-02",
+          "textEn": "What kind of music or films do you like?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-05-question-03",
+          "textEn": "Have you tried a new hobby recently?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-05-question-04",
+          "textEn": "Do you prefer team or individual sports?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-05-question-05",
+          "textEn": "How do hobbies affect your mood?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-05-question-06",
+          "textEn": "What activity would you recommend to a friend?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-06",
+      "number": 6,
+      "slug": "food-and-cooking",
+      "titleEn": "Food & Cooking",
+      "titleVi": "Ẩm thực và nấu ăn",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-06-vocab-01",
+          "word": "cuisine",
+          "meaningVi": "nền ẩm thực",
+          "exampleEn": "Vietnamese cuisine is very diverse."
+        },
+        {
+          "id": "lesson-06-vocab-02",
+          "word": "ingredient",
+          "meaningVi": "nguyên liệu",
+          "exampleEn": "Fresh herbs are a key ingredient."
+        },
+        {
+          "id": "lesson-06-vocab-03",
+          "word": "flavor",
+          "meaningVi": "hương vị",
+          "exampleEn": "The soup has a rich flavor."
+        },
+        {
+          "id": "lesson-06-vocab-04",
+          "word": "savory",
+          "meaningVi": "có vị mặn, đậm đà",
+          "exampleEn": "I prefer savory snacks."
+        },
+        {
+          "id": "lesson-06-vocab-05",
+          "word": "spicy",
+          "meaningVi": "cay",
+          "exampleEn": "This dish is a little spicy."
+        },
+        {
+          "id": "lesson-06-vocab-06",
+          "word": "recipe",
+          "meaningVi": "công thức",
+          "exampleEn": "I found an easy recipe online."
+        },
+        {
+          "id": "lesson-06-vocab-07",
+          "word": "portion",
+          "meaningVi": "khẩu phần",
+          "exampleEn": "The restaurant serves generous portions."
+        },
+        {
+          "id": "lesson-06-vocab-08",
+          "word": "homemade",
+          "meaningVi": "tự làm tại nhà",
+          "exampleEn": "We had homemade noodles."
+        },
+        {
+          "id": "lesson-06-vocab-09",
+          "word": "appetizer",
+          "meaningVi": "món khai vị",
+          "exampleEn": "Let's order an appetizer."
+        },
+        {
+          "id": "lesson-06-vocab-10",
+          "word": "leftovers",
+          "meaningVi": "đồ ăn còn lại",
+          "exampleEn": "We kept the leftovers for lunch."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-06-phrase-01",
+          "phrase": "have a sweet tooth",
+          "meaningVi": "thích đồ ngọt"
+        },
+        {
+          "id": "lesson-06-phrase-02",
+          "phrase": "be a picky eater",
+          "meaningVi": "kén ăn"
+        },
+        {
+          "id": "lesson-06-phrase-03",
+          "phrase": "grab a bite to eat",
+          "meaningVi": "ăn nhẹ, ăn nhanh"
+        },
+        {
+          "id": "lesson-06-phrase-04",
+          "phrase": "be made from scratch",
+          "meaningVi": "được làm từ nguyên liệu cơ bản"
+        },
+        {
+          "id": "lesson-06-phrase-05",
+          "phrase": "try local specialties",
+          "meaningVi": "thử đặc sản địa phương"
+        },
+        {
+          "id": "lesson-06-phrase-06",
+          "phrase": "be full of flavor",
+          "meaningVi": "đậm đà hương vị"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "much + danh từ không đếm được (much sugar); many + danh từ đếm được (many dishes); some cho lời mời: Would you like some tea?"
+      },
+      "sampleAnswer": {
+        "questionEn": "What is your favorite Vietnamese dish?",
+        "answerEn": "One of my favorite dishes is pho. I really enjoy the combination of fragrant broth, rice noodles and fresh herbs. It's full of flavor without being too heavy. I usually eat it for breakfast, but it's delicious at any time of day. If someone visits Vietnam for the first time, I'd definitely recommend trying a bowl of pho."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-06-dialogue-01",
+          "speaker": "A",
+          "textEn": "What would you recommend?"
+        },
+        {
+          "id": "lesson-06-dialogue-02",
+          "speaker": "B",
+          "textEn": "The grilled chicken is popular, and the soup is homemade."
+        },
+        {
+          "id": "lesson-06-dialogue-03",
+          "speaker": "A",
+          "textEn": "Is the chicken spicy?"
+        },
+        {
+          "id": "lesson-06-dialogue-04",
+          "speaker": "B",
+          "textEn": "A little, but we can make it mild."
+        },
+        {
+          "id": "lesson-06-dialogue-05",
+          "speaker": "A",
+          "textEn": "Great. I'll have that with rice, please."
+        },
+        {
+          "id": "lesson-06-dialogue-06",
+          "speaker": "B",
+          "textEn": "Certainly. Anything to drink?"
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-06-question-01",
+          "textEn": "What is your favorite dish and why?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-06-question-02",
+          "textEn": "Do you prefer cooking or eating out?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-06-question-03",
+          "textEn": "What ingredients do you use often?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-06-question-04",
+          "textEn": "What local food would you recommend?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-06-question-05",
+          "textEn": "Have your food preferences changed?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-06-question-06",
+          "textEn": "What makes a restaurant experience enjoyable?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-07",
+      "number": 7,
+      "slug": "shopping-and-customer-service",
+      "titleEn": "Shopping & Customer Service",
+      "titleVi": "Mua sắm và dịch vụ",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-07-vocab-01",
+          "word": "affordable",
+          "meaningVi": "giá phải chăng",
+          "exampleEn": "I'm looking for an affordable bag."
+        },
+        {
+          "id": "lesson-07-vocab-02",
+          "word": "discount",
+          "meaningVi": "giảm giá",
+          "exampleEn": "Is there a discount on this item?"
+        },
+        {
+          "id": "lesson-07-vocab-03",
+          "word": "receipt",
+          "meaningVi": "hóa đơn, biên lai",
+          "exampleEn": "Please keep your receipt."
+        },
+        {
+          "id": "lesson-07-vocab-04",
+          "word": "refund",
+          "meaningVi": "hoàn tiền",
+          "exampleEn": "I'd like to request a refund."
+        },
+        {
+          "id": "lesson-07-vocab-05",
+          "word": "exchange",
+          "meaningVi": "đổi hàng",
+          "exampleEn": "Can I exchange this for a larger size?"
+        },
+        {
+          "id": "lesson-07-vocab-06",
+          "word": "quality",
+          "meaningVi": "chất lượng",
+          "exampleEn": "The quality seems excellent."
+        },
+        {
+          "id": "lesson-07-vocab-07",
+          "word": "durable",
+          "meaningVi": "bền",
+          "exampleEn": "I need something durable."
+        },
+        {
+          "id": "lesson-07-vocab-08",
+          "word": "fit",
+          "meaningVi": "vừa vặn",
+          "exampleEn": "These shoes fit perfectly."
+        },
+        {
+          "id": "lesson-07-vocab-09",
+          "word": "out of stock",
+          "meaningVi": "hết hàng",
+          "exampleEn": "That color is out of stock."
+        },
+        {
+          "id": "lesson-07-vocab-10",
+          "word": "warranty",
+          "meaningVi": "bảo hành",
+          "exampleEn": "Does it come with a warranty?"
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-07-phrase-01",
+          "phrase": "try something on",
+          "meaningVi": "thử quần áo hoặc giày"
+        },
+        {
+          "id": "lesson-07-phrase-02",
+          "phrase": "shop around",
+          "meaningVi": "so sánh giữa các cửa hàng"
+        },
+        {
+          "id": "lesson-07-phrase-03",
+          "phrase": "get good value for money",
+          "meaningVi": "đáng số tiền bỏ ra"
+        },
+        {
+          "id": "lesson-07-phrase-04",
+          "phrase": "pay by card",
+          "meaningVi": "thanh toán bằng thẻ"
+        },
+        {
+          "id": "lesson-07-phrase-05",
+          "phrase": "return an item",
+          "meaningVi": "trả lại món hàng"
+        },
+        {
+          "id": "lesson-07-phrase-06",
+          "phrase": "make a complaint politely",
+          "meaningVi": "phàn nàn một cách lịch sự"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Could I...? / Would it be possible to...? là câu yêu cầu lịch sự; too + tính từ chỉ quá mức: It's too expensive."
+      },
+      "sampleAnswer": {
+        "questionEn": "Do you prefer online shopping or shopping in stores?",
+        "answerEn": "I usually shop online because it's convenient and I can easily compare prices. However, for clothes and shoes, I prefer visiting a store so I can try things on. I also read reviews before buying anything expensive. For me, getting good value for money is more important than always choosing the cheapest option."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-07-dialogue-01",
+          "speaker": "A",
+          "textEn": "Excuse me, can I try this jacket on?"
+        },
+        {
+          "id": "lesson-07-dialogue-02",
+          "speaker": "B",
+          "textEn": "Of course. The fitting room is over there."
+        },
+        {
+          "id": "lesson-07-dialogue-03",
+          "speaker": "A",
+          "textEn": "Do you have it in a smaller size?"
+        },
+        {
+          "id": "lesson-07-dialogue-04",
+          "speaker": "B",
+          "textEn": "Let me check. I'm afraid that size is out of stock."
+        },
+        {
+          "id": "lesson-07-dialogue-05",
+          "speaker": "A",
+          "textEn": "Could I order it online?"
+        },
+        {
+          "id": "lesson-07-dialogue-06",
+          "speaker": "B",
+          "textEn": "Yes, we can help you place an order."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-07-question-01",
+          "textEn": "What do you usually buy online?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-07-question-02",
+          "textEn": "How do you decide whether something is worth buying?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-07-question-03",
+          "textEn": "Have you ever returned an item?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-07-question-04",
+          "textEn": "Do reviews influence your decisions?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-07-question-05",
+          "textEn": "What does good customer service look like?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-07-question-06",
+          "textEn": "Role-play: request an exchange politely.",
+          "type": "roleplay"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-08",
+      "number": 8,
+      "slug": "travel-and-tourism",
+      "titleEn": "Travel & Tourism",
+      "titleVi": "Du lịch",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-08-vocab-01",
+          "word": "destination",
+          "meaningVi": "điểm đến",
+          "exampleEn": "Japan is a dream destination for me."
+        },
+        {
+          "id": "lesson-08-vocab-02",
+          "word": "itinerary",
+          "meaningVi": "lịch trình du lịch",
+          "exampleEn": "We planned a three-day itinerary."
+        },
+        {
+          "id": "lesson-08-vocab-03",
+          "word": "accommodation",
+          "meaningVi": "chỗ ở",
+          "exampleEn": "We booked accommodation near the beach."
+        },
+        {
+          "id": "lesson-08-vocab-04",
+          "word": "sightseeing",
+          "meaningVi": "tham quan",
+          "exampleEn": "We spent the afternoon sightseeing."
+        },
+        {
+          "id": "lesson-08-vocab-05",
+          "word": "landmark",
+          "meaningVi": "địa danh nổi bật",
+          "exampleEn": "The bridge is a famous landmark."
+        },
+        {
+          "id": "lesson-08-vocab-06",
+          "word": "reservation",
+          "meaningVi": "đặt chỗ",
+          "exampleEn": "I made a hotel reservation."
+        },
+        {
+          "id": "lesson-08-vocab-07",
+          "word": "luggage",
+          "meaningVi": "hành lý",
+          "exampleEn": "My luggage is quite heavy."
+        },
+        {
+          "id": "lesson-08-vocab-08",
+          "word": "souvenir",
+          "meaningVi": "quà lưu niệm",
+          "exampleEn": "I bought a souvenir for my friend."
+        },
+        {
+          "id": "lesson-08-vocab-09",
+          "word": "crowded",
+          "meaningVi": "đông đúc",
+          "exampleEn": "The old town gets crowded at weekends."
+        },
+        {
+          "id": "lesson-08-vocab-10",
+          "word": "local",
+          "meaningVi": "người địa phương; địa phương",
+          "exampleEn": "A local showed us the way."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-08-phrase-01",
+          "phrase": "go on a trip",
+          "meaningVi": "đi du lịch"
+        },
+        {
+          "id": "lesson-08-phrase-02",
+          "phrase": "get off the beaten track",
+          "meaningVi": "khám phá nơi ít khách du lịch"
+        },
+        {
+          "id": "lesson-08-phrase-03",
+          "phrase": "immerse myself in the local culture",
+          "meaningVi": "hòa mình vào văn hóa địa phương"
+        },
+        {
+          "id": "lesson-08-phrase-04",
+          "phrase": "book in advance",
+          "meaningVi": "đặt trước"
+        },
+        {
+          "id": "lesson-08-phrase-05",
+          "phrase": "travel on a budget",
+          "meaningVi": "du lịch với ngân sách hạn chế"
+        },
+        {
+          "id": "lesson-08-phrase-06",
+          "phrase": "make unforgettable memories",
+          "meaningVi": "tạo nên kỷ niệm khó quên"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "present perfect cho trải nghiệm: Have you ever been to Da Nang? past simple cho thời điểm cụ thể: I went there last year."
+      },
+      "sampleAnswer": {
+        "questionEn": "What kind of places do you like visiting?",
+        "answerEn": "I enjoy places where I can experience local culture and try traditional food. I usually plan my accommodation and transport in advance, but I leave some time for spontaneous activities. I prefer quieter destinations to crowded tourist attractions. For me, traveling is a good way to broaden my horizons and make unforgettable memories."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-08-dialogue-01",
+          "speaker": "A",
+          "textEn": "Do you have a reservation?"
+        },
+        {
+          "id": "lesson-08-dialogue-02",
+          "speaker": "B",
+          "textEn": "Yes, it's under the name Nguyen."
+        },
+        {
+          "id": "lesson-08-dialogue-03",
+          "speaker": "A",
+          "textEn": "May I see your passport, please?"
+        },
+        {
+          "id": "lesson-08-dialogue-04",
+          "speaker": "B",
+          "textEn": "Of course. What time is check-out?"
+        },
+        {
+          "id": "lesson-08-dialogue-05",
+          "speaker": "A",
+          "textEn": "Check-out is at noon. Breakfast starts at seven."
+        },
+        {
+          "id": "lesson-08-dialogue-06",
+          "speaker": "B",
+          "textEn": "Thanks. Could you recommend somewhere nearby for dinner?"
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-08-question-01",
+          "textEn": "Where would you like to travel next?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-08-question-02",
+          "textEn": "What is your most memorable trip?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-08-question-03",
+          "textEn": "Do you prefer traveling alone or with friends?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-08-question-04",
+          "textEn": "How do you plan your trips?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-08-question-05",
+          "textEn": "What should visitors experience in Vietnam?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-08-question-06",
+          "textEn": "What problems can tourists encounter?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-09",
+      "number": 9,
+      "slug": "weather-seasons-and-environment",
+      "titleEn": "Weather, Seasons & Environment",
+      "titleVi": "Thời tiết, mùa và môi trường",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-09-vocab-01",
+          "word": "humid",
+          "meaningVi": "ẩm",
+          "exampleEn": "It's hot and humid today."
+        },
+        {
+          "id": "lesson-09-vocab-02",
+          "word": "forecast",
+          "meaningVi": "dự báo",
+          "exampleEn": "The forecast says it might rain."
+        },
+        {
+          "id": "lesson-09-vocab-03",
+          "word": "breeze",
+          "meaningVi": "gió nhẹ",
+          "exampleEn": "There's a pleasant breeze outside."
+        },
+        {
+          "id": "lesson-09-vocab-04",
+          "word": "heatwave",
+          "meaningVi": "đợt nắng nóng",
+          "exampleEn": "The city experienced a heatwave."
+        },
+        {
+          "id": "lesson-09-vocab-05",
+          "word": "mild",
+          "meaningVi": "ôn hòa",
+          "exampleEn": "Winters here are usually mild."
+        },
+        {
+          "id": "lesson-09-vocab-06",
+          "word": "unpredictable",
+          "meaningVi": "khó đoán",
+          "exampleEn": "The weather has been unpredictable."
+        },
+        {
+          "id": "lesson-09-vocab-07",
+          "word": "pollution",
+          "meaningVi": "ô nhiễm",
+          "exampleEn": "Air pollution is a major concern."
+        },
+        {
+          "id": "lesson-09-vocab-08",
+          "word": "emissions",
+          "meaningVi": "khí thải",
+          "exampleEn": "Public transport can help reduce emissions."
+        },
+        {
+          "id": "lesson-09-vocab-09",
+          "word": "sustainable",
+          "meaningVi": "bền vững",
+          "exampleEn": "We need more sustainable choices."
+        },
+        {
+          "id": "lesson-09-vocab-10",
+          "word": "conservation",
+          "meaningVi": "bảo tồn",
+          "exampleEn": "Wildlife conservation is important."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-09-phrase-01",
+          "phrase": "be unusually warm for this time of year",
+          "meaningVi": "ấm bất thường vào thời điểm này trong năm"
+        },
+        {
+          "id": "lesson-09-phrase-02",
+          "phrase": "cool down",
+          "meaningVi": "mát đi, hạ nhiệt"
+        },
+        {
+          "id": "lesson-09-phrase-03",
+          "phrase": "take an umbrella just in case",
+          "meaningVi": "mang ô để phòng khi cần"
+        },
+        {
+          "id": "lesson-09-phrase-04",
+          "phrase": "reduce our environmental impact",
+          "meaningVi": "giảm tác động tới môi trường"
+        },
+        {
+          "id": "lesson-09-phrase-05",
+          "phrase": "cut down on single-use plastic",
+          "meaningVi": "giảm đồ nhựa dùng một lần"
+        },
+        {
+          "id": "lesson-09-phrase-06",
+          "phrase": "raise awareness of climate change",
+          "meaningVi": "nâng cao nhận thức về biến đổi khí hậu"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "so sánh: This winter feels warmer than last winter. might / may + V diễn tả khả năng: It might rain later."
+      },
+      "sampleAnswer": {
+        "questionEn": "How does the weather affect your daily life?",
+        "answerEn": "Weather has a big impact on my plans. On hot days, I prefer staying indoors or going out in the evening. I've noticed that some days feel unusually warm for the season. A single warm day doesn't tell us everything about the climate, but I think protecting the environment is still important. Small habits, such as using reusable bags, can be a useful starting point."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-09-dialogue-01",
+          "speaker": "A",
+          "textEn": "It's surprisingly hot today, isn't it?"
+        },
+        {
+          "id": "lesson-09-dialogue-02",
+          "speaker": "B",
+          "textEn": "Yes, especially for this time of year."
+        },
+        {
+          "id": "lesson-09-dialogue-03",
+          "speaker": "A",
+          "textEn": "Do you think it'll cool down later?"
+        },
+        {
+          "id": "lesson-09-dialogue-04",
+          "speaker": "B",
+          "textEn": "Hopefully. The forecast says there might be rain."
+        },
+        {
+          "id": "lesson-09-dialogue-05",
+          "speaker": "A",
+          "textEn": "Shall we go for a walk in the evening?"
+        },
+        {
+          "id": "lesson-09-dialogue-06",
+          "speaker": "B",
+          "textEn": "Sure, but let's take an umbrella just in case."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-09-question-01",
+          "textEn": "What's the weather like where you live?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-09-question-02",
+          "textEn": "Which season do you prefer?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-09-question-03",
+          "textEn": "How does weather affect your mood?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-09-question-04",
+          "textEn": "What environmental problems concern you?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-09-question-05",
+          "textEn": "What habits can help reduce waste?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-09-question-06",
+          "textEn": "How can communities protect nature?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-10",
+      "number": 10,
+      "slug": "home-housing-and-neighborhood",
+      "titleEn": "Home, Housing & Neighborhood",
+      "titleVi": "Nhà ở và khu dân cư",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-10-vocab-01",
+          "word": "cozy",
+          "meaningVi": "ấm cúng",
+          "exampleEn": "My room is small but cozy."
+        },
+        {
+          "id": "lesson-10-vocab-02",
+          "word": "spacious",
+          "meaningVi": "rộng rãi",
+          "exampleEn": "They're looking for a spacious apartment."
+        },
+        {
+          "id": "lesson-10-vocab-03",
+          "word": "furnished",
+          "meaningVi": "có nội thất",
+          "exampleEn": "The apartment is fully furnished."
+        },
+        {
+          "id": "lesson-10-vocab-04",
+          "word": "rent",
+          "meaningVi": "tiền thuê; thuê",
+          "exampleEn": "The monthly rent is reasonable."
+        },
+        {
+          "id": "lesson-10-vocab-05",
+          "word": "landlord",
+          "meaningVi": "chủ nhà cho thuê",
+          "exampleEn": "I contacted the landlord."
+        },
+        {
+          "id": "lesson-10-vocab-06",
+          "word": "neighborhood",
+          "meaningVi": "khu dân cư",
+          "exampleEn": "It's a quiet neighborhood."
+        },
+        {
+          "id": "lesson-10-vocab-07",
+          "word": "facility",
+          "meaningVi": "tiện ích",
+          "exampleEn": "There are several facilities nearby."
+        },
+        {
+          "id": "lesson-10-vocab-08",
+          "word": "commute",
+          "meaningVi": "quãng đi làm hằng ngày",
+          "exampleEn": "My commute takes about twenty minutes."
+        },
+        {
+          "id": "lesson-10-vocab-09",
+          "word": "convenient",
+          "meaningVi": "thuận tiện",
+          "exampleEn": "The location is very convenient."
+        },
+        {
+          "id": "lesson-10-vocab-10",
+          "word": "privacy",
+          "meaningVi": "sự riêng tư",
+          "exampleEn": "I value my privacy."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-10-phrase-01",
+          "phrase": "feel at home",
+          "meaningVi": "cảm thấy thoải mái như ở nhà"
+        },
+        {
+          "id": "lesson-10-phrase-02",
+          "phrase": "live within walking distance of",
+          "meaningVi": "sống trong khoảng cách đi bộ tới"
+        },
+        {
+          "id": "lesson-10-phrase-03",
+          "phrase": "move into a new place",
+          "meaningVi": "chuyển đến chỗ ở mới"
+        },
+        {
+          "id": "lesson-10-phrase-04",
+          "phrase": "share a place with someone",
+          "meaningVi": "ở chung với ai"
+        },
+        {
+          "id": "lesson-10-phrase-05",
+          "phrase": "do household chores",
+          "meaningVi": "làm việc nhà"
+        },
+        {
+          "id": "lesson-10-phrase-06",
+          "phrase": "have easy access to public transport",
+          "meaningVi": "dễ tiếp cận phương tiện công cộng"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "there is + số ít / there are + số nhiều; would like + to V cho mong muốn: I'd like to live near the city center."
+      },
+      "sampleAnswer": {
+        "questionEn": "What would your ideal home be like?",
+        "answerEn": "My ideal home would be a cozy apartment in a peaceful neighborhood. I'd like it to have plenty of natural light and enough space for a small workspace. Location is important, too. I would prefer living close to shops and public transport so that I don't have to spend too much time commuting."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-10-dialogue-01",
+          "speaker": "A",
+          "textEn": "How do you like your new apartment?"
+        },
+        {
+          "id": "lesson-10-dialogue-02",
+          "speaker": "B",
+          "textEn": "It's comfortable, and the neighborhood is quiet."
+        },
+        {
+          "id": "lesson-10-dialogue-03",
+          "speaker": "A",
+          "textEn": "Is it far from work?"
+        },
+        {
+          "id": "lesson-10-dialogue-04",
+          "speaker": "B",
+          "textEn": "Not really. I can get there by bus in twenty minutes."
+        },
+        {
+          "id": "lesson-10-dialogue-05",
+          "speaker": "A",
+          "textEn": "Are there any shops nearby?"
+        },
+        {
+          "id": "lesson-10-dialogue-06",
+          "speaker": "B",
+          "textEn": "Yes, there's a supermarket within walking distance."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-10-question-01",
+          "textEn": "Describe your current home.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-10-question-02",
+          "textEn": "What makes a neighborhood attractive?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-10-question-03",
+          "textEn": "Would you prefer a house or an apartment?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-10-question-04",
+          "textEn": "How important is location?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-10-question-05",
+          "textEn": "How do you share housework?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-10-question-06",
+          "textEn": "Describe your ideal living space.",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-11",
+      "number": 11,
+      "slug": "transport-and-directions",
+      "titleEn": "Transport & Directions",
+      "titleVi": "Phương tiện và chỉ đường",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-11-vocab-01",
+          "word": "commuter",
+          "meaningVi": "người đi lại thường xuyên",
+          "exampleEn": "Commuters often travel during rush hour."
+        },
+        {
+          "id": "lesson-11-vocab-02",
+          "word": "traffic jam",
+          "meaningVi": "kẹt xe",
+          "exampleEn": "We got stuck in a traffic jam."
+        },
+        {
+          "id": "lesson-11-vocab-03",
+          "word": "intersection",
+          "meaningVi": "ngã tư, giao lộ",
+          "exampleEn": "Turn left at the next intersection."
+        },
+        {
+          "id": "lesson-11-vocab-04",
+          "word": "pedestrian",
+          "meaningVi": "người đi bộ",
+          "exampleEn": "Pedestrians should use the crossing."
+        },
+        {
+          "id": "lesson-11-vocab-05",
+          "word": "fare",
+          "meaningVi": "giá vé",
+          "exampleEn": "How much is the bus fare?"
+        },
+        {
+          "id": "lesson-11-vocab-06",
+          "word": "route",
+          "meaningVi": "tuyến đường",
+          "exampleEn": "Is this the fastest route?"
+        },
+        {
+          "id": "lesson-11-vocab-07",
+          "word": "platform",
+          "meaningVi": "sân ga",
+          "exampleEn": "The train leaves from platform two."
+        },
+        {
+          "id": "lesson-11-vocab-08",
+          "word": "transfer",
+          "meaningVi": "chuyển tuyến",
+          "exampleEn": "You'll need to transfer downtown."
+        },
+        {
+          "id": "lesson-11-vocab-09",
+          "word": "delay",
+          "meaningVi": "sự chậm trễ",
+          "exampleEn": "There was a delay because of traffic."
+        },
+        {
+          "id": "lesson-11-vocab-10",
+          "word": "congestion",
+          "meaningVi": "ùn tắc",
+          "exampleEn": "Traffic congestion is frustrating."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-11-phrase-01",
+          "phrase": "get stuck in traffic",
+          "meaningVi": "bị kẹt xe"
+        },
+        {
+          "id": "lesson-11-phrase-02",
+          "phrase": "miss the bus",
+          "meaningVi": "lỡ chuyến xe buýt"
+        },
+        {
+          "id": "lesson-11-phrase-03",
+          "phrase": "get on / get off",
+          "meaningVi": "lên / xuống phương tiện"
+        },
+        {
+          "id": "lesson-11-phrase-04",
+          "phrase": "go straight ahead",
+          "meaningVi": "đi thẳng"
+        },
+        {
+          "id": "lesson-11-phrase-05",
+          "phrase": "take the second turning on the left",
+          "meaningVi": "rẽ ở lối thứ hai bên trái"
+        },
+        {
+          "id": "lesson-11-phrase-06",
+          "phrase": "within walking distance",
+          "meaningVi": "trong khoảng cách đi bộ"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Câu chỉ đường dùng động từ nguyên mẫu: Turn left. Hỏi khoảng cách: How far is it? / How long does it take?"
+      },
+      "sampleAnswer": {
+        "questionEn": "How do you usually get around your city?",
+        "answerEn": "I usually travel by motorbike because it's convenient for short distances. However, during rush hour, traffic congestion can make the journey stressful. If public transport were more convenient for my route, I would consider using it more often. I think having different transport options helps people choose what suits their needs."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-11-dialogue-01",
+          "speaker": "A",
+          "textEn": "Excuse me, how do I get to the nearest bus stop?"
+        },
+        {
+          "id": "lesson-11-dialogue-02",
+          "speaker": "B",
+          "textEn": "Go straight ahead and turn right at the intersection."
+        },
+        {
+          "id": "lesson-11-dialogue-03",
+          "speaker": "A",
+          "textEn": "Is it far from here?"
+        },
+        {
+          "id": "lesson-11-dialogue-04",
+          "speaker": "B",
+          "textEn": "No, it's about a five-minute walk."
+        },
+        {
+          "id": "lesson-11-dialogue-05",
+          "speaker": "A",
+          "textEn": "Does the bus go to the city center?"
+        },
+        {
+          "id": "lesson-11-dialogue-06",
+          "speaker": "B",
+          "textEn": "Yes, but check the route number before getting on."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-11-question-01",
+          "textEn": "How do you usually commute?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-11-question-02",
+          "textEn": "What causes traffic problems?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-11-question-03",
+          "textEn": "Do you prefer public or private transport?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-11-question-04",
+          "textEn": "Have you ever got lost in a new city?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-11-question-05",
+          "textEn": "What could improve public transport?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-11-question-06",
+          "textEn": "Role-play: ask for directions to a station.",
+          "type": "roleplay"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-12",
+      "number": 12,
+      "slug": "health-and-well-being",
+      "titleEn": "Health & Well-being",
+      "titleVi": "Sức khỏe và sự cân bằng",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-12-vocab-01",
+          "word": "symptom",
+          "meaningVi": "triệu chứng",
+          "exampleEn": "I described my symptoms to the doctor."
+        },
+        {
+          "id": "lesson-12-vocab-02",
+          "word": "appointment",
+          "meaningVi": "cuộc hẹn",
+          "exampleEn": "I need to make an appointment."
+        },
+        {
+          "id": "lesson-12-vocab-03",
+          "word": "recover",
+          "meaningVi": "hồi phục",
+          "exampleEn": "I hope you recover soon."
+        },
+        {
+          "id": "lesson-12-vocab-04",
+          "word": "exhausted",
+          "meaningVi": "kiệt sức",
+          "exampleEn": "I felt exhausted after a long day."
+        },
+        {
+          "id": "lesson-12-vocab-05",
+          "word": "hydrated",
+          "meaningVi": "đủ nước",
+          "exampleEn": "It's important to stay hydrated."
+        },
+        {
+          "id": "lesson-12-vocab-06",
+          "word": "well-being",
+          "meaningVi": "sự khỏe mạnh tổng thể",
+          "exampleEn": "Sleep is important for my well-being."
+        },
+        {
+          "id": "lesson-12-vocab-07",
+          "word": "rest",
+          "meaningVi": "sự nghỉ ngơi",
+          "exampleEn": "I need some rest."
+        },
+        {
+          "id": "lesson-12-vocab-08",
+          "word": "stressful",
+          "meaningVi": "gây căng thẳng",
+          "exampleEn": "It's been a stressful week."
+        },
+        {
+          "id": "lesson-12-vocab-09",
+          "word": "energy",
+          "meaningVi": "năng lượng",
+          "exampleEn": "A short walk gives me more energy."
+        },
+        {
+          "id": "lesson-12-vocab-10",
+          "word": "routine checkup",
+          "meaningVi": "khám sức khỏe định kỳ",
+          "exampleEn": "I scheduled a routine checkup."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-12-phrase-01",
+          "phrase": "feel under the weather",
+          "meaningVi": "cảm thấy không khỏe"
+        },
+        {
+          "id": "lesson-12-phrase-02",
+          "phrase": "get enough sleep",
+          "meaningVi": "ngủ đủ giấc"
+        },
+        {
+          "id": "lesson-12-phrase-03",
+          "phrase": "take care of myself",
+          "meaningVi": "chăm sóc bản thân"
+        },
+        {
+          "id": "lesson-12-phrase-04",
+          "phrase": "make an appointment with a doctor",
+          "meaningVi": "đặt lịch khám"
+        },
+        {
+          "id": "lesson-12-phrase-05",
+          "phrase": "listen to my body",
+          "meaningVi": "lắng nghe cơ thể"
+        },
+        {
+          "id": "lesson-12-phrase-06",
+          "phrase": "find a healthy work-life balance",
+          "meaningVi": "tìm sự cân bằng công việc và cuộc sống"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "have been feeling + tính từ cho tình trạng kéo dài gần đây: I've been feeling tired. should + V cho lời khuyên thông thường."
+      },
+      "sampleAnswer": {
+        "questionEn": "What do you do to look after your well-being?",
+        "answerEn": "I try to get enough sleep and make time to relax after work. When I'm feeling stressed, I sometimes take a walk or talk to a friend. I also try not to ignore how I'm feeling. If I have a health concern, I prefer to speak to a qualified professional rather than guess what is wrong."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-12-dialogue-01",
+          "speaker": "A",
+          "textEn": "You look tired. Are you feeling all right?"
+        },
+        {
+          "id": "lesson-12-dialogue-02",
+          "speaker": "B",
+          "textEn": "I've been feeling a bit under the weather."
+        },
+        {
+          "id": "lesson-12-dialogue-03",
+          "speaker": "A",
+          "textEn": "Have you made an appointment?"
+        },
+        {
+          "id": "lesson-12-dialogue-04",
+          "speaker": "B",
+          "textEn": "Not yet, but I'll call the clinic."
+        },
+        {
+          "id": "lesson-12-dialogue-05",
+          "speaker": "A",
+          "textEn": "I hope you feel better soon."
+        },
+        {
+          "id": "lesson-12-dialogue-06",
+          "speaker": "B",
+          "textEn": "Thanks, I appreciate it."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-12-question-01",
+          "textEn": "What helps you relax after a busy day?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-12-question-02",
+          "textEn": "How do you maintain a balanced routine?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-12-question-03",
+          "textEn": "How do you communicate when you feel unwell?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-12-question-04",
+          "textEn": "What makes you feel energized?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-12-question-05",
+          "textEn": "How do you support a stressed friend?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-12-question-06",
+          "textEn": "Role-play: call a clinic to make an appointment.",
+          "type": "roleplay"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-13",
+      "number": 13,
+      "slug": "education-and-learning-english",
+      "titleEn": "Education & Learning English",
+      "titleVi": "Giáo dục và học tiếng Anh",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-13-vocab-01",
+          "word": "fluency",
+          "meaningVi": "độ trôi chảy",
+          "exampleEn": "I'm working on my fluency."
+        },
+        {
+          "id": "lesson-13-vocab-02",
+          "word": "accuracy",
+          "meaningVi": "độ chính xác",
+          "exampleEn": "Accuracy matters, but so does confidence."
+        },
+        {
+          "id": "lesson-13-vocab-03",
+          "word": "pronunciation",
+          "meaningVi": "phát âm",
+          "exampleEn": "I want clearer pronunciation."
+        },
+        {
+          "id": "lesson-13-vocab-04",
+          "word": "vocabulary",
+          "meaningVi": "vốn từ vựng",
+          "exampleEn": "I review new vocabulary every day."
+        },
+        {
+          "id": "lesson-13-vocab-05",
+          "word": "feedback",
+          "meaningVi": "phản hồi",
+          "exampleEn": "Constructive feedback helps me improve."
+        },
+        {
+          "id": "lesson-13-vocab-06",
+          "word": "self-study",
+          "meaningVi": "tự học",
+          "exampleEn": "Self-study works well for me."
+        },
+        {
+          "id": "lesson-13-vocab-07",
+          "word": "consistent",
+          "meaningVi": "đều đặn, nhất quán",
+          "exampleEn": "I'm trying to be more consistent."
+        },
+        {
+          "id": "lesson-13-vocab-08",
+          "word": "progress",
+          "meaningVi": "tiến bộ",
+          "exampleEn": "I've made noticeable progress."
+        },
+        {
+          "id": "lesson-13-vocab-09",
+          "word": "confidence",
+          "meaningVi": "sự tự tin",
+          "exampleEn": "Practice builds confidence."
+        },
+        {
+          "id": "lesson-13-vocab-10",
+          "word": "opportunity",
+          "meaningVi": "cơ hội",
+          "exampleEn": "I need more opportunities to speak."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-13-phrase-01",
+          "phrase": "put knowledge into practice",
+          "meaningVi": "đưa kiến thức vào thực hành"
+        },
+        {
+          "id": "lesson-13-phrase-02",
+          "phrase": "make mistakes without being afraid",
+          "meaningVi": "mắc lỗi mà không sợ hãi"
+        },
+        {
+          "id": "lesson-13-phrase-03",
+          "phrase": "learn at my own pace",
+          "meaningVi": "học theo tốc độ của mình"
+        },
+        {
+          "id": "lesson-13-phrase-04",
+          "phrase": "keep track of my progress",
+          "meaningVi": "theo dõi tiến bộ"
+        },
+        {
+          "id": "lesson-13-phrase-05",
+          "phrase": "express my ideas clearly",
+          "meaningVi": "diễn đạt ý tưởng rõ ràng"
+        },
+        {
+          "id": "lesson-13-phrase-06",
+          "phrase": "build an active vocabulary",
+          "meaningVi": "xây dựng vốn từ chủ động"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "spend time + V-ing: I spend time practicing English. have difficulty / struggle with + danh từ hoặc V-ing: I have difficulty finding the right words."
+      },
+      "sampleAnswer": {
+        "questionEn": "Why are you learning English?",
+        "answerEn": "I'm learning English mainly to communicate confidently in everyday life and at work. I've already studied grammar and vocabulary, but I sometimes struggle to express my ideas smoothly in real time. That's why I want more opportunities to speak. My plan is to practice regularly, receive constructive feedback and repeat my answers using new expressions."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-13-dialogue-01",
+          "speaker": "A",
+          "textEn": "What do you find hardest about English?"
+        },
+        {
+          "id": "lesson-13-dialogue-02",
+          "speaker": "B",
+          "textEn": "Speaking fluently without translating in my head."
+        },
+        {
+          "id": "lesson-13-dialogue-03",
+          "speaker": "A",
+          "textEn": "What are you doing to improve?"
+        },
+        {
+          "id": "lesson-13-dialogue-04",
+          "speaker": "B",
+          "textEn": "I'm having regular conversations and reviewing my mistakes."
+        },
+        {
+          "id": "lesson-13-dialogue-05",
+          "speaker": "A",
+          "textEn": "How do you measure your progress?"
+        },
+        {
+          "id": "lesson-13-dialogue-06",
+          "speaker": "B",
+          "textEn": "I record myself answering the same question every week."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-13-question-01",
+          "textEn": "Why do you want to improve your English?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-13-question-02",
+          "textEn": "What learning method works best for you?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-13-question-03",
+          "textEn": "What is your biggest speaking challenge?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-13-question-04",
+          "textEn": "Do you prefer self-study or classes?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-13-question-05",
+          "textEn": "How do you learn new vocabulary?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-13-question-06",
+          "textEn": "Describe your learning plan for the next month.",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-14",
+      "number": 14,
+      "slug": "work-and-career",
+      "titleEn": "Work & Career",
+      "titleVi": "Công việc và sự nghiệp",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-14-vocab-01",
+          "word": "career",
+          "meaningVi": "sự nghiệp",
+          "exampleEn": "I'm planning my next career move."
+        },
+        {
+          "id": "lesson-14-vocab-02",
+          "word": "position",
+          "meaningVi": "vị trí công việc",
+          "exampleEn": "She's applying for a new position."
+        },
+        {
+          "id": "lesson-14-vocab-03",
+          "word": "responsibility",
+          "meaningVi": "trách nhiệm",
+          "exampleEn": "My responsibilities include preparing reports."
+        },
+        {
+          "id": "lesson-14-vocab-04",
+          "word": "colleague",
+          "meaningVi": "đồng nghiệp",
+          "exampleEn": "I asked a colleague for advice."
+        },
+        {
+          "id": "lesson-14-vocab-05",
+          "word": "workload",
+          "meaningVi": "khối lượng công việc",
+          "exampleEn": "My workload varies from week to week."
+        },
+        {
+          "id": "lesson-14-vocab-06",
+          "word": "flexible",
+          "meaningVi": "linh hoạt",
+          "exampleEn": "I prefer flexible working hours."
+        },
+        {
+          "id": "lesson-14-vocab-07",
+          "word": "promotion",
+          "meaningVi": "thăng chức",
+          "exampleEn": "He received a promotion last year."
+        },
+        {
+          "id": "lesson-14-vocab-08",
+          "word": "achievement",
+          "meaningVi": "thành tựu",
+          "exampleEn": "I'm proud of this achievement."
+        },
+        {
+          "id": "lesson-14-vocab-09",
+          "word": "professional",
+          "meaningVi": "chuyên nghiệp",
+          "exampleEn": "She has a professional attitude."
+        },
+        {
+          "id": "lesson-14-vocab-10",
+          "word": "employer",
+          "meaningVi": "người hoặc tổ chức tuyển dụng",
+          "exampleEn": "I'm researching potential employers."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-14-phrase-01",
+          "phrase": "gain hands-on experience",
+          "meaningVi": "tích lũy kinh nghiệm thực tế"
+        },
+        {
+          "id": "lesson-14-phrase-02",
+          "phrase": "take on new responsibilities",
+          "meaningVi": "đảm nhận trách nhiệm mới"
+        },
+        {
+          "id": "lesson-14-phrase-03",
+          "phrase": "meet a deadline",
+          "meaningVi": "hoàn thành đúng hạn"
+        },
+        {
+          "id": "lesson-14-phrase-04",
+          "phrase": "work well under pressure",
+          "meaningVi": "làm việc tốt dưới áp lực"
+        },
+        {
+          "id": "lesson-14-phrase-05",
+          "phrase": "develop my professional skills",
+          "meaningVi": "phát triển kỹ năng nghề nghiệp"
+        },
+        {
+          "id": "lesson-14-phrase-06",
+          "phrase": "achieve a work-life balance",
+          "meaningVi": "đạt sự cân bằng công việc và cuộc sống"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "be responsible for + V-ing: I'm responsible for updating the website. look for = tìm kiếm; look forward to + V-ing = mong chờ."
+      },
+      "sampleAnswer": {
+        "questionEn": "What are you looking for in a job?",
+        "answerEn": "I'm looking for a position where I can develop my professional skills and gain hands-on experience. I value a supportive team and clear communication. Salary is important, but I also want opportunities to learn, take on new responsibilities and contribute to meaningful projects. In the long run, I hope to build a sustainable career."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-14-dialogue-01",
+          "speaker": "A",
+          "textEn": "How's your new job going?"
+        },
+        {
+          "id": "lesson-14-dialogue-02",
+          "speaker": "B",
+          "textEn": "Pretty well. I'm still getting used to the workload."
+        },
+        {
+          "id": "lesson-14-dialogue-03",
+          "speaker": "A",
+          "textEn": "What do you like most about it?"
+        },
+        {
+          "id": "lesson-14-dialogue-04",
+          "speaker": "B",
+          "textEn": "My colleagues are supportive, and I'm learning a lot."
+        },
+        {
+          "id": "lesson-14-dialogue-05",
+          "speaker": "A",
+          "textEn": "Is the schedule flexible?"
+        },
+        {
+          "id": "lesson-14-dialogue-06",
+          "speaker": "B",
+          "textEn": "Somewhat. We can start earlier if we need to."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-14-question-01",
+          "textEn": "What kind of work do you enjoy?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-14-question-02",
+          "textEn": "What motivates you professionally?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-14-question-03",
+          "textEn": "What is your ideal workplace?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-14-question-04",
+          "textEn": "How do you handle a heavy workload?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-14-question-05",
+          "textEn": "What skill do you want to develop?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-14-question-06",
+          "textEn": "Where do you see yourself in five years?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-15",
+      "number": 15,
+      "slug": "job-interviews",
+      "titleEn": "Job Interviews",
+      "titleVi": "Phỏng vấn xin việc",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-15-vocab-01",
+          "word": "qualification",
+          "meaningVi": "bằng cấp, năng lực",
+          "exampleEn": "My qualifications match the role."
+        },
+        {
+          "id": "lesson-15-vocab-02",
+          "word": "experience",
+          "meaningVi": "kinh nghiệm",
+          "exampleEn": "I have experience working with clients."
+        },
+        {
+          "id": "lesson-15-vocab-03",
+          "word": "candidate",
+          "meaningVi": "ứng viên",
+          "exampleEn": "The company is interviewing candidates."
+        },
+        {
+          "id": "lesson-15-vocab-04",
+          "word": "strength",
+          "meaningVi": "điểm mạnh",
+          "exampleEn": "Problem-solving is my biggest strength."
+        },
+        {
+          "id": "lesson-15-vocab-05",
+          "word": "weakness",
+          "meaningVi": "điểm cần cải thiện",
+          "exampleEn": "Public speaking is a weakness I'm working on."
+        },
+        {
+          "id": "lesson-15-vocab-06",
+          "word": "adaptable",
+          "meaningVi": "dễ thích nghi",
+          "exampleEn": "I'm adaptable in changing situations."
+        },
+        {
+          "id": "lesson-15-vocab-07",
+          "word": "reliable",
+          "meaningVi": "đáng tin cậy",
+          "exampleEn": "I try to be a reliable teammate."
+        },
+        {
+          "id": "lesson-15-vocab-08",
+          "word": "initiative",
+          "meaningVi": "sự chủ động",
+          "exampleEn": "She showed initiative during the project."
+        },
+        {
+          "id": "lesson-15-vocab-09",
+          "word": "challenge",
+          "meaningVi": "thử thách",
+          "exampleEn": "I learned a lot from that challenge."
+        },
+        {
+          "id": "lesson-15-vocab-10",
+          "word": "contribute",
+          "meaningVi": "đóng góp",
+          "exampleEn": "I'd like to contribute to the team."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-15-phrase-01",
+          "phrase": "walk you through my experience",
+          "meaningVi": "trình bày lần lượt kinh nghiệm của tôi"
+        },
+        {
+          "id": "lesson-15-phrase-02",
+          "phrase": "be a good fit for the role",
+          "meaningVi": "phù hợp với vị trí"
+        },
+        {
+          "id": "lesson-15-phrase-03",
+          "phrase": "take ownership of a task",
+          "meaningVi": "chịu trách nhiệm chủ động về nhiệm vụ"
+        },
+        {
+          "id": "lesson-15-phrase-04",
+          "phrase": "learn from constructive feedback",
+          "meaningVi": "học từ phản hồi mang tính xây dựng"
+        },
+        {
+          "id": "lesson-15-phrase-05",
+          "phrase": "come up with a solution",
+          "meaningVi": "nghĩ ra giải pháp"
+        },
+        {
+          "id": "lesson-15-phrase-06",
+          "phrase": "be eager to learn",
+          "meaningVi": "ham học hỏi"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Dùng STAR cho câu hỏi hành vi: Situation (bối cảnh), Task (nhiệm vụ), Action (hành động), Result (kết quả). Kể ví dụ thật bằng quá khứ đơn."
+      },
+      "sampleAnswer": {
+        "questionEn": "Tell me about a challenge you faced.",
+        "answerEn": "During a group project, we had a tight deadline and some tasks were unclear. I suggested that we list our priorities and divide the work based on each person's strengths. I took responsibility for my part and gave the team regular updates. We completed the project on time. The experience taught me the importance of clear communication and taking initiative."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-15-dialogue-01",
+          "speaker": "A",
+          "textEn": "Why are you interested in this role?"
+        },
+        {
+          "id": "lesson-15-dialogue-02",
+          "speaker": "B",
+          "textEn": "It offers a chance to apply my skills and keep learning."
+        },
+        {
+          "id": "lesson-15-dialogue-03",
+          "speaker": "A",
+          "textEn": "How do you handle feedback?"
+        },
+        {
+          "id": "lesson-15-dialogue-04",
+          "speaker": "B",
+          "textEn": "I listen carefully and ask questions if something is unclear."
+        },
+        {
+          "id": "lesson-15-dialogue-05",
+          "speaker": "A",
+          "textEn": "Do you have any questions for us?"
+        },
+        {
+          "id": "lesson-15-dialogue-06",
+          "speaker": "B",
+          "textEn": "Yes. What does success in this role look like during the first three months?"
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-15-question-01",
+          "textEn": "Tell me about yourself.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-15-question-02",
+          "textEn": "Why should we hire you?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-15-question-03",
+          "textEn": "What are your strengths and areas for improvement?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-15-question-04",
+          "textEn": "Tell me about a time you solved a problem.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-15-question-05",
+          "textEn": "How do you work with a team?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-15-question-06",
+          "textEn": "What questions would you ask the interviewer?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-16",
+      "number": 16,
+      "slug": "web-development-and-technology",
+      "titleEn": "Web Development & Technology",
+      "titleVi": "Lập trình web và công nghệ",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-16-vocab-01",
+          "word": "interface",
+          "meaningVi": "giao diện",
+          "exampleEn": "I worked on the user interface."
+        },
+        {
+          "id": "lesson-16-vocab-02",
+          "word": "feature",
+          "meaningVi": "tính năng",
+          "exampleEn": "We added a search feature."
+        },
+        {
+          "id": "lesson-16-vocab-03",
+          "word": "requirement",
+          "meaningVi": "yêu cầu",
+          "exampleEn": "I clarified the requirements first."
+        },
+        {
+          "id": "lesson-16-vocab-04",
+          "word": "bug",
+          "meaningVi": "lỗi phần mềm",
+          "exampleEn": "I found a bug in the form."
+        },
+        {
+          "id": "lesson-16-vocab-05",
+          "word": "debug",
+          "meaningVi": "gỡ lỗi",
+          "exampleEn": "I spent the afternoon debugging the code."
+        },
+        {
+          "id": "lesson-16-vocab-06",
+          "word": "responsive",
+          "meaningVi": "tương thích kích thước màn hình",
+          "exampleEn": "The website has a responsive layout."
+        },
+        {
+          "id": "lesson-16-vocab-07",
+          "word": "performance",
+          "meaningVi": "hiệu năng",
+          "exampleEn": "We improved the page performance."
+        },
+        {
+          "id": "lesson-16-vocab-08",
+          "word": "deploy",
+          "meaningVi": "triển khai",
+          "exampleEn": "We deployed the update yesterday."
+        },
+        {
+          "id": "lesson-16-vocab-09",
+          "word": "maintain",
+          "meaningVi": "bảo trì",
+          "exampleEn": "The team maintains several websites."
+        },
+        {
+          "id": "lesson-16-vocab-10",
+          "word": "collaborate",
+          "meaningVi": "cộng tác",
+          "exampleEn": "I collaborated with another developer."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-16-phrase-01",
+          "phrase": "work on the front end",
+          "meaningVi": "làm phần giao diện phía người dùng"
+        },
+        {
+          "id": "lesson-16-phrase-02",
+          "phrase": "build a website from scratch",
+          "meaningVi": "xây website từ đầu"
+        },
+        {
+          "id": "lesson-16-phrase-03",
+          "phrase": "identify the root cause",
+          "meaningVi": "tìm nguyên nhân gốc"
+        },
+        {
+          "id": "lesson-16-phrase-04",
+          "phrase": "break a problem into smaller steps",
+          "meaningVi": "chia vấn đề thành các bước nhỏ"
+        },
+        {
+          "id": "lesson-16-phrase-05",
+          "phrase": "review and improve the code",
+          "meaningVi": "rà soát và cải thiện mã"
+        },
+        {
+          "id": "lesson-16-phrase-06",
+          "phrase": "make the website user-friendly",
+          "meaningVi": "làm website dễ sử dụng"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Present perfect để cập nhật tiến độ: I've finished the layout. Past simple cho công việc đã làm cụ thể: I fixed the bug yesterday."
+      },
+      "sampleAnswer": {
+        "questionEn": "How do you approach a technical problem?",
+        "answerEn": "When I encounter a problem, I first try to reproduce it and understand what is happening. Then I break it into smaller steps and check possible causes. Once I find a solution, I test whether it works in different situations. If I still need help, I explain what I've already tried and ask a teammate for advice. This helps me improve both my technical and communication skills."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-16-dialogue-01",
+          "speaker": "A",
+          "textEn": "Could you give me an update on the website?"
+        },
+        {
+          "id": "lesson-16-dialogue-02",
+          "speaker": "B",
+          "textEn": "I've finished the layout, but I'm still working on the form."
+        },
+        {
+          "id": "lesson-16-dialogue-03",
+          "speaker": "A",
+          "textEn": "Is there anything blocking you?"
+        },
+        {
+          "id": "lesson-16-dialogue-04",
+          "speaker": "B",
+          "textEn": "Yes, I found a bug when users submit empty fields."
+        },
+        {
+          "id": "lesson-16-dialogue-05",
+          "speaker": "A",
+          "textEn": "When do you expect to have a fix?"
+        },
+        {
+          "id": "lesson-16-dialogue-06",
+          "speaker": "B",
+          "textEn": "I'll investigate it today and update you this afternoon."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-16-question-01",
+          "textEn": "What kind of websites do you want to build?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-16-question-02",
+          "textEn": "How would you explain a project to a nontechnical client?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-16-question-03",
+          "textEn": "Describe a bug and how you solved it.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-16-question-04",
+          "textEn": "How do you learn a new technology?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-16-question-05",
+          "textEn": "How do you handle changing requirements?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-16-question-06",
+          "textEn": "Give a one-minute project update.",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-17",
+      "number": 17,
+      "slug": "office-communication-and-teamwork",
+      "titleEn": "Office Communication & Teamwork",
+      "titleVi": "Giao tiếp công sở và làm việc nhóm",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-17-vocab-01",
+          "word": "agenda",
+          "meaningVi": "chương trình cuộc họp",
+          "exampleEn": "Let's go through the agenda."
+        },
+        {
+          "id": "lesson-17-vocab-02",
+          "word": "update",
+          "meaningVi": "thông tin cập nhật",
+          "exampleEn": "Can you give us a quick update?"
+        },
+        {
+          "id": "lesson-17-vocab-03",
+          "word": "clarify",
+          "meaningVi": "làm rõ",
+          "exampleEn": "Could you clarify this point?"
+        },
+        {
+          "id": "lesson-17-vocab-04",
+          "word": "proposal",
+          "meaningVi": "đề xuất",
+          "exampleEn": "We discussed her proposal."
+        },
+        {
+          "id": "lesson-17-vocab-05",
+          "word": "estimate",
+          "meaningVi": "ước tính",
+          "exampleEn": "I provided an initial estimate."
+        },
+        {
+          "id": "lesson-17-vocab-06",
+          "word": "approval",
+          "meaningVi": "sự phê duyệt",
+          "exampleEn": "We're waiting for approval."
+        },
+        {
+          "id": "lesson-17-vocab-07",
+          "word": "coordinate",
+          "meaningVi": "phối hợp",
+          "exampleEn": "I'll coordinate with the design team."
+        },
+        {
+          "id": "lesson-17-vocab-08",
+          "word": "delegate",
+          "meaningVi": "giao nhiệm vụ",
+          "exampleEn": "We need to delegate some tasks."
+        },
+        {
+          "id": "lesson-17-vocab-09",
+          "word": "misunderstanding",
+          "meaningVi": "hiểu lầm",
+          "exampleEn": "There was a minor misunderstanding."
+        },
+        {
+          "id": "lesson-17-vocab-10",
+          "word": "consensus",
+          "meaningVi": "sự đồng thuận",
+          "exampleEn": "We reached a consensus."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-17-phrase-01",
+          "phrase": "keep someone in the loop",
+          "meaningVi": "cập nhật thông tin thường xuyên cho ai"
+        },
+        {
+          "id": "lesson-17-phrase-02",
+          "phrase": "get back to someone",
+          "meaningVi": "phản hồi lại ai sau"
+        },
+        {
+          "id": "lesson-17-phrase-03",
+          "phrase": "be on the same page",
+          "meaningVi": "có cùng cách hiểu"
+        },
+        {
+          "id": "lesson-17-phrase-04",
+          "phrase": "follow up on a request",
+          "meaningVi": "theo dõi một yêu cầu"
+        },
+        {
+          "id": "lesson-17-phrase-05",
+          "phrase": "raise a concern",
+          "meaningVi": "nêu mối lo ngại"
+        },
+        {
+          "id": "lesson-17-phrase-06",
+          "phrase": "come to an agreement",
+          "meaningVi": "đi tới thỏa thuận"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "I see your point, but... phản biện lịch sự. Could we...? / What if we...? để đưa đề xuất."
+      },
+      "sampleAnswer": {
+        "questionEn": "What makes teamwork effective?",
+        "answerEn": "I think effective teamwork depends on clear communication, trust and shared goals. Everyone should understand their responsibilities and feel comfortable raising concerns. When something changes, it's important to keep the whole team in the loop. I also believe that disagreements can be useful if we discuss them respectfully and focus on finding the best solution."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-17-dialogue-01",
+          "speaker": "A",
+          "textEn": "Can we move the deadline to Thursday?"
+        },
+        {
+          "id": "lesson-17-dialogue-02",
+          "speaker": "B",
+          "textEn": "I understand the concern, but that may affect the testing schedule."
+        },
+        {
+          "id": "lesson-17-dialogue-03",
+          "speaker": "A",
+          "textEn": "What do you suggest instead?"
+        },
+        {
+          "id": "lesson-17-dialogue-04",
+          "speaker": "B",
+          "textEn": "We could prioritize the main features and finish the rest on Friday."
+        },
+        {
+          "id": "lesson-17-dialogue-05",
+          "speaker": "A",
+          "textEn": "That sounds reasonable."
+        },
+        {
+          "id": "lesson-17-dialogue-06",
+          "speaker": "B",
+          "textEn": "Great. I'll send a short summary so we're all on the same page."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-17-question-01",
+          "textEn": "How do you communicate with teammates?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-17-question-02",
+          "textEn": "What do you do when priorities change?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-17-question-03",
+          "textEn": "How would you disagree politely?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-17-question-04",
+          "textEn": "How do you handle unclear instructions?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-17-question-05",
+          "textEn": "What makes a meeting productive?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-17-question-06",
+          "textEn": "Role-play: negotiate a deadline with a colleague.",
+          "type": "roleplay"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-18",
+      "number": 18,
+      "slug": "social-media-and-digital-life",
+      "titleEn": "Social Media & Digital Life",
+      "titleVi": "Mạng xã hội và đời sống số",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-18-vocab-01",
+          "word": "platform",
+          "meaningVi": "nền tảng",
+          "exampleEn": "I use several social media platforms."
+        },
+        {
+          "id": "lesson-18-vocab-02",
+          "word": "content",
+          "meaningVi": "nội dung",
+          "exampleEn": "She creates educational content."
+        },
+        {
+          "id": "lesson-18-vocab-03",
+          "word": "scroll",
+          "meaningVi": "lướt",
+          "exampleEn": "I sometimes scroll through my feed."
+        },
+        {
+          "id": "lesson-18-vocab-04",
+          "word": "notification",
+          "meaningVi": "thông báo",
+          "exampleEn": "I turned off my notifications."
+        },
+        {
+          "id": "lesson-18-vocab-05",
+          "word": "privacy",
+          "meaningVi": "quyền riêng tư",
+          "exampleEn": "Online privacy matters to me."
+        },
+        {
+          "id": "lesson-18-vocab-06",
+          "word": "misinformation",
+          "meaningVi": "thông tin sai lệch",
+          "exampleEn": "Misinformation spreads quickly online."
+        },
+        {
+          "id": "lesson-18-vocab-07",
+          "word": "algorithm",
+          "meaningVi": "thuật toán",
+          "exampleEn": "The algorithm recommends similar posts."
+        },
+        {
+          "id": "lesson-18-vocab-08",
+          "word": "screen time",
+          "meaningVi": "thời gian dùng màn hình",
+          "exampleEn": "I'm trying to reduce my screen time."
+        },
+        {
+          "id": "lesson-18-vocab-09",
+          "word": "influencer",
+          "meaningVi": "người có ảnh hưởng",
+          "exampleEn": "Some influencers share helpful ideas."
+        },
+        {
+          "id": "lesson-18-vocab-10",
+          "word": "addictive",
+          "meaningVi": "gây cuốn hút khó dừng",
+          "exampleEn": "Short videos can feel addictive."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-18-phrase-01",
+          "phrase": "stay connected with friends",
+          "meaningVi": "giữ liên lạc với bạn bè"
+        },
+        {
+          "id": "lesson-18-phrase-02",
+          "phrase": "take a break from social media",
+          "meaningVi": "tạm nghỉ dùng mạng xã hội"
+        },
+        {
+          "id": "lesson-18-phrase-03",
+          "phrase": "verify information before sharing",
+          "meaningVi": "kiểm chứng thông tin trước khi chia sẻ"
+        },
+        {
+          "id": "lesson-18-phrase-04",
+          "phrase": "protect personal information",
+          "meaningVi": "bảo vệ thông tin cá nhân"
+        },
+        {
+          "id": "lesson-18-phrase-05",
+          "phrase": "use technology mindfully",
+          "meaningVi": "sử dụng công nghệ có ý thức"
+        },
+        {
+          "id": "lesson-18-phrase-06",
+          "phrase": "compare yourself to others",
+          "meaningVi": "so sánh bản thân với người khác"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "on the one hand... on the other hand... để trình bày hai mặt. rather than + V-ing/danh từ để nêu lựa chọn: reading rather than scrolling."
+      },
+      "sampleAnswer": {
+        "questionEn": "Is social media more helpful or harmful?",
+        "answerEn": "I think social media has both advantages and disadvantages. It helps us stay connected and discover interesting information. However, spending too much time scrolling can be distracting, and misinformation can spread easily. Personally, I try to follow useful content and take breaks when I need to focus. The key is to use it intentionally rather than let it control our time."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-18-dialogue-01",
+          "speaker": "A",
+          "textEn": "Have you seen that post everyone is sharing?"
+        },
+        {
+          "id": "lesson-18-dialogue-02",
+          "speaker": "B",
+          "textEn": "Not yet. Do you know whether the information is accurate?"
+        },
+        {
+          "id": "lesson-18-dialogue-03",
+          "speaker": "A",
+          "textEn": "I'm not sure."
+        },
+        {
+          "id": "lesson-18-dialogue-04",
+          "speaker": "B",
+          "textEn": "Let's check a reliable source before sharing it."
+        },
+        {
+          "id": "lesson-18-dialogue-05",
+          "speaker": "A",
+          "textEn": "Good idea. I sometimes forget to do that."
+        },
+        {
+          "id": "lesson-18-dialogue-06",
+          "speaker": "B",
+          "textEn": "Me too. It's easy to share things too quickly."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-18-question-01",
+          "textEn": "How often do you use social media?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-18-question-02",
+          "textEn": "What content do you find helpful?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-18-question-03",
+          "textEn": "What are its main drawbacks?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-18-question-04",
+          "textEn": "How can we protect our privacy online?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-18-question-05",
+          "textEn": "Should children have limits on screen time? Why?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-18-question-06",
+          "textEn": "How do you check whether information is reliable?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-19",
+      "number": 19,
+      "slug": "money-budgeting-and-spending",
+      "titleEn": "Money, Budgeting & Spending",
+      "titleVi": "Tiền bạc và chi tiêu",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-19-vocab-01",
+          "word": "budget",
+          "meaningVi": "ngân sách",
+          "exampleEn": "I set a monthly budget."
+        },
+        {
+          "id": "lesson-19-vocab-02",
+          "word": "expense",
+          "meaningVi": "khoản chi",
+          "exampleEn": "Transport is one of my regular expenses."
+        },
+        {
+          "id": "lesson-19-vocab-03",
+          "word": "income",
+          "meaningVi": "thu nhập",
+          "exampleEn": "I plan my spending around my income."
+        },
+        {
+          "id": "lesson-19-vocab-04",
+          "word": "savings",
+          "meaningVi": "tiền tiết kiệm",
+          "exampleEn": "I'm building up my savings."
+        },
+        {
+          "id": "lesson-19-vocab-05",
+          "word": "afford",
+          "meaningVi": "có đủ khả năng chi trả",
+          "exampleEn": "I can't afford that right now."
+        },
+        {
+          "id": "lesson-19-vocab-06",
+          "word": "essential",
+          "meaningVi": "thiết yếu",
+          "exampleEn": "Rent is an essential expense."
+        },
+        {
+          "id": "lesson-19-vocab-07",
+          "word": "impulse purchase",
+          "meaningVi": "mua sắm bốc đồng",
+          "exampleEn": "I try to avoid impulse purchases."
+        },
+        {
+          "id": "lesson-19-vocab-08",
+          "word": "subscription",
+          "meaningVi": "gói đăng ký định kỳ",
+          "exampleEn": "I review my subscriptions regularly."
+        },
+        {
+          "id": "lesson-19-vocab-09",
+          "word": "cost-effective",
+          "meaningVi": "hiệu quả về chi phí",
+          "exampleEn": "This seems like a cost-effective choice."
+        },
+        {
+          "id": "lesson-19-vocab-10",
+          "word": "investment",
+          "meaningVi": "khoản đầu tư",
+          "exampleEn": "I see language learning as an investment in myself."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-19-phrase-01",
+          "phrase": "set money aside",
+          "meaningVi": "để dành tiền"
+        },
+        {
+          "id": "lesson-19-phrase-02",
+          "phrase": "live within my means",
+          "meaningVi": "chi tiêu trong khả năng"
+        },
+        {
+          "id": "lesson-19-phrase-03",
+          "phrase": "get my money's worth",
+          "meaningVi": "nhận giá trị tương xứng số tiền"
+        },
+        {
+          "id": "lesson-19-phrase-04",
+          "phrase": "cut back on unnecessary spending",
+          "meaningVi": "giảm chi tiêu không cần thiết"
+        },
+        {
+          "id": "lesson-19-phrase-05",
+          "phrase": "compare the costs and benefits",
+          "meaningVi": "so sánh chi phí và lợi ích"
+        },
+        {
+          "id": "lesson-19-phrase-06",
+          "phrase": "be worth the money",
+          "meaningVi": "đáng tiền"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "spend money on + danh từ; pay for + danh từ; be worth + V-ing: The course is worth trying."
+      },
+      "sampleAnswer": {
+        "questionEn": "How do you decide whether a course is worth paying for?",
+        "answerEn": "I first think about my main goal and whether the course actually meets that need. For example, if I want to improve my speaking, I would look for plenty of conversation practice and useful feedback. I also compare the price with other options. If the course repeats things I already know, I might choose a more cost-effective way to practice."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-19-dialogue-01",
+          "speaker": "A",
+          "textEn": "Are you going to sign up for another course?"
+        },
+        {
+          "id": "lesson-19-dialogue-02",
+          "speaker": "B",
+          "textEn": "I'm still deciding. It's quite expensive."
+        },
+        {
+          "id": "lesson-19-dialogue-03",
+          "speaker": "A",
+          "textEn": "Does it offer what you need?"
+        },
+        {
+          "id": "lesson-19-dialogue-04",
+          "speaker": "B",
+          "textEn": "That's what I want to find out before paying."
+        },
+        {
+          "id": "lesson-19-dialogue-05",
+          "speaker": "A",
+          "textEn": "Maybe ask for a trial lesson."
+        },
+        {
+          "id": "lesson-19-dialogue-06",
+          "speaker": "B",
+          "textEn": "Good idea. I want to make sure it's worth the money."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-19-question-01",
+          "textEn": "What do you usually spend money on?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-19-question-02",
+          "textEn": "How do you decide what is worth buying?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-19-question-03",
+          "textEn": "What helps you avoid impulse purchases?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-19-question-04",
+          "textEn": "What is a useful investment in yourself?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-19-question-05",
+          "textEn": "Do you prefer saving or spending on experiences?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-19-question-06",
+          "textEn": "How would you compare two English courses?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-20",
+      "number": 20,
+      "slug": "culture-festivals-and-traditions",
+      "titleEn": "Culture, Festivals & Traditions",
+      "titleVi": "Văn hóa, lễ hội và truyền thống",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-20-vocab-01",
+          "word": "tradition",
+          "meaningVi": "truyền thống",
+          "exampleEn": "This tradition is passed down through generations."
+        },
+        {
+          "id": "lesson-20-vocab-02",
+          "word": "custom",
+          "meaningVi": "phong tục",
+          "exampleEn": "It's a common local custom."
+        },
+        {
+          "id": "lesson-20-vocab-03",
+          "word": "heritage",
+          "meaningVi": "di sản",
+          "exampleEn": "The town has a rich cultural heritage."
+        },
+        {
+          "id": "lesson-20-vocab-04",
+          "word": "celebration",
+          "meaningVi": "lễ kỷ niệm, lễ hội",
+          "exampleEn": "We joined the celebration."
+        },
+        {
+          "id": "lesson-20-vocab-05",
+          "word": "ceremony",
+          "meaningVi": "nghi lễ",
+          "exampleEn": "The ceremony was meaningful."
+        },
+        {
+          "id": "lesson-20-vocab-06",
+          "word": "festive",
+          "meaningVi": "mang không khí lễ hội",
+          "exampleEn": "The streets looked festive."
+        },
+        {
+          "id": "lesson-20-vocab-07",
+          "word": "hospitality",
+          "meaningVi": "lòng hiếu khách",
+          "exampleEn": "Visitors often appreciate local hospitality."
+        },
+        {
+          "id": "lesson-20-vocab-08",
+          "word": "diversity",
+          "meaningVi": "sự đa dạng",
+          "exampleEn": "Cultural diversity enriches society."
+        },
+        {
+          "id": "lesson-20-vocab-09",
+          "word": "identity",
+          "meaningVi": "bản sắc",
+          "exampleEn": "Language is part of cultural identity."
+        },
+        {
+          "id": "lesson-20-vocab-10",
+          "word": "preserve",
+          "meaningVi": "gìn giữ",
+          "exampleEn": "We want to preserve traditional crafts."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-20-phrase-01",
+          "phrase": "pass traditions down to younger generations",
+          "meaningVi": "truyền lại truyền thống cho thế hệ trẻ"
+        },
+        {
+          "id": "lesson-20-phrase-02",
+          "phrase": "celebrate a special occasion",
+          "meaningVi": "kỷ niệm một dịp đặc biệt"
+        },
+        {
+          "id": "lesson-20-phrase-03",
+          "phrase": "respect cultural differences",
+          "meaningVi": "tôn trọng khác biệt văn hóa"
+        },
+        {
+          "id": "lesson-20-phrase-04",
+          "phrase": "experience a different way of life",
+          "meaningVi": "trải nghiệm lối sống khác"
+        },
+        {
+          "id": "lesson-20-phrase-05",
+          "phrase": "bring families together",
+          "meaningVi": "gắn kết gia đình"
+        },
+        {
+          "id": "lesson-20-phrase-06",
+          "phrase": "broaden my horizons",
+          "meaningVi": "mở rộng tầm nhìn"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "used to + V cho thói quen trước đây: We used to celebrate at my grandparents' house. be used to + V-ing = quen với."
+      },
+      "sampleAnswer": {
+        "questionEn": "What do you enjoy most about Tet?",
+        "answerEn": "Tet is meaningful to me because it brings families together. Many people visit relatives, prepare special food and reflect on the past year. I enjoy the festive atmosphere and the chance to slow down. Traditions may change over time, but I hope younger generations continue to appreciate the values behind them."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-20-dialogue-01",
+          "speaker": "A",
+          "textEn": "What's a festival I should experience in Vietnam?"
+        },
+        {
+          "id": "lesson-20-dialogue-02",
+          "speaker": "B",
+          "textEn": "Tet is one of our most important celebrations."
+        },
+        {
+          "id": "lesson-20-dialogue-03",
+          "speaker": "A",
+          "textEn": "What do people usually do?"
+        },
+        {
+          "id": "lesson-20-dialogue-04",
+          "speaker": "B",
+          "textEn": "Many families gather, prepare food and visit relatives."
+        },
+        {
+          "id": "lesson-20-dialogue-05",
+          "speaker": "A",
+          "textEn": "Is there anything visitors should know?"
+        },
+        {
+          "id": "lesson-20-dialogue-06",
+          "speaker": "B",
+          "textEn": "It's helpful to ask about local customs and be respectful."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-20-question-01",
+          "textEn": "What festival is important to you?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-20-question-02",
+          "textEn": "How do people celebrate in your family?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-20-question-03",
+          "textEn": "What cultural differences have you noticed?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-20-question-04",
+          "textEn": "Should traditions change with time?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-20-question-05",
+          "textEn": "How can tourists be respectful?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-20-question-06",
+          "textEn": "What would you introduce about Vietnamese culture?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-21",
+      "number": 21,
+      "slug": "friends-invitations-and-social-plans",
+      "titleEn": "Friends, Invitations & Social Plans",
+      "titleVi": "Bạn bè, lời mời và kế hoạch",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-21-vocab-01",
+          "word": "available",
+          "meaningVi": "rảnh, có thể tham gia",
+          "exampleEn": "Are you available this evening?"
+        },
+        {
+          "id": "lesson-21-vocab-02",
+          "word": "catch-up",
+          "meaningVi": "buổi gặp trò chuyện cập nhật",
+          "exampleEn": "Let's have a catch-up soon."
+        },
+        {
+          "id": "lesson-21-vocab-03",
+          "word": "arrangement",
+          "meaningVi": "sắp xếp, kế hoạch",
+          "exampleEn": "We've made arrangements for Saturday."
+        },
+        {
+          "id": "lesson-21-vocab-04",
+          "word": "venue",
+          "meaningVi": "địa điểm tổ chức",
+          "exampleEn": "The venue is near the station."
+        },
+        {
+          "id": "lesson-21-vocab-05",
+          "word": "gathering",
+          "meaningVi": "buổi tụ họp",
+          "exampleEn": "We're having a small gathering."
+        },
+        {
+          "id": "lesson-21-vocab-06",
+          "word": "reschedule",
+          "meaningVi": "đổi lịch",
+          "exampleEn": "Could we reschedule our meeting?"
+        },
+        {
+          "id": "lesson-21-vocab-07",
+          "word": "cancel",
+          "meaningVi": "hủy",
+          "exampleEn": "We had to cancel because of the rain."
+        },
+        {
+          "id": "lesson-21-vocab-08",
+          "word": "spontaneous",
+          "meaningVi": "tự phát",
+          "exampleEn": "I enjoy spontaneous plans."
+        },
+        {
+          "id": "lesson-21-vocab-09",
+          "word": "thoughtful",
+          "meaningVi": "chu đáo",
+          "exampleEn": "That was a thoughtful invitation."
+        },
+        {
+          "id": "lesson-21-vocab-10",
+          "word": "awkward",
+          "meaningVi": "ngượng ngùng",
+          "exampleEn": "It felt awkward at first."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-21-phrase-01",
+          "phrase": "Would you like to join us?",
+          "meaningVi": "Bạn có muốn tham gia với chúng tôi không?"
+        },
+        {
+          "id": "lesson-21-phrase-02",
+          "phrase": "be up for something",
+          "meaningVi": "hứng thú, sẵn sàng tham gia"
+        },
+        {
+          "id": "lesson-21-phrase-03",
+          "phrase": "I'm afraid I can't make it.",
+          "meaningVi": "Tiếc là tôi không thể đến được."
+        },
+        {
+          "id": "lesson-21-phrase-04",
+          "phrase": "rain check",
+          "meaningVi": "hẹn dịp khác"
+        },
+        {
+          "id": "lesson-21-phrase-05",
+          "phrase": "let's meet halfway",
+          "meaningVi": "gặp ở điểm giữa, tìm thỏa hiệp"
+        },
+        {
+          "id": "lesson-21-phrase-06",
+          "phrase": "keep in touch",
+          "meaningVi": "giữ liên lạc"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Would you like to + V? lời mời lịch sự. How about + V-ing? gợi ý. I'm afraid... giúp từ chối nhẹ nhàng."
+      },
+      "sampleAnswer": {
+        "questionEn": "How do you maintain friendships when you're busy?",
+        "answerEn": "I try to keep in touch even when I don't have much free time. Sometimes a short message or a quick phone call is enough to show that I care. I also make plans in advance when possible. For me, friendship isn't about meeting every day; it's about being reliable and making an effort to stay connected."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-21-dialogue-01",
+          "speaker": "A",
+          "textEn": "Are you up for coffee this Saturday?"
+        },
+        {
+          "id": "lesson-21-dialogue-02",
+          "speaker": "B",
+          "textEn": "I'd love to, but I'm afraid I can't make it that afternoon."
+        },
+        {
+          "id": "lesson-21-dialogue-03",
+          "speaker": "A",
+          "textEn": "No worries. How about Sunday morning?"
+        },
+        {
+          "id": "lesson-21-dialogue-04",
+          "speaker": "B",
+          "textEn": "That works for me. Shall we meet at ten?"
+        },
+        {
+          "id": "lesson-21-dialogue-05",
+          "speaker": "A",
+          "textEn": "Perfect. I'll send you the location."
+        },
+        {
+          "id": "lesson-21-dialogue-06",
+          "speaker": "B",
+          "textEn": "Great, see you then!"
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-21-question-01",
+          "textEn": "How do you usually spend time with friends?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-21-question-02",
+          "textEn": "Do you prefer planned or spontaneous activities?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-21-question-03",
+          "textEn": "How do you decline an invitation politely?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-21-question-04",
+          "textEn": "How do you keep in touch with old friends?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-21-question-05",
+          "textEn": "Describe a memorable gathering.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-21-question-06",
+          "textEn": "Role-play: invite a friend and agree on a time.",
+          "type": "roleplay"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-22",
+      "number": 22,
+      "slug": "communication-opinions-and-debates",
+      "titleEn": "Communication, Opinions & Debates",
+      "titleVi": "Diễn đạt quan điểm và tranh luận",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-22-vocab-01",
+          "word": "perspective",
+          "meaningVi": "góc nhìn",
+          "exampleEn": "I understand your perspective."
+        },
+        {
+          "id": "lesson-22-vocab-02",
+          "word": "assumption",
+          "meaningVi": "giả định",
+          "exampleEn": "That may be an incorrect assumption."
+        },
+        {
+          "id": "lesson-22-vocab-03",
+          "word": "evidence",
+          "meaningVi": "bằng chứng",
+          "exampleEn": "We need more evidence."
+        },
+        {
+          "id": "lesson-22-vocab-04",
+          "word": "convincing",
+          "meaningVi": "thuyết phục",
+          "exampleEn": "That's a convincing argument."
+        },
+        {
+          "id": "lesson-22-vocab-05",
+          "word": "balanced",
+          "meaningVi": "cân bằng",
+          "exampleEn": "I try to give a balanced opinion."
+        },
+        {
+          "id": "lesson-22-vocab-06",
+          "word": "relevant",
+          "meaningVi": "liên quan",
+          "exampleEn": "That's a relevant point."
+        },
+        {
+          "id": "lesson-22-vocab-07",
+          "word": "respectful",
+          "meaningVi": "tôn trọng",
+          "exampleEn": "We can have a respectful discussion."
+        },
+        {
+          "id": "lesson-22-vocab-08",
+          "word": "disagree",
+          "meaningVi": "không đồng ý",
+          "exampleEn": "I respectfully disagree."
+        },
+        {
+          "id": "lesson-22-vocab-09",
+          "word": "clarification",
+          "meaningVi": "sự làm rõ",
+          "exampleEn": "Could I ask for clarification?"
+        },
+        {
+          "id": "lesson-22-vocab-10",
+          "word": "compromise",
+          "meaningVi": "sự thỏa hiệp",
+          "exampleEn": "We should look for a compromise."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-22-phrase-01",
+          "phrase": "from my point of view",
+          "meaningVi": "theo quan điểm của tôi"
+        },
+        {
+          "id": "lesson-22-phrase-02",
+          "phrase": "I see where you're coming from.",
+          "meaningVi": "Tôi hiểu vì sao bạn nghĩ như vậy."
+        },
+        {
+          "id": "lesson-22-phrase-03",
+          "phrase": "to a certain extent",
+          "meaningVi": "ở một mức độ nhất định"
+        },
+        {
+          "id": "lesson-22-phrase-04",
+          "phrase": "one possible explanation is that",
+          "meaningVi": "một cách giải thích có thể là"
+        },
+        {
+          "id": "lesson-22-phrase-05",
+          "phrase": "that being said",
+          "meaningVi": "nói vậy nhưng"
+        },
+        {
+          "id": "lesson-22-phrase-06",
+          "phrase": "could you elaborate on that?",
+          "meaningVi": "bạn có thể nói rõ hơn không?"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "because + mệnh đề; because of + danh từ. whereas nối hai ý đối lập. I tend to think... diễn đạt quan điểm mềm hơn."
+      },
+      "sampleAnswer": {
+        "questionEn": "Is it better to learn alone or with others?",
+        "answerEn": "From my point of view, both methods can be effective depending on the goal. Self-study allows people to learn at their own pace, whereas learning with others provides interaction and feedback. Personally, I prefer a combination of the two. That being said, if a class offers very little practice, studying independently may be a better use of my time."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-22-dialogue-01",
+          "speaker": "A",
+          "textEn": "I think online learning is always better."
+        },
+        {
+          "id": "lesson-22-dialogue-02",
+          "speaker": "B",
+          "textEn": "I see where you're coming from, but it depends on the subject."
+        },
+        {
+          "id": "lesson-22-dialogue-03",
+          "speaker": "A",
+          "textEn": "What do you mean?"
+        },
+        {
+          "id": "lesson-22-dialogue-04",
+          "speaker": "B",
+          "textEn": "Some skills benefit from face-to-face interaction."
+        },
+        {
+          "id": "lesson-22-dialogue-05",
+          "speaker": "A",
+          "textEn": "That's a fair point."
+        },
+        {
+          "id": "lesson-22-dialogue-06",
+          "speaker": "B",
+          "textEn": "Perhaps a combination would work best."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-22-question-01",
+          "textEn": "Is online learning better than in-person learning?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-22-question-02",
+          "textEn": "Should people work from home more often?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-22-question-03",
+          "textEn": "Is technology making communication easier?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-22-question-04",
+          "textEn": "What makes an argument convincing?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-22-question-05",
+          "textEn": "How can people disagree respectfully?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-22-question-06",
+          "textEn": "Choose a topic and defend both sides.",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-23",
+      "number": 23,
+      "slug": "personal-growth-and-future-goals",
+      "titleEn": "Personal Growth & Future Goals",
+      "titleVi": "Phát triển bản thân và mục tiêu",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-23-vocab-01",
+          "word": "mindset",
+          "meaningVi": "tư duy",
+          "exampleEn": "A positive mindset helps me keep trying."
+        },
+        {
+          "id": "lesson-23-vocab-02",
+          "word": "motivation",
+          "meaningVi": "động lực",
+          "exampleEn": "My motivation comes from my goals."
+        },
+        {
+          "id": "lesson-23-vocab-03",
+          "word": "discipline",
+          "meaningVi": "tính kỷ luật",
+          "exampleEn": "Discipline helps me stay consistent."
+        },
+        {
+          "id": "lesson-23-vocab-04",
+          "word": "resilience",
+          "meaningVi": "khả năng vượt qua khó khăn",
+          "exampleEn": "Challenges can build resilience."
+        },
+        {
+          "id": "lesson-23-vocab-05",
+          "word": "setback",
+          "meaningVi": "trở ngại, bước lùi",
+          "exampleEn": "I learned from a recent setback."
+        },
+        {
+          "id": "lesson-23-vocab-06",
+          "word": "milestone",
+          "meaningVi": "cột mốc",
+          "exampleEn": "Finishing the course was a milestone."
+        },
+        {
+          "id": "lesson-23-vocab-07",
+          "word": "ambitious",
+          "meaningVi": "có hoài bão",
+          "exampleEn": "I have ambitious goals for my future."
+        },
+        {
+          "id": "lesson-23-vocab-08",
+          "word": "realistic",
+          "meaningVi": "thực tế",
+          "exampleEn": "I set realistic goals."
+        },
+        {
+          "id": "lesson-23-vocab-09",
+          "word": "reflection",
+          "meaningVi": "sự suy ngẫm",
+          "exampleEn": "Weekly reflection helps me improve."
+        },
+        {
+          "id": "lesson-23-vocab-10",
+          "word": "adapt",
+          "meaningVi": "thích nghi",
+          "exampleEn": "I'm learning to adapt to change."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-23-phrase-01",
+          "phrase": "set achievable goals",
+          "meaningVi": "đặt mục tiêu có thể đạt được"
+        },
+        {
+          "id": "lesson-23-phrase-02",
+          "phrase": "push myself out of my comfort zone",
+          "meaningVi": "thúc đẩy bản thân bước ra vùng an toàn"
+        },
+        {
+          "id": "lesson-23-phrase-03",
+          "phrase": "learn from failure",
+          "meaningVi": "học từ thất bại"
+        },
+        {
+          "id": "lesson-23-phrase-04",
+          "phrase": "stay committed to a goal",
+          "meaningVi": "kiên trì với mục tiêu"
+        },
+        {
+          "id": "lesson-23-phrase-05",
+          "phrase": "make gradual progress",
+          "meaningVi": "tiến bộ từng bước"
+        },
+        {
+          "id": "lesson-23-phrase-06",
+          "phrase": "look back on my achievements",
+          "meaningVi": "nhìn lại những thành tựu"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "plan / hope / aim + to V: I aim to improve my fluency. If + hiện tại, will + V cho khả năng tương lai."
+      },
+      "sampleAnswer": {
+        "questionEn": "What is a personal goal you are working toward?",
+        "answerEn": "One of my main goals is to become a more confident English speaker. I used to focus mainly on studying vocabulary and grammar, but now I want to put that knowledge into practice. I'm setting achievable goals, such as speaking for a few minutes every day. Progress may be gradual, but I believe consistency will help me develop confidence over time."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-23-dialogue-01",
+          "speaker": "A",
+          "textEn": "What keeps you motivated?"
+        },
+        {
+          "id": "lesson-23-dialogue-02",
+          "speaker": "B",
+          "textEn": "Seeing small improvements gives me confidence."
+        },
+        {
+          "id": "lesson-23-dialogue-03",
+          "speaker": "A",
+          "textEn": "What do you do when you feel stuck?"
+        },
+        {
+          "id": "lesson-23-dialogue-04",
+          "speaker": "B",
+          "textEn": "I adjust my plan and focus on one achievable step."
+        },
+        {
+          "id": "lesson-23-dialogue-05",
+          "speaker": "A",
+          "textEn": "Do you ever feel discouraged?"
+        },
+        {
+          "id": "lesson-23-dialogue-06",
+          "speaker": "B",
+          "textEn": "Of course, but I try to treat setbacks as learning opportunities."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-23-question-01",
+          "textEn": "What is your biggest goal right now?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-23-question-02",
+          "textEn": "What motivates you when you feel discouraged?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-23-question-03",
+          "textEn": "What have you learned from a setback?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-23-question-04",
+          "textEn": "How do you measure personal progress?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-23-question-05",
+          "textEn": "What skill would you like to master?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-23-question-06",
+          "textEn": "Describe your ideal life in five years.",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-24",
+      "number": 24,
+      "slug": "society-volunteering-and-community",
+      "titleEn": "Society, Volunteering & Community",
+      "titleVi": "Xã hội, tình nguyện và cộng đồng",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-24-vocab-01",
+          "word": "volunteer",
+          "meaningVi": "tình nguyện viên; tình nguyện",
+          "exampleEn": "I volunteered at a local event."
+        },
+        {
+          "id": "lesson-24-vocab-02",
+          "word": "community",
+          "meaningVi": "cộng đồng",
+          "exampleEn": "The project supports the local community."
+        },
+        {
+          "id": "lesson-24-vocab-03",
+          "word": "charity",
+          "meaningVi": "tổ chức từ thiện",
+          "exampleEn": "We collected donations for a charity."
+        },
+        {
+          "id": "lesson-24-vocab-04",
+          "word": "donation",
+          "meaningVi": "khoản quyên góp",
+          "exampleEn": "Every donation can help."
+        },
+        {
+          "id": "lesson-24-vocab-05",
+          "word": "initiative",
+          "meaningVi": "sáng kiến",
+          "exampleEn": "The students launched an initiative."
+        },
+        {
+          "id": "lesson-24-vocab-06",
+          "word": "inclusion",
+          "meaningVi": "sự hòa nhập",
+          "exampleEn": "Inclusion matters in education."
+        },
+        {
+          "id": "lesson-24-vocab-07",
+          "word": "empathy",
+          "meaningVi": "sự đồng cảm",
+          "exampleEn": "Volunteering can help develop empathy."
+        },
+        {
+          "id": "lesson-24-vocab-08",
+          "word": "awareness",
+          "meaningVi": "nhận thức",
+          "exampleEn": "The campaign raises awareness."
+        },
+        {
+          "id": "lesson-24-vocab-09",
+          "word": "accessible",
+          "meaningVi": "dễ tiếp cận",
+          "exampleEn": "Education should be accessible."
+        },
+        {
+          "id": "lesson-24-vocab-10",
+          "word": "impact",
+          "meaningVi": "tác động",
+          "exampleEn": "We hope to make a positive impact."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-24-phrase-01",
+          "phrase": "give back to the community",
+          "meaningVi": "đóng góp lại cho cộng đồng"
+        },
+        {
+          "id": "lesson-24-phrase-02",
+          "phrase": "make a meaningful difference",
+          "meaningVi": "tạo sự khác biệt có ý nghĩa"
+        },
+        {
+          "id": "lesson-24-phrase-03",
+          "phrase": "support people in need",
+          "meaningVi": "hỗ trợ người gặp khó khăn"
+        },
+        {
+          "id": "lesson-24-phrase-04",
+          "phrase": "raise funds for a cause",
+          "meaningVi": "gây quỹ vì một mục đích"
+        },
+        {
+          "id": "lesson-24-phrase-05",
+          "phrase": "create equal opportunities",
+          "meaningVi": "tạo cơ hội bình đẳng"
+        },
+        {
+          "id": "lesson-24-phrase-06",
+          "phrase": "turn awareness into action",
+          "meaningVi": "biến nhận thức thành hành động"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "help + người + (to) V: help people learn; aim to + V chỉ mục tiêu; so that + mệnh đề chỉ mục đích."
+      },
+      "sampleAnswer": {
+        "questionEn": "Why is volunteering important?",
+        "answerEn": "I believe volunteering gives us an opportunity to understand other people's experiences and contribute to the community. It doesn't always require money; giving time, sharing skills or listening to someone can also be valuable. Ideally, volunteer projects should respond to real needs and involve the people they aim to support. That way, kindness can become meaningful and lasting action."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-24-dialogue-01",
+          "speaker": "A",
+          "textEn": "Are you interested in joining our community project?"
+        },
+        {
+          "id": "lesson-24-dialogue-02",
+          "speaker": "B",
+          "textEn": "Yes, what kind of support do you need?"
+        },
+        {
+          "id": "lesson-24-dialogue-03",
+          "speaker": "A",
+          "textEn": "We're organizing a free digital skills workshop."
+        },
+        {
+          "id": "lesson-24-dialogue-04",
+          "speaker": "B",
+          "textEn": "I could help people practice using basic online tools."
+        },
+        {
+          "id": "lesson-24-dialogue-05",
+          "speaker": "A",
+          "textEn": "That would be great. Can you join us on Saturday?"
+        },
+        {
+          "id": "lesson-24-dialogue-06",
+          "speaker": "B",
+          "textEn": "I'll check my schedule and let you know."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-24-question-01",
+          "textEn": "Have you ever volunteered?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-24-question-02",
+          "textEn": "What social issue matters to you?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-24-question-03",
+          "textEn": "How can young people support their community?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-24-question-04",
+          "textEn": "What makes a charity project effective?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-24-question-05",
+          "textEn": "How can technology improve access to education?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-24-question-06",
+          "textEn": "Describe a community project you would like to start.",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-25",
+      "number": 25,
+      "slug": "public-speaking-and-beauty-pageant-interview",
+      "titleEn": "Public Speaking & Beauty Pageant Interview",
+      "titleVi": "Thuyết trình và ứng xử hoa hậu",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-25-vocab-01",
+          "word": "purpose",
+          "meaningVi": "mục đích",
+          "exampleEn": "I want to speak with a clear purpose."
+        },
+        {
+          "id": "lesson-25-vocab-02",
+          "word": "authentic",
+          "meaningVi": "chân thực",
+          "exampleEn": "An authentic story connects with people."
+        },
+        {
+          "id": "lesson-25-vocab-03",
+          "word": "poise",
+          "meaningVi": "phong thái điềm tĩnh",
+          "exampleEn": "She answered with poise."
+        },
+        {
+          "id": "lesson-25-vocab-04",
+          "word": "advocacy",
+          "meaningVi": "hoạt động lên tiếng vì một vấn đề",
+          "exampleEn": "Her advocacy focuses on education."
+        },
+        {
+          "id": "lesson-25-vocab-05",
+          "word": "empower",
+          "meaningVi": "trao quyền, tiếp sức",
+          "exampleEn": "Education can empower young people."
+        },
+        {
+          "id": "lesson-25-vocab-06",
+          "word": "compassion",
+          "meaningVi": "lòng trắc ẩn",
+          "exampleEn": "Compassion should guide our actions."
+        },
+        {
+          "id": "lesson-25-vocab-07",
+          "word": "representation",
+          "meaningVi": "sự đại diện",
+          "exampleEn": "Representation is a responsibility."
+        },
+        {
+          "id": "lesson-25-vocab-08",
+          "word": "integrity",
+          "meaningVi": "sự chính trực",
+          "exampleEn": "Integrity matters more than appearances."
+        },
+        {
+          "id": "lesson-25-vocab-09",
+          "word": "initiative",
+          "meaningVi": "sáng kiến",
+          "exampleEn": "She started a community initiative."
+        },
+        {
+          "id": "lesson-25-vocab-10",
+          "word": "inspire",
+          "meaningVi": "truyền cảm hứng",
+          "exampleEn": "I hope to inspire others."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-25-phrase-01",
+          "phrase": "use my voice for a meaningful cause",
+          "meaningVi": "dùng tiếng nói vì một mục đích ý nghĩa"
+        },
+        {
+          "id": "lesson-25-phrase-02",
+          "phrase": "lead by example",
+          "meaningVi": "dẫn dắt bằng hành động"
+        },
+        {
+          "id": "lesson-25-phrase-03",
+          "phrase": "stay true to my values",
+          "meaningVi": "trung thành với giá trị của bản thân"
+        },
+        {
+          "id": "lesson-25-phrase-04",
+          "phrase": "turn compassion into action",
+          "meaningVi": "biến lòng trắc ẩn thành hành động"
+        },
+        {
+          "id": "lesson-25-phrase-05",
+          "phrase": "make beauty meaningful",
+          "meaningVi": "làm cho vẻ đẹp có ý nghĩa"
+        },
+        {
+          "id": "lesson-25-phrase-06",
+          "phrase": "embrace my imperfections",
+          "meaningVi": "chấp nhận những điểm chưa hoàn hảo"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "To me, ... nêu định nghĩa cá nhân; not only... but also... mở rộng ý; For instance... đưa ví dụ. Chỉ kể trải nghiệm thật, không học thuộc cứng nhắc."
+      },
+      "sampleAnswer": {
+        "questionEn": "What does beauty with purpose mean to you?",
+        "answerEn": "To me, beauty with purpose means using what we have to make a positive difference in other people's lives. It goes beyond appearance and includes compassion, integrity and action. For instance, someone who shares useful knowledge or supports a community project can bring real value to others. I believe true confidence comes not only from how we present ourselves, but also from how we contribute."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-25-dialogue-01",
+          "speaker": "A",
+          "textEn": "What quality do you value most in a leader?"
+        },
+        {
+          "id": "lesson-25-dialogue-02",
+          "speaker": "B",
+          "textEn": "I value empathy because a good leader needs to understand others."
+        },
+        {
+          "id": "lesson-25-dialogue-03",
+          "speaker": "A",
+          "textEn": "How would you demonstrate that quality?"
+        },
+        {
+          "id": "lesson-25-dialogue-04",
+          "speaker": "B",
+          "textEn": "I would listen to people's needs before proposing a solution."
+        },
+        {
+          "id": "lesson-25-dialogue-05",
+          "speaker": "A",
+          "textEn": "What would you hope to achieve?"
+        },
+        {
+          "id": "lesson-25-dialogue-06",
+          "speaker": "B",
+          "textEn": "I'd hope to create opportunities that make a practical difference."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-25-question-01",
+          "textEn": "Why do you want to take part in a pageant?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-25-question-02",
+          "textEn": "What does confidence mean to you?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-25-question-03",
+          "textEn": "How can young women inspire change?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-25-question-04",
+          "textEn": "What issue would you advocate for and why?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-25-question-05",
+          "textEn": "What would you say to someone who doubts themselves?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-25-question-06",
+          "textEn": "How would you respond to criticism gracefully?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-26",
+      "number": 26,
+      "slug": "problems-emergencies-and-requests-for-help",
+      "titleEn": "Problems, Emergencies & Requests for Help",
+      "titleVi": "Sự cố và yêu cầu trợ giúp",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-26-vocab-01",
+          "word": "urgent",
+          "meaningVi": "khẩn cấp",
+          "exampleEn": "I need urgent assistance."
+        },
+        {
+          "id": "lesson-26-vocab-02",
+          "word": "assistance",
+          "meaningVi": "sự trợ giúp",
+          "exampleEn": "Could you offer some assistance?"
+        },
+        {
+          "id": "lesson-26-vocab-03",
+          "word": "missing",
+          "meaningVi": "bị mất, thất lạc",
+          "exampleEn": "My bag is missing."
+        },
+        {
+          "id": "lesson-26-vocab-04",
+          "word": "damage",
+          "meaningVi": "hư hại",
+          "exampleEn": "There is some damage to my luggage."
+        },
+        {
+          "id": "lesson-26-vocab-05",
+          "word": "report",
+          "meaningVi": "báo cáo, trình báo",
+          "exampleEn": "I'd like to report a lost item."
+        },
+        {
+          "id": "lesson-26-vocab-06",
+          "word": "repair",
+          "meaningVi": "sửa chữa",
+          "exampleEn": "My phone needs a repair."
+        },
+        {
+          "id": "lesson-26-vocab-07",
+          "word": "replacement",
+          "meaningVi": "vật thay thế",
+          "exampleEn": "Can I get a replacement?"
+        },
+        {
+          "id": "lesson-26-vocab-08",
+          "word": "details",
+          "meaningVi": "chi tiết",
+          "exampleEn": "Could you give me more details?"
+        },
+        {
+          "id": "lesson-26-vocab-09",
+          "word": "available",
+          "meaningVi": "có sẵn",
+          "exampleEn": "Is anyone available to help?"
+        },
+        {
+          "id": "lesson-26-vocab-10",
+          "word": "resolve",
+          "meaningVi": "giải quyết",
+          "exampleEn": "I hope we can resolve the issue soon."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-26-phrase-01",
+          "phrase": "ask for help",
+          "meaningVi": "nhờ trợ giúp"
+        },
+        {
+          "id": "lesson-26-phrase-02",
+          "phrase": "explain what happened",
+          "meaningVi": "giải thích chuyện đã xảy ra"
+        },
+        {
+          "id": "lesson-26-phrase-03",
+          "phrase": "get in touch with customer support",
+          "meaningVi": "liên hệ bộ phận hỗ trợ"
+        },
+        {
+          "id": "lesson-26-phrase-04",
+          "phrase": "have something checked",
+          "meaningVi": "nhờ kiểm tra thứ gì"
+        },
+        {
+          "id": "lesson-26-phrase-05",
+          "phrase": "stay calm under pressure",
+          "meaningVi": "giữ bình tĩnh dưới áp lực"
+        },
+        {
+          "id": "lesson-26-phrase-06",
+          "phrase": "find a way to resolve the issue",
+          "meaningVi": "tìm cách giải quyết vấn đề"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "I seem to have + past participle: I seem to have lost my key. Could you help me...? là lời yêu cầu trợ giúp lịch sự."
+      },
+      "sampleAnswer": {
+        "questionEn": "How do you deal with an unexpected problem?",
+        "answerEn": "I try to stay calm and understand what has happened before making a decision. If I cannot resolve the issue myself, I ask someone who has the right experience or authority to help. I explain the situation clearly and provide any relevant details. I think clear communication is especially important when something goes wrong."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-26-dialogue-01",
+          "speaker": "A",
+          "textEn": "Excuse me, I think I've left my bag here."
+        },
+        {
+          "id": "lesson-26-dialogue-02",
+          "speaker": "B",
+          "textEn": "When did you last see it?"
+        },
+        {
+          "id": "lesson-26-dialogue-03",
+          "speaker": "A",
+          "textEn": "About twenty minutes ago, near the entrance."
+        },
+        {
+          "id": "lesson-26-dialogue-04",
+          "speaker": "B",
+          "textEn": "Could you describe it?"
+        },
+        {
+          "id": "lesson-26-dialogue-05",
+          "speaker": "A",
+          "textEn": "It's a small black backpack."
+        },
+        {
+          "id": "lesson-26-dialogue-06",
+          "speaker": "B",
+          "textEn": "I'll check with the lost-and-found desk."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-26-question-01",
+          "textEn": "What do you do when you lose something?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-26-question-02",
+          "textEn": "How would you ask for help in an unfamiliar place?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-26-question-03",
+          "textEn": "Describe a problem you solved calmly.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-26-question-04",
+          "textEn": "How do you explain an issue to customer support?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-26-question-05",
+          "textEn": "What details are useful when reporting a lost item?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-26-question-06",
+          "textEn": "Role-play: report a missing bag at a reception desk.",
+          "type": "roleplay"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-27",
+      "number": 27,
+      "slug": "feelings-personality-and-mental-strength",
+      "titleEn": "Feelings, Personality & Mental Strength",
+      "titleVi": "Cảm xúc, tính cách và tinh thần",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-27-vocab-01",
+          "word": "overwhelmed",
+          "meaningVi": "cảm thấy quá tải",
+          "exampleEn": "I felt overwhelmed by the workload."
+        },
+        {
+          "id": "lesson-27-vocab-02",
+          "word": "frustrated",
+          "meaningVi": "bực bội",
+          "exampleEn": "I get frustrated when things don't work."
+        },
+        {
+          "id": "lesson-27-vocab-03",
+          "word": "relieved",
+          "meaningVi": "nhẹ nhõm",
+          "exampleEn": "I was relieved to hear the news."
+        },
+        {
+          "id": "lesson-27-vocab-04",
+          "word": "grateful",
+          "meaningVi": "biết ơn",
+          "exampleEn": "I'm grateful for your support."
+        },
+        {
+          "id": "lesson-27-vocab-05",
+          "word": "anxious",
+          "meaningVi": "lo lắng",
+          "exampleEn": "I feel anxious before interviews."
+        },
+        {
+          "id": "lesson-27-vocab-06",
+          "word": "optimistic",
+          "meaningVi": "lạc quan",
+          "exampleEn": "I'm optimistic about the future."
+        },
+        {
+          "id": "lesson-27-vocab-07",
+          "word": "considerate",
+          "meaningVi": "biết nghĩ cho người khác",
+          "exampleEn": "She's a considerate friend."
+        },
+        {
+          "id": "lesson-27-vocab-08",
+          "word": "patient",
+          "meaningVi": "kiên nhẫn",
+          "exampleEn": "I'm learning to be more patient."
+        },
+        {
+          "id": "lesson-27-vocab-09",
+          "word": "determined",
+          "meaningVi": "quyết tâm",
+          "exampleEn": "I'm determined to improve."
+        },
+        {
+          "id": "lesson-27-vocab-10",
+          "word": "self-aware",
+          "meaningVi": "hiểu rõ về bản thân",
+          "exampleEn": "Reflection can help us become more self-aware."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-27-phrase-01",
+          "phrase": "feel nervous about something",
+          "meaningVi": "cảm thấy hồi hộp về việc gì"
+        },
+        {
+          "id": "lesson-27-phrase-02",
+          "phrase": "get something off my chest",
+          "meaningVi": "nói ra điều khiến mình nặng lòng"
+        },
+        {
+          "id": "lesson-27-phrase-03",
+          "phrase": "take things one step at a time",
+          "meaningVi": "giải quyết từng bước một"
+        },
+        {
+          "id": "lesson-27-phrase-04",
+          "phrase": "be hard on myself",
+          "meaningVi": "quá khắt khe với bản thân"
+        },
+        {
+          "id": "lesson-27-phrase-05",
+          "phrase": "put myself in someone else's shoes",
+          "meaningVi": "đặt mình vào vị trí người khác"
+        },
+        {
+          "id": "lesson-27-phrase-06",
+          "phrase": "cope with difficult feelings",
+          "meaningVi": "ứng phó với cảm xúc khó khăn"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "-ing mô tả tác nhân: The interview was tiring. -ed mô tả cảm giác: I felt tired. feel + tính từ: I feel nervous."
+      },
+      "sampleAnswer": {
+        "questionEn": "How do you deal with nervousness before speaking English?",
+        "answerEn": "I sometimes feel nervous because I worry about making mistakes. I try to remind myself that speaking is a skill that improves with practice. Rather than being hard on myself, I focus on communicating one idea clearly at a time. I also feel more comfortable when someone gives me patient, constructive feedback."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-27-dialogue-01",
+          "speaker": "A",
+          "textEn": "You seem a little stressed today."
+        },
+        {
+          "id": "lesson-27-dialogue-02",
+          "speaker": "B",
+          "textEn": "Yes, I'm feeling overwhelmed by everything I need to do."
+        },
+        {
+          "id": "lesson-27-dialogue-03",
+          "speaker": "A",
+          "textEn": "Do you want to talk about it?"
+        },
+        {
+          "id": "lesson-27-dialogue-04",
+          "speaker": "B",
+          "textEn": "Thanks. I think I need to take things one step at a time."
+        },
+        {
+          "id": "lesson-27-dialogue-05",
+          "speaker": "A",
+          "textEn": "That sounds reasonable."
+        },
+        {
+          "id": "lesson-27-dialogue-06",
+          "speaker": "B",
+          "textEn": "I appreciate you listening."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-27-question-01",
+          "textEn": "What makes you feel confident?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-27-question-02",
+          "textEn": "What situations make you nervous?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-27-question-03",
+          "textEn": "How do you respond to criticism?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-27-question-04",
+          "textEn": "What personality traits do you admire?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-27-question-05",
+          "textEn": "What helps you feel better after a difficult day?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-27-question-06",
+          "textEn": "How can you be supportive when someone is upset?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-28",
+      "number": 28,
+      "slug": "city-life-and-countryside",
+      "titleEn": "City Life & Countryside",
+      "titleVi": "Cuộc sống thành thị và nông thôn",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-28-vocab-01",
+          "word": "urban",
+          "meaningVi": "thuộc thành thị",
+          "exampleEn": "Urban areas offer many services."
+        },
+        {
+          "id": "lesson-28-vocab-02",
+          "word": "rural",
+          "meaningVi": "thuộc nông thôn",
+          "exampleEn": "I grew up in a rural area."
+        },
+        {
+          "id": "lesson-28-vocab-03",
+          "word": "infrastructure",
+          "meaningVi": "cơ sở hạ tầng",
+          "exampleEn": "Good infrastructure improves daily life."
+        },
+        {
+          "id": "lesson-28-vocab-04",
+          "word": "amenity",
+          "meaningVi": "tiện ích",
+          "exampleEn": "The area has excellent amenities."
+        },
+        {
+          "id": "lesson-28-vocab-05",
+          "word": "cost of living",
+          "meaningVi": "chi phí sinh hoạt",
+          "exampleEn": "The cost of living can vary by location."
+        },
+        {
+          "id": "lesson-28-vocab-06",
+          "word": "peaceful",
+          "meaningVi": "yên bình",
+          "exampleEn": "The village is very peaceful."
+        },
+        {
+          "id": "lesson-28-vocab-07",
+          "word": "fast-paced",
+          "meaningVi": "nhịp độ nhanh",
+          "exampleEn": "City life can be fast-paced."
+        },
+        {
+          "id": "lesson-28-vocab-08",
+          "word": "overcrowded",
+          "meaningVi": "quá đông",
+          "exampleEn": "Some areas feel overcrowded."
+        },
+        {
+          "id": "lesson-28-vocab-09",
+          "word": "opportunity",
+          "meaningVi": "cơ hội",
+          "exampleEn": "Cities may offer more job opportunities."
+        },
+        {
+          "id": "lesson-28-vocab-10",
+          "word": "scenery",
+          "meaningVi": "phong cảnh",
+          "exampleEn": "The countryside has beautiful scenery."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-28-phrase-01",
+          "phrase": "experience a slower pace of life",
+          "meaningVi": "trải nghiệm nhịp sống chậm hơn"
+        },
+        {
+          "id": "lesson-28-phrase-02",
+          "phrase": "have access to better facilities",
+          "meaningVi": "tiếp cận tiện ích tốt hơn"
+        },
+        {
+          "id": "lesson-28-phrase-03",
+          "phrase": "be surrounded by nature",
+          "meaningVi": "được bao quanh bởi thiên nhiên"
+        },
+        {
+          "id": "lesson-28-phrase-04",
+          "phrase": "escape the hustle and bustle",
+          "meaningVi": "thoát khỏi sự ồn ào náo nhiệt"
+        },
+        {
+          "id": "lesson-28-phrase-05",
+          "phrase": "face a high cost of living",
+          "meaningVi": "đối mặt chi phí sinh hoạt cao"
+        },
+        {
+          "id": "lesson-28-phrase-06",
+          "phrase": "make a living",
+          "meaningVi": "kiếm sống"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "would rather + V than + V: I'd rather live in a city than live in a village. prefer A to B: I prefer city life to rural life."
+      },
+      "sampleAnswer": {
+        "questionEn": "Would you rather live in a city or in the countryside?",
+        "answerEn": "At this stage of my life, I would probably choose a city because it offers more opportunities for work and education. However, I sometimes find city life stressful, especially when the streets are crowded. In the future, I might prefer a quieter place with easy access to nature. I think the best choice depends on a person's priorities and lifestyle."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-28-dialogue-01",
+          "speaker": "A",
+          "textEn": "Do you miss living in the countryside?"
+        },
+        {
+          "id": "lesson-28-dialogue-02",
+          "speaker": "B",
+          "textEn": "Sometimes. I miss the peaceful atmosphere."
+        },
+        {
+          "id": "lesson-28-dialogue-03",
+          "speaker": "A",
+          "textEn": "What do you like about the city?"
+        },
+        {
+          "id": "lesson-28-dialogue-04",
+          "speaker": "B",
+          "textEn": "Everything is more accessible, and there are more job options."
+        },
+        {
+          "id": "lesson-28-dialogue-05",
+          "speaker": "A",
+          "textEn": "Would you move back someday?"
+        },
+        {
+          "id": "lesson-28-dialogue-06",
+          "speaker": "B",
+          "textEn": "Possibly, if I could work remotely."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-28-question-01",
+          "textEn": "What do you like about your hometown?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-28-question-02",
+          "textEn": "What are the benefits of city life?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-28-question-03",
+          "textEn": "What are the drawbacks of city life?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-28-question-04",
+          "textEn": "How can rural communities attract young people?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-28-question-05",
+          "textEn": "Would you like to live abroad someday?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-28-question-06",
+          "textEn": "Describe your ideal city.",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-29",
+      "number": 29,
+      "slug": "past-experiences-and-storytelling",
+      "titleEn": "Past Experiences & Storytelling",
+      "titleVi": "Trải nghiệm và kể chuyện",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-29-vocab-01",
+          "word": "memorable",
+          "meaningVi": "đáng nhớ",
+          "exampleEn": "It was a memorable experience."
+        },
+        {
+          "id": "lesson-29-vocab-02",
+          "word": "unexpected",
+          "meaningVi": "bất ngờ",
+          "exampleEn": "Something unexpected happened."
+        },
+        {
+          "id": "lesson-29-vocab-03",
+          "word": "embarrassing",
+          "meaningVi": "gây xấu hổ",
+          "exampleEn": "It was an embarrassing moment."
+        },
+        {
+          "id": "lesson-29-vocab-04",
+          "word": "rewarding",
+          "meaningVi": "đáng công sức",
+          "exampleEn": "Learning this skill was rewarding."
+        },
+        {
+          "id": "lesson-29-vocab-05",
+          "word": "fortunately",
+          "meaningVi": "may mắn thay",
+          "exampleEn": "Fortunately, everything worked out."
+        },
+        {
+          "id": "lesson-29-vocab-06",
+          "word": "eventually",
+          "meaningVi": "cuối cùng, sau một thời gian",
+          "exampleEn": "Eventually, we found the right place."
+        },
+        {
+          "id": "lesson-29-vocab-07",
+          "word": "realize",
+          "meaningVi": "nhận ra",
+          "exampleEn": "I realized I had made a mistake."
+        },
+        {
+          "id": "lesson-29-vocab-08",
+          "word": "overcome",
+          "meaningVi": "vượt qua",
+          "exampleEn": "I overcame my fear of speaking."
+        },
+        {
+          "id": "lesson-29-vocab-09",
+          "word": "grateful",
+          "meaningVi": "biết ơn",
+          "exampleEn": "I felt grateful for their help."
+        },
+        {
+          "id": "lesson-29-vocab-10",
+          "word": "lesson",
+          "meaningVi": "bài học",
+          "exampleEn": "I learned an important lesson."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-29-phrase-01",
+          "phrase": "at first",
+          "meaningVi": "lúc đầu"
+        },
+        {
+          "id": "lesson-29-phrase-02",
+          "phrase": "out of nowhere",
+          "meaningVi": "bất ngờ, không báo trước"
+        },
+        {
+          "id": "lesson-29-phrase-03",
+          "phrase": "things didn't go as planned",
+          "meaningVi": "mọi thứ không diễn ra như dự tính"
+        },
+        {
+          "id": "lesson-29-phrase-04",
+          "phrase": "figure out what to do",
+          "meaningVi": "tìm ra cách xử lý"
+        },
+        {
+          "id": "lesson-29-phrase-05",
+          "phrase": "look back on the experience",
+          "meaningVi": "nhìn lại trải nghiệm"
+        },
+        {
+          "id": "lesson-29-phrase-06",
+          "phrase": "it taught me that...",
+          "meaningVi": "điều đó dạy tôi rằng..."
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Kể chuyện bằng past simple; dùng past continuous cho bối cảnh: I was waiting for the bus when I realized I had the wrong ticket."
+      },
+      "sampleAnswer": {
+        "questionEn": "Tell me about a memorable experience.",
+        "answerEn": "One memorable experience was my first time speaking English with someone I didn't know. At first, I felt nervous and couldn't find the right words. Fortunately, the other person was patient and encouraged me to continue. As the conversation went on, I became more comfortable. It taught me that communication is more important than being perfect, and that confidence grows through experience."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-29-dialogue-01",
+          "speaker": "A",
+          "textEn": "Have you ever had an embarrassing travel experience?"
+        },
+        {
+          "id": "lesson-29-dialogue-02",
+          "speaker": "B",
+          "textEn": "Yes, once I got on the wrong bus."
+        },
+        {
+          "id": "lesson-29-dialogue-03",
+          "speaker": "A",
+          "textEn": "What happened next?"
+        },
+        {
+          "id": "lesson-29-dialogue-04",
+          "speaker": "B",
+          "textEn": "I noticed the route was unfamiliar and asked the driver."
+        },
+        {
+          "id": "lesson-29-dialogue-05",
+          "speaker": "A",
+          "textEn": "Did you manage to get back?"
+        },
+        {
+          "id": "lesson-29-dialogue-06",
+          "speaker": "B",
+          "textEn": "Eventually, yes. Now I always double-check the route."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-29-question-01",
+          "textEn": "Describe a memorable trip.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-29-question-02",
+          "textEn": "Tell me about a mistake you learned from.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-29-question-03",
+          "textEn": "What achievement are you proud of?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-29-question-04",
+          "textEn": "Describe an unexpected situation.",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-29-question-05",
+          "textEn": "When did you last try something new?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-29-question-06",
+          "textEn": "Retell one story using at first, then, eventually and in the end.",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    },
+    {
+      "id": "lesson-30",
+      "number": 30,
+      "slug": "phone-calls-messages-and-appointments",
+      "titleEn": "Phone Calls, Messages & Appointments",
+      "titleVi": "Điện thoại, tin nhắn và đặt lịch",
+      "estimatedDurationMinutes": {
+        "min": 35,
+        "max": 45
+      },
+      "vocabulary": [
+        {
+          "id": "lesson-30-vocab-01",
+          "word": "connection",
+          "meaningVi": "kết nối",
+          "exampleEn": "The connection is a little unstable."
+        },
+        {
+          "id": "lesson-30-vocab-02",
+          "word": "signal",
+          "meaningVi": "tín hiệu",
+          "exampleEn": "I don't have a strong signal here."
+        },
+        {
+          "id": "lesson-30-vocab-03",
+          "word": "voicemail",
+          "meaningVi": "hộp thư thoại",
+          "exampleEn": "Please leave a voicemail."
+        },
+        {
+          "id": "lesson-30-vocab-04",
+          "word": "extension",
+          "meaningVi": "số máy nhánh",
+          "exampleEn": "Could you connect me to extension five?"
+        },
+        {
+          "id": "lesson-30-vocab-05",
+          "word": "availability",
+          "meaningVi": "thời gian trống",
+          "exampleEn": "Could you confirm your availability?"
+        },
+        {
+          "id": "lesson-30-vocab-06",
+          "word": "confirm",
+          "meaningVi": "xác nhận",
+          "exampleEn": "I'm calling to confirm my appointment."
+        },
+        {
+          "id": "lesson-30-vocab-07",
+          "word": "reschedule",
+          "meaningVi": "đổi lịch",
+          "exampleEn": "I'd like to reschedule the appointment."
+        },
+        {
+          "id": "lesson-30-vocab-08",
+          "word": "slot",
+          "meaningVi": "khung giờ",
+          "exampleEn": "Is there a slot available tomorrow?"
+        },
+        {
+          "id": "lesson-30-vocab-09",
+          "word": "reply",
+          "meaningVi": "phản hồi",
+          "exampleEn": "Thanks for your quick reply."
+        },
+        {
+          "id": "lesson-30-vocab-10",
+          "word": "attachment",
+          "meaningVi": "tệp đính kèm",
+          "exampleEn": "I've included the file as an attachment."
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "id": "lesson-30-phrase-01",
+          "phrase": "speak a little more slowly",
+          "meaningVi": "nói chậm hơn một chút"
+        },
+        {
+          "id": "lesson-30-phrase-02",
+          "phrase": "I didn't catch that.",
+          "meaningVi": "Tôi chưa nghe kịp."
+        },
+        {
+          "id": "lesson-30-phrase-03",
+          "phrase": "Could you repeat that, please?",
+          "meaningVi": "Bạn có thể nhắc lại không?"
+        },
+        {
+          "id": "lesson-30-phrase-04",
+          "phrase": "call someone back",
+          "meaningVi": "gọi lại cho ai"
+        },
+        {
+          "id": "lesson-30-phrase-05",
+          "phrase": "leave a message",
+          "meaningVi": "để lại lời nhắn"
+        },
+        {
+          "id": "lesson-30-phrase-06",
+          "phrase": "confirm the details",
+          "meaningVi": "xác nhận thông tin chi tiết"
+        }
+      ],
+      "grammarFocus": {
+        "explanation": "Could you repeat...? lịch sự. Just to confirm, ... để kiểm tra. Khi gọi điện, dùng This is + tên: Hello, this is Linh."
+      },
+      "sampleAnswer": {
+        "questionEn": "How do you handle a phone call in English?",
+        "answerEn": "I usually prepare the main points before making a call, especially when I'm arranging an appointment. If I can't hear something clearly, I politely ask the person to repeat it. Before ending the call, I confirm important information such as the date, time and location. This helps me avoid misunderstandings and feel more confident."
+      },
+      "dialogue": [
+        {
+          "id": "lesson-30-dialogue-01",
+          "speaker": "A",
+          "textEn": "Hello, I'd like to make an appointment for next week."
+        },
+        {
+          "id": "lesson-30-dialogue-02",
+          "speaker": "B",
+          "textEn": "Certainly. Does Tuesday at ten work for you?"
+        },
+        {
+          "id": "lesson-30-dialogue-03",
+          "speaker": "A",
+          "textEn": "I'm afraid I'm busy then. Is Wednesday available?"
+        },
+        {
+          "id": "lesson-30-dialogue-04",
+          "speaker": "B",
+          "textEn": "Yes, we have a slot at two in the afternoon."
+        },
+        {
+          "id": "lesson-30-dialogue-05",
+          "speaker": "A",
+          "textEn": "Perfect. Could you confirm the address, please?"
+        },
+        {
+          "id": "lesson-30-dialogue-06",
+          "speaker": "B",
+          "textEn": "Of course. I'll send you a confirmation message."
+        }
+      ],
+      "conversationQuestions": [
+        {
+          "id": "lesson-30-question-01",
+          "textEn": "How do you prepare for an important phone call?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-30-question-02",
+          "textEn": "What do you say when the connection is poor?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-30-question-03",
+          "textEn": "How do you arrange a meeting?",
+          "type": "speaking"
+        },
+        {
+          "id": "lesson-30-question-04",
+          "textEn": "Role-play: reschedule an appointment.",
+          "type": "roleplay"
+        },
+        {
+          "id": "lesson-30-question-05",
+          "textEn": "Role-play: leave a short message for a colleague.",
+          "type": "roleplay"
+        },
+        {
+          "id": "lesson-30-question-06",
+          "textEn": "What information should you confirm before ending a call?",
+          "type": "speaking"
+        }
+      ],
+      "activePractice": {
+        "instructionVi": "Chọn 3–5 từ hoặc cụm từ ở trang trước. Trả lời một câu trong 60–90 giây bằng ý kiến, lý do và ví dụ thật. Sau phản hồi, nói lại và tự đặt một câu hỏi tiếp nối.",
+        "targetVocabularyCount": {
+          "min": 3,
+          "max": 5
+        },
+        "answerDurationSeconds": {
+          "min": 60,
+          "max": 90
+        }
+      }
+    }
+  ],
+  "appendices": {
+    "conversationToolkit": {
+      "titleEn": "Keep a conversation going",
+      "titleVi": "Cách mở rộng câu trả lời và duy trì cuộc trò chuyện",
+      "prepMethod": {
+        "name": "Point – Reason – Example – Point",
+        "questionEn": "Do you prefer learning English alone or in a class?",
+        "steps": [
+          {
+            "step": "Point",
+            "instructionVi": "Nêu ý chính.",
+            "exampleEn": "I prefer self-study when I need to learn at my own pace."
+          },
+          {
+            "step": "Reason",
+            "instructionVi": "Giải thích lý do.",
+            "exampleEn": "The main reason is that I can focus on the skills I need most."
+          },
+          {
+            "step": "Example",
+            "instructionVi": "Kể ví dụ hoặc trải nghiệm.",
+            "exampleEn": "For example, I can spend thirty minutes practicing speaking every day."
+          },
+          {
+            "step": "Point",
+            "instructionVi": "Chốt lại quan điểm hoặc bài học.",
+            "exampleEn": "Overall, self-study works well for me when I have a clear routine."
+          }
+        ]
+      },
+      "connectors": [
+        {
+          "purposeVi": "Ý kiến",
+          "expressionsEn": [
+            "In my opinion...",
+            "From my perspective..."
+          ]
+        },
+        {
+          "purposeVi": "Lý do",
+          "expressionsEn": [
+            "The main reason is that...",
+            "Another reason is..."
+          ]
+        },
+        {
+          "purposeVi": "Ví dụ",
+          "expressionsEn": [
+            "For example...",
+            "A good example would be..."
+          ]
+        },
+        {
+          "purposeVi": "Mở rộng",
+          "expressionsEn": [
+            "What's more...",
+            "Another point worth mentioning is..."
+          ]
+        },
+        {
+          "purposeVi": "Tương phản",
+          "expressionsEn": [
+            "However...",
+            "On the other hand..."
+          ]
+        },
+        {
+          "purposeVi": "Suy nghĩ",
+          "expressionsEn": [
+            "That's an interesting question. Let me think for a moment."
+          ]
+        },
+        {
+          "purposeVi": "Diễn đạt lại",
+          "expressionsEn": [
+            "What I mean is...",
+            "In other words..."
+          ]
+        },
+        {
+          "purposeVi": "Hỏi tiếp",
+          "expressionsEn": [
+            "How about you?",
+            "What makes you think that?"
+          ]
+        },
+        {
+          "purposeVi": "Xác nhận",
+          "expressionsEn": [
+            "Do you mean that...?",
+            "Let me make sure I understand."
+          ]
+        },
+        {
+          "purposeVi": "Kết luận",
+          "expressionsEn": [
+            "Overall...",
+            "That's why I believe..."
+          ]
+        }
+      ]
+    },
+    "reviewPlan": {
+      "titleEn": "Practice and review",
+      "titleVi": "Kế hoạch ôn tập và tự kiểm tra",
+      "weeklySchedule": [
+        {
+          "week": 1,
+          "lessonIds": [
+            "lesson-01",
+            "lesson-02",
+            "lesson-03",
+            "lesson-04",
+            "lesson-05"
+          ],
+          "goalVi": "Giới thiệu, sinh hoạt, sở thích; trả lời 60 giây."
+        },
+        {
+          "week": 2,
+          "lessonIds": [
+            "lesson-06",
+            "lesson-07",
+            "lesson-08",
+            "lesson-09",
+            "lesson-10"
+          ],
+          "goalVi": "Mua sắm, ăn uống, du lịch; xử lý tình huống."
+        },
+        {
+          "week": 3,
+          "lessonIds": [
+            "lesson-11",
+            "lesson-12",
+            "lesson-13",
+            "lesson-14",
+            "lesson-15"
+          ],
+          "goalVi": "Chỉ đường, học tập và phỏng vấn; trả lời có ví dụ."
+        },
+        {
+          "week": 4,
+          "lessonIds": [
+            "lesson-16",
+            "lesson-17",
+            "lesson-18",
+            "lesson-19",
+            "lesson-20"
+          ],
+          "goalVi": "Công nghệ, công sở và văn hóa; giải thích vấn đề."
+        },
+        {
+          "week": 5,
+          "lessonIds": [
+            "lesson-21",
+            "lesson-22",
+            "lesson-23",
+            "lesson-24",
+            "lesson-25"
+          ],
+          "goalVi": "Xã hội, quan điểm, ứng xử; phản biện lịch sự."
+        },
+        {
+          "week": 6,
+          "lessonIds": [
+            "lesson-26",
+            "lesson-27",
+            "lesson-28",
+            "lesson-29",
+            "lesson-30"
+          ],
+          "goalVi": "Sự cố, cảm xúc, kể chuyện, cuộc gọi; luyện phỏng vấn tổng hợp."
+        }
+      ],
+      "practiceRounds": [
+        {
+          "round": 1,
+          "instructionVi": "Trả lời tự do; ghi lại 2 lỗi hay gặp. Không cần dừng để sửa từng câu."
+        },
+        {
+          "round": 2,
+          "instructionVi": "Dùng ít nhất 3 cụm từ mới; hỏi lại khi chưa hiểu hoặc cần thêm thời gian."
+        },
+        {
+          "round": 3,
+          "instructionVi": "Nói lại câu trả lời từ đầu bằng cách diễn đạt tự nhiên hơn; tự ghi âm và nghe lại nếu có thể."
+        }
+      ],
+      "selfAssessment": {
+        "scoreRange": {
+          "min": 1,
+          "max": 5
+        },
+        "criteria": [
+          {
+            "id": "fluency",
+            "titleEn": "Fluency",
+            "questionVi": "Tôi có duy trì được ý mà ít dừng lại không?"
+          },
+          {
+            "id": "grammar",
+            "titleEn": "Grammar",
+            "questionVi": "Tôi có kiểm soát các cấu trúc cơ bản không?"
+          },
+          {
+            "id": "vocabulary",
+            "titleEn": "Vocabulary",
+            "questionVi": "Tôi có dùng từ đúng ngữ cảnh và nhiều cách diễn đạt không?"
+          },
+          {
+            "id": "pronunciation",
+            "titleEn": "Pronunciation",
+            "questionVi": "Người nghe có hiểu rõ từ và trọng âm của tôi không?"
+          },
+          {
+            "id": "interaction",
+            "titleEn": "Interaction",
+            "questionVi": "Tôi có hỏi tiếp, làm rõ và phản hồi tự nhiên không?"
+          }
+        ],
+        "instructionVi": "Mỗi tuần ghi một đoạn trả lời cùng câu hỏi (60–90 giây), so sánh mức độ rõ ràng, số lần ngập ngừng và khả năng sử dụng cụm từ mới. Đây là theo dõi tiến bộ cá nhân, không phải bài kiểm tra CEFR chính thức."
+      }
+    }
+  }
+}

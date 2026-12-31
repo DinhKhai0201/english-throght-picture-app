@@ -42,6 +42,7 @@ export default function Home() {
   const [ieltsCount, setIeltsCount] = useState(0);
   const [interviewCount, setInterviewCount] = useState(0);
   const [speakingDaysCount, setSpeakingDaysCount] = useState(0);
+  const [handbookCount, setHandbookCount] = useState(0);
   const [totalSpeakingWordsCount, setTotalSpeakingWordsCount] = useState(0);
   const [listenDrillFound, setListenDrillFound] = useState(0);
   const [listenDrillFirstTry, setListenDrillFirstTry] = useState(0);
@@ -130,6 +131,7 @@ export default function Home() {
         if (speakingStored) setSpeakingDaysCount(JSON.parse(speakingStored).length);
       } catch (e) {}
       try {
+        setHandbookCount(JSON.parse(localStorage.getItem("speaking_handbook_progress") || "[]").length);
         const totalSpeakingStored = localStorage.getItem("ielts_total_speaking_progress");
         if (totalSpeakingStored) {
           const parsed = JSON.parse(totalSpeakingStored);
@@ -151,6 +153,7 @@ export default function Home() {
   const totalIelts = Array.isArray(ieltsData) ? ieltsData.length : 3517;
   const totalInterview = interviewData.total_questions || 155;
   const totalSpeakingDays = speakingData.days?.length || 30;
+  const handbookPercent = Math.round(handbookCount / 480 * 100);
   const totalSpeaking800 = 800;
   const totalReadingTests = 304;
 
@@ -184,6 +187,7 @@ export default function Home() {
     ieltsCount +
     interviewCount +
     speakingDaysCount +
+    handbookCount +
     totalSpeakingWordsCount +
     ieltsReadingCount;
   const totalAll =
@@ -199,6 +203,7 @@ export default function Home() {
     totalIelts +
     totalInterview +
     totalSpeakingDays +
+    480 +
     totalSpeaking800 +
     totalReadingTests;
   const totalOverallPercent = Math.round((totalLearned / totalAll) * 100);
@@ -262,6 +267,18 @@ export default function Home() {
           statValue: `${speakingDaysCount}/${totalSpeakingDays} ngày (${speakingPercent}%)`,
           percent: speakingPercent,
           cta: "Vào luyện nói",
+          Icon: MicIcon,
+        },
+        {
+          href: "/speaking-handbook",
+          code: "A2–B2",
+          badge: "Giao tiếp • 30 chủ đề",
+          title: "English Speaking Handbook",
+          desc: "300 từ, 180 cụm từ, ngữ pháp, hội thoại và bài nói mẫu.",
+          statLabel: "Tiến độ",
+          statValue: `${handbookCount}/480 (${handbookPercent}%)`,
+          percent: handbookPercent,
+          cta: "Học 30 chủ đề",
           Icon: MicIcon,
         },
         {
